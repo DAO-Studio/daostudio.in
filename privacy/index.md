@@ -46,7 +46,11 @@ The reading cache sets no cookies. It stores public page content in your browser
 
 Google Analytics is optional on this site. The site asks before loading Google’s tag. Allow covers the pages of the site where you chose it. The site saves either answer and keeps the notice closed. You can change your choice any time in **Settings → Google Analytics**.
 
-We use Analytics to understand which pages people read, how far they read, which videos they play and which links they follow next. For example, we can see which writing leads to a newsletter signup link or an enquiry link. We record the handoff, without the text of your message, your search terms or a confirmation that you subscribed. Google receives the measurement data under its [policy for sites that use its services](https://policies.google.com/technologies/partner-sites).
+We use Analytics to understand which pages you read, how far you read, which videos you play and which links you follow. We record the kind of page you read and the version of the site that served it.
+
+This tells us which pages lead you to the RawThoughts newsletter or to services run by RawThoughts. If we recognise the outside site or service that sent you here, we record only its domain. When you click an email button, we record the page and button you used. Analytics leaves out your message and search terms. Google estimates your country and region from your connection.
+
+Google receives the measurement data under its [policy for sites that use its services](https://policies.google.com/technologies/partner-sites).
 
 When you set your Analytics choice, the site saves it in `gazette_analytics_choice_dao-studio`.
 
@@ -62,11 +66,15 @@ The site's copy of the choice in browser storage stays until you change your cho
 
 When you select text and choose a reading assistant, the link opens that provider with the selected passage, nearby context, the section and article titles, the publication's name, and the article and publication addresses. The passage is limited to 4,096 characters and the nearby context to 1,024. Selecting text alone prepares the link in your browser; choosing the provider sends it there.
 
+If you allow Analytics, we record which assistant you chose. Analytics receives none of the passage or its context.
+
 The assistant is an external service. The request is included in its link, so it can also appear in your browser history. The provider's own terms, privacy policy and your account settings govern what it does with the request and any conversation that follows. Reading the article does not require using an assistant.
 
 <a id="how-long-information-is-kept"></a>
 
 ## How long information is kept
+
+Google Analytics keeps visit and action details for up to 14 months. New activity restarts the 14-month period for your browser identifier. Totals in summary reports can last longer.
 
 We keep no record of visits on our own systems; GitHub keeps its connection logs for the periods its policy sets. Correspondence you send is kept for as long as the matter it concerns needs it and as the law requires.
 
@@ -81,6 +89,8 @@ This website holds no accounts and receives no form submissions. If a personal-d
 ## Your choices
 
 Following another external link takes you to that service under its own data practices. Links to RawThoughts services lead to [rawthoughts.in](https://rawthoughts.in/) (on RawThoughts), which RTEPL publishes under its own [privacy notice](https://rawthoughts.in/privacy/) (on RawThoughts).
+
+The RawThoughts newsletter receives the site and button label when you follow a signup link. The [newsletter privacy notice](https://rawthoughts.in/privacy/#analytics-on-the-newsletter) (on RawThoughts) explains how Substack handles your visit and signup.
 
 You may ask us about your data, request correction or deletion, withdraw consent or raise a concern using the contact above. Requests are handled under applicable law; information needed to comply with a legal obligation or resolve a dispute may need to be kept. Withdrawing consent does not undo processing that has already occurred lawfully.
 

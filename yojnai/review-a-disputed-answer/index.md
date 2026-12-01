@@ -41,7 +41,7 @@ A late response still belongs to the request and source it answered. Keeping it 
 
 ## Choose the change that fixes the answer
 
-A useful change might correct a source, replace a tool, add a check, clarify an instruction, revise the workflow or adapt a model. A YojnAI feedback project keeps that question with the evidence being reviewed. Permission to review and the expertise behind a judgment remain separate.
+A useful change might correct a source, replace a tool, add a check, clarify an instruction, revise the workflow or adapt a model. A YojnAI feedback project keeps that question with the evidence being reviewed, and it records who may review separately from how much weight a reviewer's expertise carries.
 
 For this purchase, compare two source-selection changes. One always prefers the newest agreement. The other chooses the agreement effective for the purchase date and returns that version with the term. Both could return fourteen days today; only the second has a reason to return thirty for a purchase governed by the earlier agreement. If the date is missing, it should ask rather than silently choose the newest document.
 

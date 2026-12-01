@@ -36,7 +36,7 @@ In the purchase example, a reviewer could examine the extracted terms while the 
 
 ## Add a customer’s date and a reviewer’s correction without redoing work
 
-The customer’s date and the reviewer’s correction should enter without discarding completed work:
+Here is what happens to each part of the request as the date and the correction arrive:
 
 | Part of the request | After extraction | Customer supplies a date | Reviewer corrects a term |
 | --- | --- | --- | --- |
@@ -54,15 +54,15 @@ The date can unblock a draft without repeating extraction. A corrected term can 
 
 Suppose the reviewer disputes the payment term. The final answer alone cannot say whether the assistant read the wrong agreement, used an old version or extracted the wrong value. An execution trace connects the run to its steps, inputs, outputs and metadata, giving the reviewer somewhere to look. [Review a disputed answer](https://daostudio.in/yojnai/review-a-disputed-answer/) follows this investigation.
 
-Start the review with the application and version, then the trace and the particular step being judged. A feedback project keeps assessments together, so reviewers can compare a proposed change with its results. Access roles determine who can review; expertise weights determine how their judgments contribute to evaluation. Permission to submit feedback and knowledge of a financial calculation answer different questions.
+Start the review with the application and version, then the trace and the particular step being judged. A feedback project keeps assessments together, so reviewers can compare a proposed change with its results. Access roles determine who can review; expertise weights determine how their judgments contribute to evaluation. Being allowed to submit feedback and knowing how a financial calculation works are different things.
 
-This assessment and feedback work belongs to **Improve**. An administrator versions the feedback project and starts an improvement job. The team then inspects the result and chooses whether to use it. One-click reversion gives them a way back if the new version proves unsuitable.
+In the **Improve** design, an administrator versions the feedback project and starts an improvement job. The team then inspects the result and chooses whether to use it. The design includes one-click reversion if the new version proves unsuitable.
 
 <a id="choose-which-version-people-use"></a>
 
 ## Choose which version people use
 
-**Deploy** connects an application configuration to customer requests through versions, runs and A/B tests. A correction can inform a candidate version while people continue using the current one. The team can evaluate the change before choosing it.
+In the **Deploy** design, versions, runs and A/B tests connect an application configuration to customer requests. The team could use a correction to prepare and evaluate a candidate version while people continue using the current one. The team then decides whether to switch.
 
 Several versions of one configuration count as one service instance. Changing a model or check does not itself create another instance.
 
@@ -74,7 +74,7 @@ The purchasing team also needs to know who may read the agreement and which serv
 
 **Important**
 
-**Map the whole deployment.** Customer-side integrations and databases connected to gateways, services and caches hosted by DAO Studio. Installing the integration on the customer’s infrastructure did not keep every request, trace or piece of feedback there. [Follow the data, not the deployment label](https://daostudio.in/blog/follow-the-data/) explains the different paths.
+**Map the whole deployment.** YojnAI’s operating design put integrations and databases on the customer’s side and gateways, services and caches on DAO Studio’s side. A customer-side installation tells you where one part runs. Follow requests, traces and feedback to see which parts cross that boundary. [Follow the data, not the deployment label](https://daostudio.in/blog/follow-the-data/) explains the different paths.
 
 The people who know the operation remain essential. They can identify an exception, correct a source or explain why a plausible answer is unsuitable. Composition gives that knowledge a useful place: a source, a check, a reviewed interpretation or a changed workflow. [The organisation around the AI](https://daostudio.in/blog/the-organisation-around-the-ai/) explores how those contributions fit the team's work.
 

@@ -14,6 +14,12 @@
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#e9eee9">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1813">
   
+  
+  
+  
+    
+    
+  
   <title>Some things never change. It’s time they do…</title>
   
     
@@ -193,6 +199,13 @@
   
   
   
+  
+  
+    
+  
+  
+  
+    
     
     
     
@@ -200,15 +213,9 @@
     
     
     
-  
-    
-    
     
   
     
-    
-    
-  
     
     
     
@@ -216,15 +223,9 @@
     
     
     
-  
-    
-    
     
   
     
-    
-    
-  
     
     
     
@@ -232,15 +233,9 @@
     
     
     
-  
-    
-    
     
   
     
-    
-    
-  
     
     
     
@@ -248,11 +243,44 @@
     
     
     
+    
+  
+    
+    
+    
+    
   
     
     
     
+    
   
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
     
     
     
@@ -272,6 +300,7 @@
   
   
   <script type="importmap">{"imports":{"@base/ambient-video":"https://daostudio.in/assets/ambient-video.js","@base/analytics":"https://daostudio.in/assets/analytics-sdk.js","@base/search":"https://daostudio.in/assets/search.js","@base/search-sdk":"https://daostudio.in/assets/search-sdk.js","@base/settings":"https://daostudio.in/assets/settings.js","@base/video-reveal":"https://daostudio.in/assets/video-reveal.js","@base/webmcp":"https://daostudio.in/assets/webmcp-sdk.js"}}</script>
+    
     
     
     
@@ -348,7 +377,7 @@
   
 
 
-<script type="application/json" id="webmcp-binding">{"binding":{"contract":"publication-webmcp-v1","tools":["current_page","search"]},"currentPage":{"body_text":"Some things never change. It’s time they do…\nOkay. Before we get into AI interoperability and the possible role of a blockchain, a refresher.\nWhat is a blockchain? In its most rudimentary form, a ledger. A better one, or a worse one, depending on the use case. Cryptography helps participants verify records; a consensus mechanism determines which history they accept. The familiar operations of creating, reading, updating and deleting data take a different shape when participants need to agree on a shared record. “Immutable” is shorthand for resistance to rewriting under the system\u0027s security assumptions, not a magical exemption from attack. Once you have that ledger, you can do cool shit with it. DeFi was all the craze a couple of years before I wrote this in May 2024.\nAnd a neural network? At this level of abstraction, a function approximator. Think of a sine wave and the periodic functions it suggests; then think of aperiodic, linear and nonlinear relationships. Given data spread through an n-dimensional space, can a network learn a useful relationship among the values? Fitting those examples is one part. Generalising beyond them is what makes the result useful. I hear “generation” is all the craze these days.\nCool. That\u0027s it. No more extra-credit assignments from this point on.\nI lied. There\u0027s one more thing.\nWhat\u0027s an API? A defined way for software systems to talk to each other. A really awesome one, sometimes. Its usefulness depends on what it lets the other system do.\nThe interface stayed familiar\nSoftware had decades in which to develop its routines, interfaces, deployment practices and containers. Then the post-2022 AI rush made a familiar neighbourhood model, GPT, everyone\u0027s business. The question I was asking in 2024 was what happened when we took established software interfaces and translated them almost verbatim into this much younger wave of applications.\nDid you read the paragraph above?\nYes or no?\nThat gives us a simple state to reason about. In an ordinary program, we can often name routines, describe their inputs and outputs, and expose the parts another program needs to call. For a fixed set of inputs and state, a deterministic routine produces a fixed result. Randomness and concurrency can complicate that behaviour, while the named routines still give us parts to examine and compose.\nA trained neural network offers a different problem. We can see its architecture and, where available, its parameters. That does not automatically give us a set of independent, named abilities that can be lifted out and used like ordinary routines. Knowing where multiplication occurs is not the same as knowing where “understands a supplier\u0027s exception” lives.\nYet the familiar request-and-response interface is often the first thing we build around it. That is useful. It can also conceal the part we have not learned how to separate.\nConsider Docker and the software engineering practices around containers. They arrived through years of testing, adoption and adjustment. The AI application rush was trying to compress a comparable maturation into a couple of years. Two years versus decades. What could go wrong?\nPlenty.\nZero or one: which part can another system call?\nA modern AI application can look remarkably like an operating system, loosely speaking. Retrieval is part of its input/output path. Context resembles working memory. Agents resemble threads carrying out activities. These are analogies, not literal descriptions of an LLM\u0027s internals, but they help locate the work.\nA model is invoked at a particular point in the agent flow. The orchestration framework supplies context, remembers intermediate results, chooses the next call and eventually returns an answer. Much of the application\u0027s useful behaviour lives in that arrangement around the model.\nNow let a second system call it. Suppose the exposed choices are only:\nZero: call the base language model.\nOne: call the complete orchestrated application and receive its final answer.\nCalling that final endpoint from an ordinary application may be entirely sufficient. But when one agent system needs to work with another, the choice is limiting. It may need the state reached halfway through a task, the evidence already collected, or a callback when a particular agent has finished. Starting again at the base model discards useful work. Calling the final endpoint asks for more work than the receiving system needs.\nThe problem is not that an API is incapable of carrying state. An application can persist memory and expose finer operations. The problem is that a wrapper which exposes only those two endpoints has not done so. Its caller cannot reach the internal memory merely because the application uses agents. And exposing that memory still says nothing about whether learned abilities inside the underlying model are independently reusable.\nWhat we tried with YojnAI\nWith YojnAI, our approach was to wrap memory states in a data structure and keep caching those states so the application could expose callbacks at the agent level. A caller could work with an intermediate state instead of choosing only between the base model and the final orchestration endpoint.\nThis also let us “teach” the invoked LLMs to work with the wrapper\u0027s memory operations during the application flow. The wrapper kept the states; the model could use those operations. That is different from a neural network acquiring a memory subsystem we could lift out and transplant into another model.\nWe built utilities on top of that work and called them Apps. Different story. YojnAI\u0027s application design follows those parts through the work a customer needed to do.\nBut even that approach was not enough for the larger question.\nA third possibility: combine the learned parts\nWhat I really wanted was a third scenario: a subnet of one neural network working with a subnet of another. Not merely their final answers passing through an endpoint. The learned capacities themselves becoming composable.\nImagine a model M1 containing capacities I1, I2, I3, …, In, realised through subnets which might overlap. Another model, M2, contains capacities K1, K2, K3, …, Kn, again potentially overlapping.\nHow would you take K2 from M2, and I2 and I3 from M1, to make M3?\nNote\nNaming a capacity does not isolate it. The notation makes the question easy to write. It does not establish that those capacities are cleanly located, separable or compatible. Overlap is part of the difficulty. Removing the part we call I2 might also remove something I3 relies on. Two representations that work within their own models may not mean the same thing when connected.\nThere are two different times at which we might attempt the combination:\nWhen the combination happens\tThe question it raises\t\nBefore deployment, loosely like compilation\tCan selected learned components be aligned and assembled into a new model which preserves the wanted capacities?\t\nDuring execution, loosely like runtime linking\tCan one running system use a selected learned capacity in another, with the representations, state and dependencies needed for that interaction?\t\nPre-deployment composition is a research problem of its own. Work such as Git Re-Basin examines a particular route to aligning and merging model weights. The runtime question reaches beyond what a request-and-response wrapper has solved. Transporting a message cannot, by itself, discover a decomposition of the learned computation or make incompatible representations fit.\nThat was the force of my complaint about the API model. The familiar interface can carry the eventual interaction. It cannot substitute for understanding what is being composed.\nMy gut said a blockchain might have a role here. A shared record could help parties coordinate contributions, versions or use. It would still need something meaningful to record. The road from a ledger to a working M3 is long and hard.\nThe inquiry continues in The intelligence between the parts. It asks what must pass between learned capacities for their combination to retain meaning. There is also nearer work we can do without claiming to have solved that problem: make the capabilities we already know how to share intelligible to their next user.\nSeveral different things can look like intelligence\nA model, a prompt, a dataset, a workflow and a hosted service can each contribute to a useful result, but the next team receives something different in each case. A dataset provides examples, a prompt supplies instructions in a context and a workflow connects operations. A model contains learned parameters, while an endpoint offers a response with much of its implementation remaining at the provider. These forms carry different dependencies and different opportunities to change the behaviour: adopting a prompt leaves the consumer to supply the model and its context, whereas invoking a service leaves more of the operation with the provider. A useful catalogue makes that contribution and continuing responsibility intelligible, so a team can discover the form it actually needs.\nApplication composition is a nearer form of reuse\nConsider two hypothetical document capabilities. One extracts supplier details from an invoice; another checks a proposed payment against the extracted terms. They can be combined through defined inputs and outputs. The second does not need the first system\u0027s entire internal process, but it does need enough context to know what the result means. Was the supplier identity confirmed or merely inferred? Is a payment date absent, or was extraction unsuccessful? Does the returned value refer to this invoice or another record? Each distinction changes what the checking step can do with the answer.\nA catalogue entry for that invented extraction capability could carry a compact account rather than a promise of general document understanding:\nPart of the capability description\tExample declaration\t\nObject being supplied\tA document-extraction workflow, not a trained subnetwork\t\nInput\tA declared family of invoice documents\t\nOutput\tSupplier fields and payment terms, with source locations and unresolved values\t\nRequired context\tDocument identity, language and the selected workflow version\t\nEvaluation question\tWhether supported examples preserve the fields and evidence needed by the payment check\t\nBoundary\tNo authority to approve or execute a payment\t\nConditions of use\tThe workflow\u0027s licence and dependencies, without any customer\u0027s invoice data\t\nThe next component can now ask a particular question of the output. An absent payment date can remain unresolved rather than masquerade as a zero or an extraction success. Another document layout gives the receiving team a case to test, not a reason to assume the same result. The description supplies a starting point for adoption; the receiving application still has to examine the contribution in its own setting.\nVersioning is a relationship with downstream work\nIf the extraction changes, the checking step may change even when its own code does not. A newer model might recognise more layouts and produce a different format. A revised tool might treat a missing field differently. Moving from a source location to a bare value could leave the payment check without the evidence it used to receive. Versioning connects those changes to the downstream work that depends on them; its value comes from identifying relevant behaviour and requirements.\nThe application needs to identify which capability it used and retain enough context to investigate a regression. Keeping an earlier configuration available can support recovery, provided its dependencies can still be supplied. The practical promise of reuse is less repeated work. Unannounced changes reverse that promise when every consumer has to rediscover the same failure, reconstruct its cause and repair their application separately.\nAdoption gives the description a test\nThe receiving team can now try the capability against a small set of its own permitted documents. Some may match the declared layout; one may use a different currency convention; another may omit a term that the payment check requires. This is where the description becomes useful. It tells the team which result would count as a supported contribution, which case should return an unresolved value and which case needs another adapter or method.\nA failed adoption can improve the shared account. If the consumer had supplied a supported document and lost its source locations, the implementation may need correction. If the document was outside the declared family, a clearer discovery filter could have saved the trial. If the output was faithful but the consumer needed a different question answered, the capability may be working and still be the wrong choice. A network that retains those distinctions can improve discovery without turning every poor fit into a bad rating.\nThis form of adoption is already a useful contribution to the larger ambition. A catalogue can make models, workflows and methods easier to adopt while keeping clear which object is being shared.\nRights travel with the dependency\nA useful configuration may contain a customer\u0027s process. A model may carry a licence with particular limits. A dataset may be available for one purpose without permission for another. A standard interface can connect them while their rights remain different. The consumer needs to know which contribution they may use, how they may change it and what must stay with the original owner.\nDAO Studio\u0027s platform and partner-product distinction made this concrete: the shared platform and the application made for a partner could have different owners. A reusable mechanism could emerge from service work while the partner\u0027s records and particular work remained theirs. That boundary makes a contribution possible without asking people to surrender everything they bring. It also gives the receiving team a clearer account of what they can build upon.\nWhat a network would have to add\nA functioning capability may already be useful to one organisation. A network would need to make something else easier: discovery, comparison, composition, payment, coordination or maintaining a shared account of versions. Contributors need demand; users need capabilities worth adopting. A useful protocol connects those needs to work people can already value, with a reason to participate beyond the hope of a larger network.\nDAOnet explored that protocol ambition through a proposed ledger, memory, observation and execution stack for agents. The wider goal was cumulative capability: one team’s work becoming a useful contribution to another application. A common record could support part of the coordination, while a catalogue and intelligible interfaces could support others. The choice of mechanism should follow the interaction it improves.\nUseful work can accumulate only if its conditions remain intelligible as it travels. A shared capability should save the next person from repeating the mechanism, not force them to repeat the investigation into what it actually means.\nNakamoto\u0027s Bitcoin paper states the honest computational-majority assumption behind its history-selection argument. Other consensus systems have their own assumptions; the ledger description here does not make them interchangeable.\nAinsworth, Hayase and Srinivasa, Git Re-Basin: Merging Models modulo Permutation Symmetries, studies aligning model units through permutations and merging in weight space. It is a specific model-merging result, not the arbitrary I/K-capacity operation posed here.\n","content":{"attributions":[{"principal":"person:harsh","role":"author"}],"description":"From YojnAI’s memory wrappers to a harder question: how could learned capacities be recombined, and what would useful reuse have to preserve?","id":"content:dao-studio-what-a-github-for-intelligence-must-preserve","keywords":["AI interoperability","AI APIs","neural network composition","agent memory","AI capability reuse","blockchain coordination","capability licences"],"language":"en","lifecycle":"published","modified":"2026-11-21T09:00:00+05:30","presentation":{"theme":"theme:chassis"},"published":"2024-05-28","resolved_route":{"aliases":[],"canonical_url":"https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/","mirrors":[],"output":"collections/protocols-and-reuse/some-things-never-change/index.html","public_url":"https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/","url":"https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/"},"route":{"aliases":[],"mirrors":[],"path":"/collections/protocols-and-reuse/some-things-never-change/"},"schema_type":"Article","site":"site:dao-studio","structure":{"family":{"kind":"article"},"kind":"page"},"title":"Some things never change. It’s time they do…"},"route":{"aliases":[],"canonical_url":"https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/","mirrors":[],"output":"collections/protocols-and-reuse/some-things-never-change/index.html","public_url":"https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/","url":"https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/"}},"search":{"fields":["title","description","keywords","route","body","notes"],"output":"search.json","page":{"content":{"description":"Find pages, articles and collections from DAO Studio.","id":"content:dao-studio-search","language":"en","lifecycle":"published","listing":true,"presentation":{"theme":"theme:chassis"},"resolved_route":{"aliases":[],"canonical_url":"https://daostudio.in/search/","mirrors":[],"output":"search/index.html","public_url":"https://daostudio.in/search/","url":"https://daostudio.in/search/"},"route":{"aliases":[],"mirrors":[],"path":"/search/"},"site":"site:dao-studio","slug":"search","structure":{"family":{"kind":"index"},"kind":"page"},"title":"Search"},"route":{"aliases":[],"canonical_url":"https://daostudio.in/search/","mirrors":[],"output":"search/index.html","public_url":"https://daostudio.in/search/","url":"https://daostudio.in/search/"}},"profile":"english","route":"/search.json","url":"https://daostudio.in/search.json"}}</script>
+<script type="application/json" id="webmcp-binding">{"binding":{"contract":"publication-webmcp-v1","tools":["current_page","search"]},"currentPage":{"body_text":"Some things never change. It’s time they do…\nOkay. Before we get into AI interoperability and the possible role of a blockchain, a refresher.\nWhat is a blockchain? In its most rudimentary form, a ledger. A better one, or a worse one, depending on the use case. Cryptography helps participants verify records; a consensus mechanism determines which history they accept. The familiar operations of creating, reading, updating and deleting data take a different shape when participants need to agree on a shared record. It\u0027s immutable, as long as its security assumptions hold. Once you have that ledger, you can do cool shit with it. DeFi was all the craze a couple of years before I wrote this in May 2024.\nAnd a neural network? At this level of abstraction, a function approximator. Think of a sine wave and the periodic functions it suggests; then think of aperiodic, linear and nonlinear relationships. Given data spread through an n-dimensional space, can a network learn a useful relationship among the values? Fitting those examples is one part. Generalising beyond them is what makes the result useful. I hear “generation” is all the craze these days.\nCool. That\u0027s it. No more extra-credit assignments from this point on.\nI lied. There\u0027s one more thing.\nWhat\u0027s an API? A defined way for software systems to talk to each other. A really awesome one, sometimes. Its usefulness depends on what it lets the other system do.\nThe interface stayed familiar\nSoftware had decades in which to develop its routines, interfaces, deployment practices and containers. Then the post-2022 AI rush made a familiar neighbourhood model, GPT, everyone\u0027s business. The question I was asking in 2024 was what happened when we took established software interfaces and translated them almost verbatim into this much younger wave of applications.\nDid you read the paragraph above?\nYes or no?\nThat yes or no is what the cool kids call determinism. In an ordinary program, we can often name routines, describe their inputs and outputs, and expose the parts another program needs to call. For a fixed set of inputs and state, a deterministic routine produces a fixed result. Randomness and concurrency can complicate that behaviour, while the named routines still give us parts to examine and compose.\nA trained neural network offers a different problem. We can see its architecture and, where available, its parameters. That does not automatically give us a set of independent, named abilities that can be lifted out and used like ordinary routines. Knowing where multiplication occurs is not the same as knowing where “understands a supplier\u0027s exception” lives.\nYet the familiar request-and-response interface is often the first thing we build around it. That is useful. It can also conceal the part we have not learned how to separate.\nConsider Docker and the software engineering practices around containers. They arrived through years of testing, adoption and adjustment. The AI application rush was trying to compress a comparable maturation into a couple of years. Two years versus decades. What could go wrong?\nPlenty.\nZero or one: which part can another system call?\nA modern AI application can look remarkably like an operating system, loosely speaking. Retrieval is part of its input/output path. Context resembles working memory. Agents resemble threads carrying out activities. The analogies help locate the work.\nA model is invoked at a particular point in the agent flow. The orchestration framework supplies context, remembers intermediate results, chooses the next call and eventually returns an answer. Much of the application\u0027s useful behaviour lives in that arrangement around the model.\nNow let a second system call it. Suppose the exposed choices are only:\nZero: call the base language model.\nOne: call the complete orchestrated application and receive its final answer.\nCalling that final endpoint from an ordinary application may be entirely sufficient. But when one agent system needs to work with another, the choice is limiting. It may need the state reached halfway through a task, the evidence already collected, or a callback when a particular agent has finished. Starting again at the base model discards useful work. Calling the final endpoint asks for more work than the receiving system needs.\nAn application can persist memory and expose finer operations. A wrapper that exposes only those two endpoints has not, so its caller is left with zero or one. That caller cannot reach the internal memory merely because the application uses agents. And exposing that memory still says nothing about whether learned abilities inside the underlying model are independently reusable.\nWhat we tried with YojnAI\nWith YojnAI, our approach was to wrap memory states in a data structure and keep caching those states so the application could expose callbacks at the agent level. A caller could work with an intermediate state instead of choosing only between the base model and the final orchestration endpoint.\nThis also let us “teach” the invoked LLMs to work with the wrapper\u0027s memory operations during the application flow. The wrapper kept the states; the model could use those operations. That is different from a neural network acquiring a memory subsystem we could lift out and transplant into another model.\nWe built utilities on top of that work and called them Apps. Different story. YojnAI\u0027s application design follows those parts through the work a customer needed to do.\nBut even that approach was not enough for the larger question.\nA third possibility: combine the learned parts\nWhat I really wanted was a third scenario: a subnet of one neural network working with a subnet of another. Not merely their final answers passing through an endpoint. The learned capacities themselves becoming composable.\nImagine a model M1 containing capacities I1, I2, I3, …, In, realised through subnets which might overlap. Another model, M2, contains capacities K1, K2, K3, …, Kn, again potentially overlapping.\nHow would you take K2 from M2, and I2 and I3 from M1, to make M3?\nNote\nNaming a capacity does not isolate it. The notation makes the question easy to write. The hard part is whether those capacities sit in one place, come apart cleanly and fit together, and overlap makes it harder. Removing the part we call I2 might also remove something I3 relies on. Two representations that work within their own models may not mean the same thing when connected.\nThere are two different times at which we might attempt the combination:\nWhen the combination happens\tThe question it raises\t\nBefore deployment, loosely like compilation\tCan selected learned components be aligned and assembled into a new model which preserves the wanted capacities?\t\nDuring execution, loosely like runtime linking\tCan one running system use a selected learned capacity in another, with the representations, state and dependencies needed for that interaction?\t\nPre-deployment composition is a research problem of its own. Work such as Git Re-Basin examines a particular route to aligning and merging model weights. The runtime question reaches beyond what a request-and-response wrapper has solved. Transporting a message cannot, by itself, discover a decomposition of the learned computation or make incompatible representations fit.\nThat was the force of my complaint about the API model. The familiar interface can carry the eventual interaction. It cannot substitute for understanding what is being composed.\nMy gut said a blockchain might have a role here. A shared record could help parties coordinate contributions, versions or use. It would still need something meaningful to record. The road from a ledger to a working M3 is long and hard.\nThe inquiry continues in The intelligence between the parts. It asks what must pass between learned capacities for their combination to retain meaning. There is also nearer work we can do without claiming to have solved that problem: make the capabilities we already know how to share intelligible to their next user.\nSeveral different things can look like intelligence\nA model, a prompt, a dataset, a workflow and a hosted service can each contribute to a useful result, but the next team receives something different in each case. A dataset provides examples, a prompt supplies instructions in a context and a workflow connects operations. A model contains learned parameters, while an endpoint offers a response with much of its implementation remaining at the provider. These forms carry different dependencies and different opportunities to change the behaviour: adopting a prompt leaves the consumer to supply the model and its context, whereas invoking a service leaves more of the operation with the provider. A useful catalogue makes that contribution and continuing responsibility intelligible, so a team can discover the form it actually needs.\nApplication composition is a nearer form of reuse\nConsider two hypothetical document capabilities. One extracts supplier details from an invoice; another checks a proposed payment against the extracted terms. They can be combined through defined inputs and outputs. The second does not need the first system\u0027s entire internal process, but it does need enough context to know what the result means. Was the supplier identity confirmed or merely inferred? Is a payment date absent, or was extraction unsuccessful? Does the returned value refer to this invoice or another record? Each distinction changes what the checking step can do with the answer.\nA catalogue entry for that invented extraction capability could carry a compact account rather than a promise of general document understanding:\nPart of the capability description\tExample declaration\t\nObject being supplied\tA document-extraction workflow, not a trained subnetwork\t\nInput\tA declared family of invoice documents\t\nOutput\tSupplier fields and payment terms, with source locations and unresolved values\t\nRequired context\tDocument identity, language and the selected workflow version\t\nEvaluation question\tWhether supported examples preserve the fields and evidence needed by the payment check\t\nBoundary\tNo authority to approve or execute a payment\t\nConditions of use\tThe workflow\u0027s licence and dependencies, without any customer\u0027s invoice data\t\nThe next component can now ask a particular question of the output. An absent payment date can remain unresolved rather than masquerade as a zero or an extraction success. Another document layout gives the receiving team a case to test, not a reason to assume the same result. The description supplies a starting point for adoption; the receiving application still has to examine the contribution in its own setting.\nVersioning is a relationship with downstream work\nIf the extraction changes, the checking step may change even when its own code does not. A newer model might recognise more layouts and produce a different format. A revised tool might treat a missing field differently. Moving from a source location to a bare value could leave the payment check without the evidence it used to receive. A version ties each of those changes to the work downstream that depends on it, so the team doing that work knows what behaves differently and what the new version needs.\nThe application needs to identify which capability it used and retain enough context to investigate a regression. Keeping an earlier configuration available can support recovery, provided its dependencies can still be supplied. The practical promise of reuse is less repeated work. Unannounced changes reverse that promise when every consumer has to rediscover the same failure, reconstruct its cause and repair their application separately.\nAdoption gives the description a test\nThe receiving team can now try the capability against a small set of its own permitted documents. Some may match the declared layout; one may use a different currency convention; another may omit a term that the payment check requires. This is where the description becomes useful. It tells the team which result would count as a supported contribution, which case should return an unresolved value and which case needs another adapter or method.\nA failed adoption can improve the shared account. If the consumer had supplied a supported document and lost its source locations, the implementation may need correction. If the document was outside the declared family, a clearer discovery filter could have saved the trial. If the output was faithful but the consumer needed a different question answered, the capability may be working and still be the wrong choice. A network that retains those distinctions can improve discovery without turning every poor fit into a bad rating.\nThis form of adoption is already a useful contribution to the larger ambition. A catalogue can make models, workflows and methods easier to adopt while keeping clear which object is being shared.\nRights travel with the dependency\nA useful configuration may contain a customer\u0027s process. A model may carry a licence with particular limits. A dataset may be available for one purpose without permission for another. A standard interface can connect them while their rights remain different. The consumer needs to know which contribution they may use, how they may change it and what must stay with the original owner.\nDAO Studio\u0027s platform and partner-product distinction made this concrete: the shared platform and the application made for a partner could have different owners. A reusable mechanism could emerge from service work while the partner\u0027s records and particular work remained theirs. That boundary makes a contribution possible without asking people to surrender everything they bring. It also gives the receiving team a clearer account of what they can build upon.\nWhat a network would have to add\nA functioning capability may already be useful to one organisation. A network would need to make something else easier: discovery, comparison, composition, payment, coordination or maintaining a shared account of versions. Contributors need demand; users need capabilities worth adopting. A useful protocol connects those needs to work people can already value, with a reason to participate beyond the hope of a larger network.\nDAOnet explored that protocol ambition through a proposed ledger, memory, observation and execution stack for agents. Its wider goal was cumulative capability: one team’s work becoming a useful contribution to another application. A common record could support part of the coordination, while a catalogue and intelligible interfaces could support others. The choice of mechanism should follow the interaction it improves.\nUseful work can accumulate only if its conditions remain intelligible as it travels. A shared capability should save the next person from repeating the mechanism, not force them to repeat the investigation into what it actually means.\nNakamoto\u0027s Bitcoin paper states the honest computational-majority assumption behind its history-selection argument. Other consensus systems have their own assumptions; the ledger description here does not make them interchangeable.\nAinsworth, Hayase and Srinivasa, Git Re-Basin: Merging Models modulo Permutation Symmetries, studies aligning model units through permutations and merging in weight space. It is a specific model-merging result, not the arbitrary I/K-capacity operation posed here.\n","content":{"attributions":[{"principal":"person:harsh","role":"author"}],"description":"From YojnAI’s memory wrappers to a harder question: how could learned capacities be recombined, and what would useful reuse have to preserve?","id":"content:dao-studio-what-a-github-for-intelligence-must-preserve","keywords":["AI interoperability","AI APIs","neural network composition","agent memory","AI capability reuse","blockchain coordination","capability licences"],"language":"en","lifecycle":"published","modified":"2026-11-28T10:32:50+05:30","presentation":{"theme":"theme:chassis"},"published":"2024-05-28","resolved_route":{"aliases":[],"canonical_url":"https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/","mirrors":[],"output":"collections/protocols-and-reuse/some-things-never-change/index.html","public_url":"https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/","url":"https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/"},"route":{"aliases":[],"mirrors":[],"path":"/collections/protocols-and-reuse/some-things-never-change/"},"schema_type":"Article","site":"site:dao-studio","structure":{"family":{"kind":"article"},"kind":"page"},"title":"Some things never change. It’s time they do…"},"route":{"aliases":[],"canonical_url":"https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/","mirrors":[],"output":"collections/protocols-and-reuse/some-things-never-change/index.html","public_url":"https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/","url":"https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/"}},"search":{"fields":["title","description","keywords","route","body","notes"],"output":"search.json","page":{"content":{"description":"Find pages, articles and collections from DAO Studio.","id":"content:dao-studio-search","language":"en","lifecycle":"published","listing":true,"presentation":{"theme":"theme:chassis"},"resolved_route":{"aliases":[],"canonical_url":"https://daostudio.in/search/","mirrors":[],"output":"search/index.html","public_url":"https://daostudio.in/search/","url":"https://daostudio.in/search/"},"route":{"aliases":[],"mirrors":[],"path":"/search/"},"site":"site:dao-studio","slug":"search","structure":{"family":{"kind":"index"},"kind":"page"},"title":"Search"},"route":{"aliases":[],"canonical_url":"https://daostudio.in/search/","mirrors":[],"output":"search/index.html","public_url":"https://daostudio.in/search/","url":"https://daostudio.in/search/"}},"profile":"english","route":"/search.json","url":"https://daostudio.in/search.json"}}</script>
 
 
 
@@ -357,9 +386,6 @@
   
     
   
-  
-    
-    
   
   
   
@@ -386,6 +412,8 @@
     
   
     
+  <script type="module" src="https:&#x2F;&#x2F;daostudio.in&#x2F;assets&#x2F;analytics-consent.js" async fetchpriority="low"></script>
+    
   
     
   <script type="module" src="https:&#x2F;&#x2F;daostudio.in&#x2F;assets&#x2F;enquiry-context.js" async fetchpriority="low"></script>
@@ -409,7 +437,7 @@
   
 
   
-  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/#article","@type":"Article","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.linkedin.com/in/getharsh/"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-21T09:00:00+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2024-05-28"},"description":"From YojnAI’s memory wrappers to a harder question: how could learned capacities be recombined, and what would useful reuse have to preserve?","headline":"Some things never change. It’s time they do…","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-chassis"}]},"identifier":"content:dao-studio-what-a-github-for-intelligence-must-preserve","inLanguage":"en","isPartOf":[{"@id":"https://daostudio.in/collections/protocols-and-reuse/","@type":"CollectionPage","identifier":"collection:dao-studio-protocols-and-reuse","name":"Protocols and reuse","url":"https://daostudio.in/collections/protocols-and-reuse/"}],"keywords":["AI interoperability","AI APIs","neural network composition","agent memory","AI capability reuse","blockchain coordination","capability licences"],"mainEntityOfPage":{"@id":"https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://daostudio.in/collections/protocols-and-reuse/"},"name":"Protocols and reuse","position":1},{"@type":"ListItem","item":{"@id":"https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/"},"name":"Some things never change. It’s time they do…","position":2}],"numberOfItems":2}],"name":"Some things never change. It’s time they do…","url":"https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/"},"mentions":[{"@id":"https://daostudio.in/daonet/#entity","@type":"CreativeWork","description":"Build on another team’s AI capability with its context, version and agreed use understood across applications.","http://purl.org/dc/terms/isPartOf":{"@id":"https://daostudio.in/#brand"},"identifier":"project:daonet","name":"DAOnet","subjectOf":[{"@id":"https://daostudio.in/daonet/","@type":"CollectionPage","identifier":"content:dao-studio-daonet","name":"DAOnet","url":"https://daostudio.in/daonet/"},{"@id":"https://daostudio.in/daonet/reuse-a-capability/#article","identifier":"content:dao-studio-daonet-docs","name":"Reuse a capability","url":"https://daostudio.in/daonet/reuse-a-capability/"},{"@id":"https://daostudio.in/daonet/mentions/","@type":"CollectionPage","identifier":"content:daonet-mentions","name":"DAOnet mentions","url":"https://daostudio.in/daonet/mentions/"}]}],"name":"Some things never change. It’s time they do…","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"}],"publisher":{"@id":"https://daostudio.in/#organization","@type":"Organization","identifier":"organization:dspl","name":"DAO Studio Private Limited","sameAs":[{"@id":"https://github.com/DAO-Studio"}],"url":"https://daostudio.in/"},"text":"Some things never change. It’s time they do…\nOkay. Before we get into AI interoperability and the possible role of a blockchain, a refresher.\nWhat is a blockchain? In its most rudimentary form, a ledger. A better one, or a worse one, depending on the use case. Cryptography helps participants verify records; a consensus mechanism determines which history they accept. The familiar operations of creating, reading, updating and deleting data take a different shape when participants need to agree on a shared record. “Immutable” is shorthand for resistance to rewriting under the system\u0027s security assumptions, not a magical exemption from attack. Once you have that ledger, you can do cool shit with it. DeFi was all the craze a couple of years before I wrote this in May 2024.\nAnd a neural network? At this level of abstraction, a function approximator. Think of a sine wave and the periodic functions it suggests; then think of aperiodic, linear and nonlinear relationships. Given data spread through an n-dimensional space, can a network learn a useful relationship among the values? Fitting those examples is one part. Generalising beyond them is what makes the result useful. I hear “generation” is all the craze these days.\nCool. That\u0027s it. No more extra-credit assignments from this point on.\nI lied. There\u0027s one more thing.\nWhat\u0027s an API? A defined way for software systems to talk to each other. A really awesome one, sometimes. Its usefulness depends on what it lets the other system do.\nThe interface stayed familiar\nSoftware had decades in which to develop its routines, interfaces, deployment practices and containers. Then the post-2022 AI rush made a familiar neighbourhood model, GPT, everyone\u0027s business. The question I was asking in 2024 was what happened when we took established software interfaces and translated them almost verbatim into this much younger wave of applications.\nDid you read the paragraph above?\nYes or no?\nThat gives us a simple state to reason about. In an ordinary program, we can often name routines, describe their inputs and outputs, and expose the parts another program needs to call. For a fixed set of inputs and state, a deterministic routine produces a fixed result. Randomness and concurrency can complicate that behaviour, while the named routines still give us parts to examine and compose.\nA trained neural network offers a different problem. We can see its architecture and, where available, its parameters. That does not automatically give us a set of independent, named abilities that can be lifted out and used like ordinary routines. Knowing where multiplication occurs is not the same as knowing where “understands a supplier\u0027s exception” lives.\nYet the familiar request-and-response interface is often the first thing we build around it. That is useful. It can also conceal the part we have not learned how to separate.\nConsider Docker and the software engineering practices around containers. They arrived through years of testing, adoption and adjustment. The AI application rush was trying to compress a comparable maturation into a couple of years. Two years versus decades. What could go wrong?\nPlenty.\nZero or one: which part can another system call?\nA modern AI application can look remarkably like an operating system, loosely speaking. Retrieval is part of its input/output path. Context resembles working memory. Agents resemble threads carrying out activities. These are analogies, not literal descriptions of an LLM\u0027s internals, but they help locate the work.\nA model is invoked at a particular point in the agent flow. The orchestration framework supplies context, remembers intermediate results, chooses the next call and eventually returns an answer. Much of the application\u0027s useful behaviour lives in that arrangement around the model.\nNow let a second system call it. Suppose the exposed choices are only:\nZero: call the base language model.\nOne: call the complete orchestrated application and receive its final answer.\nCalling that final endpoint from an ordinary application may be entirely sufficient. But when one agent system needs to work with another, the choice is limiting. It may need the state reached halfway through a task, the evidence already collected, or a callback when a particular agent has finished. Starting again at the base model discards useful work. Calling the final endpoint asks for more work than the receiving system needs.\nThe problem is not that an API is incapable of carrying state. An application can persist memory and expose finer operations. The problem is that a wrapper which exposes only those two endpoints has not done so. Its caller cannot reach the internal memory merely because the application uses agents. And exposing that memory still says nothing about whether learned abilities inside the underlying model are independently reusable.\nWhat we tried with YojnAI\nWith YojnAI, our approach was to wrap memory states in a data structure and keep caching those states so the application could expose callbacks at the agent level. A caller could work with an intermediate state instead of choosing only between the base model and the final orchestration endpoint.\nThis also let us “teach” the invoked LLMs to work with the wrapper\u0027s memory operations during the application flow. The wrapper kept the states; the model could use those operations. That is different from a neural network acquiring a memory subsystem we could lift out and transplant into another model.\nWe built utilities on top of that work and called them Apps. Different story. YojnAI\u0027s application design follows those parts through the work a customer needed to do.\nBut even that approach was not enough for the larger question.\nA third possibility: combine the learned parts\nWhat I really wanted was a third scenario: a subnet of one neural network working with a subnet of another. Not merely their final answers passing through an endpoint. The learned capacities themselves becoming composable.\nImagine a model M1 containing capacities I1, I2, I3, …, In, realised through subnets which might overlap. Another model, M2, contains capacities K1, K2, K3, …, Kn, again potentially overlapping.\nHow would you take K2 from M2, and I2 and I3 from M1, to make M3?\nNote\nNaming a capacity does not isolate it. The notation makes the question easy to write. It does not establish that those capacities are cleanly located, separable or compatible. Overlap is part of the difficulty. Removing the part we call I2 might also remove something I3 relies on. Two representations that work within their own models may not mean the same thing when connected.\nThere are two different times at which we might attempt the combination:\nWhen the combination happens\tThe question it raises\t\nBefore deployment, loosely like compilation\tCan selected learned components be aligned and assembled into a new model which preserves the wanted capacities?\t\nDuring execution, loosely like runtime linking\tCan one running system use a selected learned capacity in another, with the representations, state and dependencies needed for that interaction?\t\nPre-deployment composition is a research problem of its own. Work such as Git Re-Basin examines a particular route to aligning and merging model weights. The runtime question reaches beyond what a request-and-response wrapper has solved. Transporting a message cannot, by itself, discover a decomposition of the learned computation or make incompatible representations fit.\nThat was the force of my complaint about the API model. The familiar interface can carry the eventual interaction. It cannot substitute for understanding what is being composed.\nMy gut said a blockchain might have a role here. A shared record could help parties coordinate contributions, versions or use. It would still need something meaningful to record. The road from a ledger to a working M3 is long and hard.\nThe inquiry continues in The intelligence between the parts. It asks what must pass between learned capacities for their combination to retain meaning. There is also nearer work we can do without claiming to have solved that problem: make the capabilities we already know how to share intelligible to their next user.\nSeveral different things can look like intelligence\nA model, a prompt, a dataset, a workflow and a hosted service can each contribute to a useful result, but the next team receives something different in each case. A dataset provides examples, a prompt supplies instructions in a context and a workflow connects operations. A model contains learned parameters, while an endpoint offers a response with much of its implementation remaining at the provider. These forms carry different dependencies and different opportunities to change the behaviour: adopting a prompt leaves the consumer to supply the model and its context, whereas invoking a service leaves more of the operation with the provider. A useful catalogue makes that contribution and continuing responsibility intelligible, so a team can discover the form it actually needs.\nApplication composition is a nearer form of reuse\nConsider two hypothetical document capabilities. One extracts supplier details from an invoice; another checks a proposed payment against the extracted terms. They can be combined through defined inputs and outputs. The second does not need the first system\u0027s entire internal process, but it does need enough context to know what the result means. Was the supplier identity confirmed or merely inferred? Is a payment date absent, or was extraction unsuccessful? Does the returned value refer to this invoice or another record? Each distinction changes what the checking step can do with the answer.\nA catalogue entry for that invented extraction capability could carry a compact account rather than a promise of general document understanding:\nPart of the capability description\tExample declaration\t\nObject being supplied\tA document-extraction workflow, not a trained subnetwork\t\nInput\tA declared family of invoice documents\t\nOutput\tSupplier fields and payment terms, with source locations and unresolved values\t\nRequired context\tDocument identity, language and the selected workflow version\t\nEvaluation question\tWhether supported examples preserve the fields and evidence needed by the payment check\t\nBoundary\tNo authority to approve or execute a payment\t\nConditions of use\tThe workflow\u0027s licence and dependencies, without any customer\u0027s invoice data\t\nThe next component can now ask a particular question of the output. An absent payment date can remain unresolved rather than masquerade as a zero or an extraction success. Another document layout gives the receiving team a case to test, not a reason to assume the same result. The description supplies a starting point for adoption; the receiving application still has to examine the contribution in its own setting.\nVersioning is a relationship with downstream work\nIf the extraction changes, the checking step may change even when its own code does not. A newer model might recognise more layouts and produce a different format. A revised tool might treat a missing field differently. Moving from a source location to a bare value could leave the payment check without the evidence it used to receive. Versioning connects those changes to the downstream work that depends on them; its value comes from identifying relevant behaviour and requirements.\nThe application needs to identify which capability it used and retain enough context to investigate a regression. Keeping an earlier configuration available can support recovery, provided its dependencies can still be supplied. The practical promise of reuse is less repeated work. Unannounced changes reverse that promise when every consumer has to rediscover the same failure, reconstruct its cause and repair their application separately.\nAdoption gives the description a test\nThe receiving team can now try the capability against a small set of its own permitted documents. Some may match the declared layout; one may use a different currency convention; another may omit a term that the payment check requires. This is where the description becomes useful. It tells the team which result would count as a supported contribution, which case should return an unresolved value and which case needs another adapter or method.\nA failed adoption can improve the shared account. If the consumer had supplied a supported document and lost its source locations, the implementation may need correction. If the document was outside the declared family, a clearer discovery filter could have saved the trial. If the output was faithful but the consumer needed a different question answered, the capability may be working and still be the wrong choice. A network that retains those distinctions can improve discovery without turning every poor fit into a bad rating.\nThis form of adoption is already a useful contribution to the larger ambition. A catalogue can make models, workflows and methods easier to adopt while keeping clear which object is being shared.\nRights travel with the dependency\nA useful configuration may contain a customer\u0027s process. A model may carry a licence with particular limits. A dataset may be available for one purpose without permission for another. A standard interface can connect them while their rights remain different. The consumer needs to know which contribution they may use, how they may change it and what must stay with the original owner.\nDAO Studio\u0027s platform and partner-product distinction made this concrete: the shared platform and the application made for a partner could have different owners. A reusable mechanism could emerge from service work while the partner\u0027s records and particular work remained theirs. That boundary makes a contribution possible without asking people to surrender everything they bring. It also gives the receiving team a clearer account of what they can build upon.\nWhat a network would have to add\nA functioning capability may already be useful to one organisation. A network would need to make something else easier: discovery, comparison, composition, payment, coordination or maintaining a shared account of versions. Contributors need demand; users need capabilities worth adopting. A useful protocol connects those needs to work people can already value, with a reason to participate beyond the hope of a larger network.\nDAOnet explored that protocol ambition through a proposed ledger, memory, observation and execution stack for agents. The wider goal was cumulative capability: one team’s work becoming a useful contribution to another application. A common record could support part of the coordination, while a catalogue and intelligible interfaces could support others. The choice of mechanism should follow the interaction it improves.\nUseful work can accumulate only if its conditions remain intelligible as it travels. A shared capability should save the next person from repeating the mechanism, not force them to repeat the investigation into what it actually means.\nNakamoto\u0027s Bitcoin paper states the honest computational-majority assumption behind its history-selection argument. Other consensus systems have their own assumptions; the ledger description here does not make them interchangeable.\nAinsworth, Hayase and Srinivasa, Git Re-Basin: Merging Models modulo Permutation Symmetries, studies aligning model units through permutations and merging in weight space. It is a specific model-merging result, not the arbitrary I/K-capacity operation posed here.\n","url":"https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/","usageInfo":{"@id":"https://daostudio.in/terms/"}}</script>
+  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/#article","@type":"Article","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2024-05-28"},"description":"From YojnAI’s memory wrappers to a harder question: how could learned capacities be recombined, and what would useful reuse have to preserve?","headline":"Some things never change. It’s time they do…","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-chassis"}]},"identifier":"content:dao-studio-what-a-github-for-intelligence-must-preserve","inLanguage":"en","isPartOf":[{"@id":"https://daostudio.in/collections/protocols-and-reuse/","@type":"CollectionPage","identifier":"collection:dao-studio-protocols-and-reuse","name":"Protocols and reuse","url":"https://daostudio.in/collections/protocols-and-reuse/"}],"keywords":["AI interoperability","AI APIs","neural network composition","agent memory","AI capability reuse","blockchain coordination","capability licences"],"mainEntityOfPage":{"@id":"https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://daostudio.in/collections/protocols-and-reuse/"},"name":"Protocols and reuse","position":1},{"@type":"ListItem","item":{"@id":"https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/"},"name":"Some things never change. It’s time they do…","position":2}],"numberOfItems":2}],"name":"Some things never change. It’s time they do…","url":"https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/"},"mentions":[{"@id":"https://daostudio.in/daonet/#entity","@type":"CreativeWork","description":"DAOnet is DAO Studio’s protocol design for building on another team’s AI capability with its context, version and agreed use understood across applications; no marketplace runs.","http://purl.org/dc/terms/isPartOf":{"@id":"https://daostudio.in/#brand"},"identifier":"project:daonet","name":"DAOnet","subjectOf":[{"@id":"https://daostudio.in/daonet/","@type":"CollectionPage","identifier":"content:dao-studio-daonet","name":"DAOnet","url":"https://daostudio.in/daonet/"},{"@id":"https://daostudio.in/daonet/reuse-a-capability/#article","identifier":"content:dao-studio-daonet-docs","name":"Reuse a capability","url":"https://daostudio.in/daonet/reuse-a-capability/"},{"@id":"https://daostudio.in/daonet/mentions/","@type":"CollectionPage","identifier":"content:daonet-mentions","name":"DAOnet mentions","url":"https://daostudio.in/daonet/mentions/"}]}],"name":"Some things never change. It’s time they do…","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"}],"publisher":{"@id":"https://daostudio.in/#organization","@type":"Organization","identifier":"organization:dspl","name":"DAO Studio Private Limited","sameAs":[{"@id":"https://github.com/DAO-Studio"}],"url":"https://daostudio.in/"},"text":"Some things never change. It’s time they do…\nOkay. Before we get into AI interoperability and the possible role of a blockchain, a refresher.\nWhat is a blockchain? In its most rudimentary form, a ledger. A better one, or a worse one, depending on the use case. Cryptography helps participants verify records; a consensus mechanism determines which history they accept. The familiar operations of creating, reading, updating and deleting data take a different shape when participants need to agree on a shared record. It\u0027s immutable, as long as its security assumptions hold. Once you have that ledger, you can do cool shit with it. DeFi was all the craze a couple of years before I wrote this in May 2024.\nAnd a neural network? At this level of abstraction, a function approximator. Think of a sine wave and the periodic functions it suggests; then think of aperiodic, linear and nonlinear relationships. Given data spread through an n-dimensional space, can a network learn a useful relationship among the values? Fitting those examples is one part. Generalising beyond them is what makes the result useful. I hear “generation” is all the craze these days.\nCool. That\u0027s it. No more extra-credit assignments from this point on.\nI lied. There\u0027s one more thing.\nWhat\u0027s an API? A defined way for software systems to talk to each other. A really awesome one, sometimes. Its usefulness depends on what it lets the other system do.\nThe interface stayed familiar\nSoftware had decades in which to develop its routines, interfaces, deployment practices and containers. Then the post-2022 AI rush made a familiar neighbourhood model, GPT, everyone\u0027s business. The question I was asking in 2024 was what happened when we took established software interfaces and translated them almost verbatim into this much younger wave of applications.\nDid you read the paragraph above?\nYes or no?\nThat yes or no is what the cool kids call determinism. In an ordinary program, we can often name routines, describe their inputs and outputs, and expose the parts another program needs to call. For a fixed set of inputs and state, a deterministic routine produces a fixed result. Randomness and concurrency can complicate that behaviour, while the named routines still give us parts to examine and compose.\nA trained neural network offers a different problem. We can see its architecture and, where available, its parameters. That does not automatically give us a set of independent, named abilities that can be lifted out and used like ordinary routines. Knowing where multiplication occurs is not the same as knowing where “understands a supplier\u0027s exception” lives.\nYet the familiar request-and-response interface is often the first thing we build around it. That is useful. It can also conceal the part we have not learned how to separate.\nConsider Docker and the software engineering practices around containers. They arrived through years of testing, adoption and adjustment. The AI application rush was trying to compress a comparable maturation into a couple of years. Two years versus decades. What could go wrong?\nPlenty.\nZero or one: which part can another system call?\nA modern AI application can look remarkably like an operating system, loosely speaking. Retrieval is part of its input/output path. Context resembles working memory. Agents resemble threads carrying out activities. The analogies help locate the work.\nA model is invoked at a particular point in the agent flow. The orchestration framework supplies context, remembers intermediate results, chooses the next call and eventually returns an answer. Much of the application\u0027s useful behaviour lives in that arrangement around the model.\nNow let a second system call it. Suppose the exposed choices are only:\nZero: call the base language model.\nOne: call the complete orchestrated application and receive its final answer.\nCalling that final endpoint from an ordinary application may be entirely sufficient. But when one agent system needs to work with another, the choice is limiting. It may need the state reached halfway through a task, the evidence already collected, or a callback when a particular agent has finished. Starting again at the base model discards useful work. Calling the final endpoint asks for more work than the receiving system needs.\nAn application can persist memory and expose finer operations. A wrapper that exposes only those two endpoints has not, so its caller is left with zero or one. That caller cannot reach the internal memory merely because the application uses agents. And exposing that memory still says nothing about whether learned abilities inside the underlying model are independently reusable.\nWhat we tried with YojnAI\nWith YojnAI, our approach was to wrap memory states in a data structure and keep caching those states so the application could expose callbacks at the agent level. A caller could work with an intermediate state instead of choosing only between the base model and the final orchestration endpoint.\nThis also let us “teach” the invoked LLMs to work with the wrapper\u0027s memory operations during the application flow. The wrapper kept the states; the model could use those operations. That is different from a neural network acquiring a memory subsystem we could lift out and transplant into another model.\nWe built utilities on top of that work and called them Apps. Different story. YojnAI\u0027s application design follows those parts through the work a customer needed to do.\nBut even that approach was not enough for the larger question.\nA third possibility: combine the learned parts\nWhat I really wanted was a third scenario: a subnet of one neural network working with a subnet of another. Not merely their final answers passing through an endpoint. The learned capacities themselves becoming composable.\nImagine a model M1 containing capacities I1, I2, I3, …, In, realised through subnets which might overlap. Another model, M2, contains capacities K1, K2, K3, …, Kn, again potentially overlapping.\nHow would you take K2 from M2, and I2 and I3 from M1, to make M3?\nNote\nNaming a capacity does not isolate it. The notation makes the question easy to write. The hard part is whether those capacities sit in one place, come apart cleanly and fit together, and overlap makes it harder. Removing the part we call I2 might also remove something I3 relies on. Two representations that work within their own models may not mean the same thing when connected.\nThere are two different times at which we might attempt the combination:\nWhen the combination happens\tThe question it raises\t\nBefore deployment, loosely like compilation\tCan selected learned components be aligned and assembled into a new model which preserves the wanted capacities?\t\nDuring execution, loosely like runtime linking\tCan one running system use a selected learned capacity in another, with the representations, state and dependencies needed for that interaction?\t\nPre-deployment composition is a research problem of its own. Work such as Git Re-Basin examines a particular route to aligning and merging model weights. The runtime question reaches beyond what a request-and-response wrapper has solved. Transporting a message cannot, by itself, discover a decomposition of the learned computation or make incompatible representations fit.\nThat was the force of my complaint about the API model. The familiar interface can carry the eventual interaction. It cannot substitute for understanding what is being composed.\nMy gut said a blockchain might have a role here. A shared record could help parties coordinate contributions, versions or use. It would still need something meaningful to record. The road from a ledger to a working M3 is long and hard.\nThe inquiry continues in The intelligence between the parts. It asks what must pass between learned capacities for their combination to retain meaning. There is also nearer work we can do without claiming to have solved that problem: make the capabilities we already know how to share intelligible to their next user.\nSeveral different things can look like intelligence\nA model, a prompt, a dataset, a workflow and a hosted service can each contribute to a useful result, but the next team receives something different in each case. A dataset provides examples, a prompt supplies instructions in a context and a workflow connects operations. A model contains learned parameters, while an endpoint offers a response with much of its implementation remaining at the provider. These forms carry different dependencies and different opportunities to change the behaviour: adopting a prompt leaves the consumer to supply the model and its context, whereas invoking a service leaves more of the operation with the provider. A useful catalogue makes that contribution and continuing responsibility intelligible, so a team can discover the form it actually needs.\nApplication composition is a nearer form of reuse\nConsider two hypothetical document capabilities. One extracts supplier details from an invoice; another checks a proposed payment against the extracted terms. They can be combined through defined inputs and outputs. The second does not need the first system\u0027s entire internal process, but it does need enough context to know what the result means. Was the supplier identity confirmed or merely inferred? Is a payment date absent, or was extraction unsuccessful? Does the returned value refer to this invoice or another record? Each distinction changes what the checking step can do with the answer.\nA catalogue entry for that invented extraction capability could carry a compact account rather than a promise of general document understanding:\nPart of the capability description\tExample declaration\t\nObject being supplied\tA document-extraction workflow, not a trained subnetwork\t\nInput\tA declared family of invoice documents\t\nOutput\tSupplier fields and payment terms, with source locations and unresolved values\t\nRequired context\tDocument identity, language and the selected workflow version\t\nEvaluation question\tWhether supported examples preserve the fields and evidence needed by the payment check\t\nBoundary\tNo authority to approve or execute a payment\t\nConditions of use\tThe workflow\u0027s licence and dependencies, without any customer\u0027s invoice data\t\nThe next component can now ask a particular question of the output. An absent payment date can remain unresolved rather than masquerade as a zero or an extraction success. Another document layout gives the receiving team a case to test, not a reason to assume the same result. The description supplies a starting point for adoption; the receiving application still has to examine the contribution in its own setting.\nVersioning is a relationship with downstream work\nIf the extraction changes, the checking step may change even when its own code does not. A newer model might recognise more layouts and produce a different format. A revised tool might treat a missing field differently. Moving from a source location to a bare value could leave the payment check without the evidence it used to receive. A version ties each of those changes to the work downstream that depends on it, so the team doing that work knows what behaves differently and what the new version needs.\nThe application needs to identify which capability it used and retain enough context to investigate a regression. Keeping an earlier configuration available can support recovery, provided its dependencies can still be supplied. The practical promise of reuse is less repeated work. Unannounced changes reverse that promise when every consumer has to rediscover the same failure, reconstruct its cause and repair their application separately.\nAdoption gives the description a test\nThe receiving team can now try the capability against a small set of its own permitted documents. Some may match the declared layout; one may use a different currency convention; another may omit a term that the payment check requires. This is where the description becomes useful. It tells the team which result would count as a supported contribution, which case should return an unresolved value and which case needs another adapter or method.\nA failed adoption can improve the shared account. If the consumer had supplied a supported document and lost its source locations, the implementation may need correction. If the document was outside the declared family, a clearer discovery filter could have saved the trial. If the output was faithful but the consumer needed a different question answered, the capability may be working and still be the wrong choice. A network that retains those distinctions can improve discovery without turning every poor fit into a bad rating.\nThis form of adoption is already a useful contribution to the larger ambition. A catalogue can make models, workflows and methods easier to adopt while keeping clear which object is being shared.\nRights travel with the dependency\nA useful configuration may contain a customer\u0027s process. A model may carry a licence with particular limits. A dataset may be available for one purpose without permission for another. A standard interface can connect them while their rights remain different. The consumer needs to know which contribution they may use, how they may change it and what must stay with the original owner.\nDAO Studio\u0027s platform and partner-product distinction made this concrete: the shared platform and the application made for a partner could have different owners. A reusable mechanism could emerge from service work while the partner\u0027s records and particular work remained theirs. That boundary makes a contribution possible without asking people to surrender everything they bring. It also gives the receiving team a clearer account of what they can build upon.\nWhat a network would have to add\nA functioning capability may already be useful to one organisation. A network would need to make something else easier: discovery, comparison, composition, payment, coordination or maintaining a shared account of versions. Contributors need demand; users need capabilities worth adopting. A useful protocol connects those needs to work people can already value, with a reason to participate beyond the hope of a larger network.\nDAOnet explored that protocol ambition through a proposed ledger, memory, observation and execution stack for agents. Its wider goal was cumulative capability: one team’s work becoming a useful contribution to another application. A common record could support part of the coordination, while a catalogue and intelligible interfaces could support others. The choice of mechanism should follow the interaction it improves.\nUseful work can accumulate only if its conditions remain intelligible as it travels. A shared capability should save the next person from repeating the mechanism, not force them to repeat the investigation into what it actually means.\nNakamoto\u0027s Bitcoin paper states the honest computational-majority assumption behind its history-selection argument. Other consensus systems have their own assumptions; the ledger description here does not make them interchangeable.\nAinsworth, Hayase and Srinivasa, Git Re-Basin: Merging Models modulo Permutation Symmetries, studies aligning model units through permutations and merging in weight space. It is a specific model-merging result, not the arbitrary I/K-capacity operation posed here.\n","url":"https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/","usageInfo":{"@id":"https://daostudio.in/terms/"}}</script>
   
 
   
@@ -501,6 +529,8 @@
 
 
 
+
+
 >DAO Studio</a>
     
 
@@ -527,6 +557,8 @@
 
 
 
+
+
 ><span class="shell__icon shell__icon--search" aria-hidden="true"></span><kbd data-search-shortcut aria-hidden="true">⌘ K</kbd></a>
   
 
@@ -541,6 +573,7 @@
     <nav class="frame__nav" id="publication-navigation" aria-label="Primary navigation">
       <ul>
       
+        
         
         
         <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;" 
@@ -563,8 +596,12 @@
 
 
 
->Home</a><p class="frame__destination-description">Make AI useful through composed applications, coordinated response and capabilities others can build upon.</p></li>
+
+
+>Home</a><p class="frame__destination-description">DAO Studio makes AI useful through composed applications, coordinated response and capabilities others can build upon. Its products are paused and remain available through RawThoughts consulting.</p></li>
+        
       
+        
         
         
         <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;collections&#x2F;" 
@@ -587,8 +624,12 @@
 
 
 
+
+
  aria-current="location">Thoughts</a><p class="frame__destination-description">Three inquiries from the studio&#x27;s products: how an incident is carried from request to response, how people join an application while it is working and what a capability must preserve to serve another team. Standalone essays are on the Blog.</p></li>
+        
       
+        
         
         
         <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;blog&#x2F;" 
@@ -611,8 +652,12 @@
 
 
 
+
+
 >Blog</a><p class="frame__destination-description">Composition, feedback, response and the questions behind DAO Studio&#x27;s work.</p></li>
+        
       
+        
         
         
         <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;about&#x2F;" 
@@ -635,7 +680,10 @@
 
 
 
+
+
 >About</a><p class="frame__destination-description">How an ambition to help people create decentralised, autonomous organisations became three ways to make AI capability useful.</p></li>
+        
       
       </ul>
     </nav>
@@ -668,6 +716,11 @@
   <script>try{var h=document.currentScript.previousElementSibling,u=h&&h.querySelector(".frame__menu"),n=h&&h.querySelector(".frame__nav");if(u&&n){u.hidden=false;var c=getComputedStyle(u).display!=="none";h.setAttribute("data-navigation-mode",c?"compact":"direct");u.setAttribute("aria-expanded",String(!c));n.setAttribute("data-collapsed",String(c))}if(h){var s=h.getBoundingClientRect().height,d=document.documentElement;d.style.setProperty("--frame-header-height",s+"px");d.style.setProperty("--frame-chrome",(["fixed","sticky"].includes(getComputedStyle(h).position)?s:0)+"px")}}catch(x){}</script>
 
   <main id="main" tabindex="-1" data-structure="page" data-family="article" data-selection-scope>
+    
+    
+    
+    
+    <p hidden data-reading-cache-status>Showing a saved copy. Reload when you’re back online.</p>
     
     
     <span id="reading-overflow-label" hidden>Scroll sideways to see the rest. Use the arrow keys when focused.</span>
@@ -726,6 +779,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -805,6 +860,8 @@
 
 
 
+
+
 >A court before the consequence</a></li>
         
         </ul>
@@ -827,6 +884,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -894,6 +953,8 @@
 
 
 
+
+
 >The interface stayed familiar</a></li>
         
       
@@ -911,6 +972,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -938,6 +1001,8 @@
 
 
 
+
+
 >What we tried with YojnAI</a></li>
         
       
@@ -955,6 +1020,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -982,6 +1049,8 @@
 
 
 
+
+
 >Several different things can look like intelligence</a></li>
         
       
@@ -999,6 +1068,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1026,6 +1097,8 @@
 
 
 
+
+
 >Versioning is a relationship with downstream work</a></li>
         
       
@@ -1043,6 +1116,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1070,6 +1145,8 @@
 
 
 
+
+
 >Rights travel with the dependency</a></li>
         
       
@@ -1087,6 +1164,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1112,8 +1191,13 @@
 
       </div>
       
-      <div class="publication-body"><p>Okay. Before we get into AI interoperability and the possible role of a blockchain, a refresher.</p>
-<p>What is a blockchain? In its most rudimentary form, a ledger. A better one, or a worse one, depending on the use case. Cryptography helps participants verify records; a consensus mechanism determines which history they accept. The familiar operations of creating, reading, updating and deleting data take a different shape when participants need to agree on a shared record. “Immutable” is shorthand for resistance to rewriting under the system's security assumptions, not a magical exemption from attack.<sup class="footnote-ref"><a href="#fn-note-6c6564676572" id="fnref-note-6c6564676572" data-footnote-ref>1</a></sup> Once you have that ledger, you can do cool shit with it. DeFi was all the craze a couple of years before I wrote this in May 2024.</p>
+      
+
+  
+  
+
+<div class="publication-body"><p>Okay. Before we get into AI interoperability and the possible role of a blockchain, a refresher.</p>
+<p>What is a blockchain? In its most rudimentary form, a ledger. A better one, or a worse one, depending on the use case. Cryptography helps participants verify records; a consensus mechanism determines which history they accept. The familiar operations of creating, reading, updating and deleting data take a different shape when participants need to agree on a shared record. It's immutable, as long as its security assumptions hold.<sup class="footnote-ref"><a href="#fn-note-6c6564676572" id="fnref-note-6c6564676572" data-footnote-ref>1</a></sup> Once you have that ledger, you can do cool shit with it. DeFi was all the craze a couple of years before I wrote this in May 2024.</p>
 <p>And a neural network? At this level of abstraction, a function approximator. Think of a sine wave and the periodic functions it suggests; then think of aperiodic, linear and nonlinear relationships. Given data spread through an n-dimensional space, can a network learn a useful relationship among the values? Fitting those examples is one part. Generalising beyond them is what makes the result useful. I hear “generation” is all the craze these days.</p>
 <p>Cool. That's it. No more extra-credit assignments from this point on.</p>
 <p>I lied. There's one more thing.</p>
@@ -1122,13 +1206,13 @@
 <p>Software had decades in which to develop its routines, interfaces, deployment practices and containers. Then the post-2022 AI rush made a familiar neighbourhood model, GPT, everyone's business. The question I was asking in 2024 was what happened when we took established software interfaces and translated them almost verbatim into this much younger wave of applications.</p>
 <p>Did you read the paragraph above?</p>
 <p>Yes or no?</p>
-<p>That gives us a simple state to reason about. In an ordinary program, we can often name routines, describe their inputs and outputs, and expose the parts another program needs to call. For a fixed set of inputs and state, a deterministic routine produces a fixed result. Randomness and concurrency can complicate that behaviour, while the named routines still give us parts to examine and compose.</p>
+<p>That yes or no is what the cool kids call determinism. In an ordinary program, we can often name routines, describe their inputs and outputs, and expose the parts another program needs to call. For a fixed set of inputs and state, a deterministic routine produces a fixed result. Randomness and concurrency can complicate that behaviour, while the named routines still give us parts to examine and compose.</p>
 <p>A trained neural network offers a different problem. We can see its architecture and, where available, its parameters. That does not automatically give us a set of independent, named abilities that can be lifted out and used like ordinary routines. Knowing where multiplication occurs is not the same as knowing where “understands a supplier's exception” lives.</p>
 <p>Yet the familiar request-and-response interface is often the first thing we build around it. That is useful. It can also conceal the part we have not learned how to separate.</p>
 <p>Consider Docker and the software engineering practices around containers. They arrived through years of testing, adoption and adjustment. The AI application rush was trying to compress a comparable maturation into a couple of years. Two years versus decades. What could go wrong?</p>
 <p>Plenty.</p>
 <h2 id="zero-or-one-which-part-can-another-system-call">Zero or one: which part can another system call?</h2>
-<p>A modern AI application can look remarkably like an operating system, loosely speaking. Retrieval is part of its input/output path. Context resembles working memory. Agents resemble threads carrying out activities. These are analogies, not literal descriptions of an LLM's internals, but they help locate the work.</p>
+<p>A modern AI application can look remarkably like an operating system, loosely speaking. Retrieval is part of its input/output path. Context resembles working memory. Agents resemble threads carrying out activities. The analogies help locate the work.</p>
 <p>A model is invoked at a particular point in the agent flow. The orchestration framework supplies context, remembers intermediate results, chooses the next call and eventually returns an answer. Much of the application's useful behaviour lives in that arrangement around the model.</p>
 <p>Now let a second system call it. Suppose the exposed choices are only:</p>
 <ul>
@@ -1136,7 +1220,7 @@
 <li><strong>One:</strong> call the complete orchestrated application and receive its final answer.</li>
 </ul>
 <p>Calling that final endpoint from an ordinary application may be entirely sufficient. But when one agent system needs to work with another, the choice is limiting. It may need the state reached halfway through a task, the evidence already collected, or a callback when a particular agent has finished. Starting again at the base model discards useful work. Calling the final endpoint asks for more work than the receiving system needs.</p>
-<p>The problem is not that an API is incapable of carrying state. An application can persist memory and expose finer operations. The problem is that a wrapper which exposes only those two endpoints has not done so. Its caller cannot reach the internal memory merely because the application uses agents. And exposing that memory still says nothing about whether learned abilities inside the underlying model are independently reusable.</p>
+<p>An application can persist memory and expose finer operations. A wrapper that exposes only those two endpoints has not, so its caller is left with zero or one. That caller cannot reach the internal memory merely because the application uses agents. And exposing that memory still says nothing about whether learned abilities inside the underlying model are independently reusable.</p>
 <h2 id="what-we-tried-with-yojnai">What we tried with YojnAI</h2>
 <p>With <a href="https://daostudio.in/yojnai/" data-gazette-link="content:dao-studio-what-a-github-for-intelligence-must-preserve#link-1" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-yojnai" data-gazette-destination-site="site:dao-studio" data-gazette-destination-theme="theme:chassis">YojnAI</a>, our approach was to wrap memory states in a data structure and keep caching those states so the application could expose callbacks at the agent level. A caller could work with an intermediate state instead of choosing only between the base model and the final orchestration endpoint.</p>
 <p>This also let us “teach” the invoked LLMs to work with the wrapper's memory operations during the application flow. The wrapper kept the states; the model could use those operations. That is different from a neural network acquiring a memory subsystem we could lift out and transplant into another model.</p>
@@ -1148,7 +1232,7 @@
 <p>How would you take <strong>K2 from M2, and I2 and I3 from M1, to make M3?</strong></p>
 <div class="markdown-alert markdown-alert-note">
 <p class="markdown-alert-title">Note</p>
-<p><strong>Naming a capacity does not isolate it.</strong> The notation makes the question easy to write. It does not establish that those capacities are cleanly located, separable or compatible. Overlap is part of the difficulty. Removing the part we call I2 might also remove something I3 relies on. Two representations that work within their own models may not mean the same thing when connected.</p>
+<p><strong>Naming a capacity does not isolate it.</strong> The notation makes the question easy to write. The hard part is whether those capacities sit in one place, come apart cleanly and fit together, and overlap makes it harder. Removing the part we call I2 might also remove something I3 relies on. Two representations that work within their own models may not mean the same thing when connected.</p>
 </div>
 <p>There are two different times at which we might attempt the combination:</p>
 <div data-gazette-table>
@@ -1222,7 +1306,7 @@
 </div>
 <p>The next component can now ask a particular question of the output. An absent payment date can remain unresolved rather than masquerade as a zero or an extraction success. Another document layout gives the receiving team a case to test, not a reason to assume the same result. The description supplies a starting point for adoption; the receiving application still has to examine the contribution in its own setting.</p>
 <h2 id="versioning-is-a-relationship-with-downstream-work">Versioning is a relationship with downstream work</h2>
-<p>If the extraction changes, the checking step may change even when its own code does not. A newer model might recognise more layouts and produce a different format. A revised tool might treat a missing field differently. Moving from a source location to a bare value could leave the payment check without the evidence it used to receive. Versioning connects those changes to the downstream work that depends on them; its value comes from identifying relevant behaviour and requirements.</p>
+<p>If the extraction changes, the checking step may change even when its own code does not. A newer model might recognise more layouts and produce a different format. A revised tool might treat a missing field differently. Moving from a source location to a bare value could leave the payment check without the evidence it used to receive. A version ties each of those changes to the work downstream that depends on it, so the team doing that work knows what behaves differently and what the new version needs.</p>
 <p>The application needs to identify which capability it used and retain enough context to investigate a regression. Keeping an earlier configuration available can support recovery, provided its dependencies can still be supplied. The practical promise of reuse is less repeated work. Unannounced changes reverse that promise when every consumer has to rediscover the same failure, reconstruct its cause and repair their application separately.</p>
 <h2 id="adoption-gives-the-description-a-test">Adoption gives the description a test</h2>
 <p>The receiving team can now try the capability against a small set of its own permitted documents. Some may match the declared layout; one may use a different currency convention; another may omit a term that the payment check requires. This is where the description becomes useful. It tells the team which result would count as a supported contribution, which case should return an unresolved value and which case needs another adapter or method.</p>
@@ -1233,7 +1317,7 @@
 <p>DAO Studio's platform and partner-product distinction made this concrete: the shared platform and the application made for a partner could have different owners. <a href="https://daostudio.in/blog/turning-service-work-into-reusable-capability/" data-gazette-link="content:dao-studio-what-a-github-for-intelligence-must-preserve#link-4" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-service-to-reusable-capability" data-gazette-destination-site="site:dao-studio" data-gazette-destination-theme="theme:chassis">A reusable mechanism could emerge from service work</a> while the partner's records and particular work remained theirs. That boundary makes a contribution possible without asking people to surrender everything they bring. It also gives the receiving team a clearer account of what they can build upon.</p>
 <h2 id="what-a-network-would-have-to-add">What a network would have to add</h2>
 <p>A functioning capability may already be useful to one organisation. A network would need to make something else easier: discovery, comparison, composition, payment, coordination or maintaining a shared account of versions. Contributors need demand; users need capabilities worth adopting. A useful protocol connects those needs to work people can already value, with a reason to participate beyond the hope of a larger network.</p>
-<p><a href="https://daostudio.in/daonet/" data-gazette-link="content:dao-studio-what-a-github-for-intelligence-must-preserve#link-5" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-daonet" data-gazette-destination-site="site:dao-studio" data-gazette-destination-theme="theme:chassis">DAOnet</a> explored that protocol ambition through a proposed ledger, memory, observation and execution stack for agents. The wider goal was cumulative capability: one team’s work becoming a useful contribution to another application. A <a href="https://daostudio.in/collections/protocols-and-reuse/a-court-before-the-consequence/when-an-approval-reaches-the-effect/" data-gazette-link="content:dao-studio-what-a-github-for-intelligence-must-preserve#link-6" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-approval-effect" data-gazette-destination-site="site:dao-studio" data-gazette-destination-theme="theme:chassis">common record</a> could support part of the coordination, while a catalogue and intelligible interfaces could support others. The choice of mechanism should follow the interaction it improves.</p>
+<p><a href="https://daostudio.in/daonet/" data-gazette-link="content:dao-studio-what-a-github-for-intelligence-must-preserve#link-5" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-daonet" data-gazette-destination-site="site:dao-studio" data-gazette-destination-theme="theme:chassis">DAOnet</a> explored that protocol ambition through a proposed ledger, memory, observation and execution stack for agents. Its wider goal was cumulative capability: one team’s work becoming a useful contribution to another application. A <a href="https://daostudio.in/collections/protocols-and-reuse/a-court-before-the-consequence/when-an-approval-reaches-the-effect/" data-gazette-link="content:dao-studio-what-a-github-for-intelligence-must-preserve#link-6" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-approval-effect" data-gazette-destination-site="site:dao-studio" data-gazette-destination-theme="theme:chassis">common record</a> could support part of the coordination, while a catalogue and intelligible interfaces could support others. The choice of mechanism should follow the interaction it improves.</p>
 <p>Useful work can accumulate only if its conditions remain intelligible as it travels. A shared capability should save the next person from repeating the mechanism, not force them to repeat the investigation into what it actually means.</p>
 <section class="footnotes" data-footnotes>
 <ol>
@@ -1245,6 +1329,10 @@
 </li>
 </ol>
 </section>
+
+  <span class="publication-depth" aria-hidden="true">
+    <span data-reading-depth="25"></span><span data-reading-depth="50"></span><span data-reading-depth="75"></span><span data-reading-depth="100"></span>
+  </span>
 </div>
 
       
@@ -1266,7 +1354,7 @@
 
 <dl class="reading-credit">
   <div class="reading-byline"><dt>By</dt> <dd>
-<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" 
+<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
 
 
   
@@ -1286,7 +1374,9 @@
  data-gazette-destination-theme="theme:chronicle"
  
 
+
  rel="author"
+
 
 
  aria-describedby=" crossing-description"
@@ -1294,7 +1384,7 @@
 </dd></div>
   
   <div class="reading-date"><dt>Published</dt> <dd><time datetime="2024-05-28">28 May 2024</time></dd></div>
-  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-21T09:00:00+05:30">21 November 2026</time></dd></div>
+  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
 </dl>
 
 
@@ -1332,6 +1422,8 @@
 
 
 
+
+
 >AI interoperability</a></li>
 
 <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=AI%20APIs" 
@@ -1353,6 +1445,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1384,6 +1478,8 @@
 
 
 
+
+
 >neural network composition</a></li>
 
 <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=agent%20memory" 
@@ -1405,6 +1501,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1436,6 +1534,8 @@
 
 
 
+
+
 >AI capability reuse</a></li>
 
 <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=blockchain%20coordination" 
@@ -1462,6 +1562,8 @@
 
 
 
+
+
 >blockchain coordination</a></li>
 
 <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=capability%20licences" 
@@ -1483,6 +1585,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1549,6 +1653,8 @@
 
 
 
+
+
 >Turning service work into reusable capability</a></h3>
       <p>The second customer&#x27;s similar request reveals which part of a service can become a product.</p>
       
@@ -1574,6 +1680,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1608,9 +1716,11 @@
 
 
 
+
+
  aria-describedby=" crossing-description"
 >The intelligence between the parts</a></h3>
-      <p>An operating-system image led me from composing AI applications to a harder question: what could make several learned capacities useful together?</p>
+      <p>An operating-system image led from composing AI applications to a harder question: what could make several learned capacities useful together?</p>
       
     </li>
   
@@ -1634,6 +1744,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1669,8 +1781,10 @@
 
 
 
+
+
 >DAOnet</a></h3>
-      <p>Build on another team’s AI capability with its context, version and agreed use understood across applications.</p>
+      <p>DAOnet is DAO Studio’s protocol design for building on another team’s AI capability with its context, version and agreed use understood across applications; no marketplace runs.</p>
       
     </li>
   
@@ -1726,6 +1840,8 @@
 
 
 
+
+
  aria-describedby=" crossing-description"
 >Learn More</a>
 </div>
@@ -1739,8 +1855,10 @@
   
 
 
+
 <span id="crossing-description" hidden>Opens another publication</span>
 <span id="external-description" hidden>Leaves this site</span>
+<span id="new-tab-description" hidden>Opens in a new tab</span>
 
 
   
@@ -1756,7 +1874,7 @@
     
     
     
-    <section class="shell__tenant" data-tenant="settings" data-tenant-title="Display settings" hidden>
+    <section class="shell__tenant" data-tenant="settings" data-tenant-title="Settings" hidden>
       <fieldset class="shell__setting" data-setting="color-mode">
         <legend>Colour mode</legend>
         <div class="shell__setting-options">
@@ -1811,6 +1929,52 @@
 
   
 
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+
+
+
+
+<fieldset class="shell__setting" data-analytics-consent aria-describedby="analytics-description"
+  data-status-off="Analytics is off."
+  data-status-loading="Turning analytics on…"
+  data-status-on="Analytics is on for this site. Choose Keep analytics off to stop."
+  data-status-failed="Analytics could not start. It remains off."
+  data-status-reload="Analytics is on for this site. Reload this page to resume measurement here." hidden>
+  <legend>Google Analytics</legend>
+  <p id="analytics-description">May we use Google Analytics to see which pages you read, how far you read and which links you follow? It helps us make the site easier to use and decide what to write about next. The <a href="https:&#x2F;&#x2F;daostudio.in&#x2F;privacy&#x2F;">Privacy notice</a> explains what we collect and how we use it.</p>
+  <div class="shell__setting-options">
+    <label><input type="radio" name="analytics-consent" value="allow">Allow analytics</label>
+    <label><input type="radio" name="analytics-consent" value="decline" checked>Keep analytics off</label>
+  </div>
+  <p class="shell__status" role="status" data-analytics-status>Analytics is off.</p>
+  <p class="shell__status" role="status" data-analytics-storage hidden>Analytics is off. Your browser could not save your choice.</p>
+  <button type="button" class="control control--secondary" data-analytics-reload hidden>Reload page</button>
+  <script type="application/json" data-analytics-binding>{"binding":{"contract":"publication-analytics-v1","measurement_id":"G-ZNG4MF79EH"},"consentVersion":"six-site-funnel-v3","publicPageUrl":"https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/","campaigns":"youtube/social/rawthoughts-ecosystem/getharsh-channel, youtube/social/rawthoughts-ecosystem/rawthoughts-channel, youtube/social/rawthoughts-ecosystem/sleepwalker-channel, linkedin/social/rawthoughts-ecosystem/rawthoughts-page","coordinates":{"site":"site:dao-studio","content":"content:dao-studio-what-a-github-for-intelligence-must-preserve"}}</script>
+</fieldset>
+<div class="analytics-banner-anchor">
+<aside class="analytics-banner" data-analytics-banner aria-labelledby="analytics-banner-title" hidden>
+  <h2 id="analytics-banner-title">Optional analytics</h2>
+  <p>May we use Google Analytics to see which pages you read, how far you read and which links you follow? It helps us make the site easier to use and decide what to write about next. The <a href="https:&#x2F;&#x2F;daostudio.in&#x2F;privacy&#x2F;">Privacy notice</a> explains what we collect and how we use it. You can change your choice in <a href="#analytics-description" data-command-trigger="settings" aria-haspopup="dialog" hidden>Settings</a>.</p>
+  <div class="analytics-banner__choices">
+    <button class="control control--secondary" type="button" data-analytics-choice="allow">Allow analytics</button>
+    <button class="control control--secondary" type="button" data-analytics-choice="decline">Keep analytics off</button>
+  </div>
+  <p role="status" data-analytics-storage hidden>Analytics is off. Your browser could not save your choice.</p>
+</aside>
+</div>
 
 
       
@@ -1884,8 +2048,10 @@
 
 
 
+
+
 >DAO Studio</a>
-        <p class="frame__footer-description">Make AI useful through composed applications, coordinated response and capabilities others can build upon.</p>
+        <p class="frame__footer-description">DAO Studio makes AI useful through composed applications, coordinated response and capabilities others can build upon. Its products are paused and remain available through RawThoughts consulting.</p>
       
       </div>
       
@@ -1912,6 +2078,8 @@
 
 
 
+
+
  aria-describedby=" crossing-description"
 >Gazette</a> · <a class="frame__footer-theme" href="https:&#x2F;&#x2F;github.com&#x2F;getHarshOnline&#x2F;gazette-theme-chassis" 
 
@@ -1924,7 +2092,9 @@
 
 
 
+
  rel=" external"
+
 
 
  aria-describedby=" external-description"
@@ -1951,13 +2121,18 @@
 
 
 
+
  rel=" external"
 
 
+
  aria-describedby=" external-description"
->Email</a></li>
+ class="frame__footer-icon" aria-label="Email"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">Email</span></a></li>
         
         
+          
+          
           
           
           
@@ -1972,11 +2147,41 @@
 
 
 
+
  rel=" external"
 
 
+
  aria-describedby=" external-description"
->GitHub</a></li>
+ class="frame__footer-icon" aria-label="GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">GitHub</span></a></li>
+          
+          
+          
+          
+          
+          
+          <li><a href="https:&#x2F;&#x2F;linkedin.daostudio.in&#x2F;" 
+
+
+
+ data-gazette-destination-kind="external"
+ data-relationship="external"
+
+
+
+
+
+
+ rel=" external"
+
+
+
+ aria-describedby=" external-description"
+ class="frame__footer-icon" aria-label="LinkedIn"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">LinkedIn</span></a></li>
+          
+          
           
           
           
@@ -1992,11 +2197,14 @@
 
 
 
+
  rel=" external"
 
 
+
  aria-describedby=" external-description"
->X</a></li>
+ class="frame__footer-icon" aria-label="X"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">X</span></a></li>
           
           
         
@@ -2049,6 +2257,8 @@
 
 
 
+
+
  aria-describedby=" crossing-description"
 >Services</a></li>
     
@@ -2067,6 +2277,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -2094,9 +2306,12 @@
 
 
 
+
+
 >Terms</a></li>
     
     
+      
       <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;sitemap.xml" 
 
 
@@ -2112,8 +2327,11 @@
 
 
 
+
+
  type="application&#x2F;xml">Sitemap</a></li>
     
+      
       <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;llms.txt" 
 
 
@@ -2129,10 +2347,17 @@
 
 
 
- type="text&#x2F;plain">llms.txt</a></li>
+
+
+ type="text&#x2F;plain" class="frame__footer-icon" aria-label="llms.txt"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M5.5 7a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1zM5 9.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 0 1h-2a.5.5 0 0 1-.5-.5"/>
+  <path d="M9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.5zm0 1v2A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">llms.txt</span></a></li>
     
     
     
+      
+      
+      
       <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;feed.xml" 
 
 
@@ -2145,11 +2370,22 @@
 
 
 
+ rel="alternate"
 
 
 
- type="application&#x2F;atom+xml" rel="alternate">Atom</a></li>
+
+ type="application&#x2F;atom+xml" class="frame__footer-icon" aria-label="Atom"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor">
+    <ellipse cx="8" cy="8" rx="7.25" ry="3"/>
+    <ellipse cx="8" cy="8" rx="7.25" ry="3" transform="rotate(60 8 8)"/>
+    <ellipse cx="8" cy="8" rx="7.25" ry="3" transform="rotate(120 8 8)"/>
+  </g>
+  <circle cx="8" cy="8" r="1"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">Atom</span></a></li>
     
+      
+      
+      
       <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;feed.json" 
 
 
@@ -2162,11 +2398,17 @@
 
 
 
+ rel="alternate"
 
 
 
- type="application&#x2F;feed+json" rel="alternate">JSON Feed</a></li>
+
+ type="application&#x2F;feed+json" class="frame__footer-icon" aria-label="JSON Feed"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M2.114 8.063V7.9c1.005-.102 1.497-.615 1.497-1.6V4.503c0-1.094.39-1.538 1.354-1.538h.273V2h-.376C3.25 2 2.49 2.759 2.49 4.352v1.524c0 1.094-.376 1.456-1.49 1.456v1.299c1.114 0 1.49.362 1.49 1.456v1.524c0 1.593.759 2.352 2.372 2.352h.376v-.964h-.273c-.964 0-1.354-.444-1.354-1.538V9.663c0-.984-.492-1.497-1.497-1.6M13.886 7.9v.163c-1.005.103-1.497.616-1.497 1.6v1.798c0 1.094-.39 1.538-1.354 1.538h-.273v.964h.376c1.613 0 2.372-.759 2.372-2.352v-1.524c0-1.094.376-1.456 1.49-1.456V7.332c-1.114 0-1.49-.362-1.49-1.456V4.352C13.51 2.759 12.75 2 11.138 2h-.376v.964h.273c.964 0 1.354.444 1.354 1.538V6.3c0 .984.492 1.497 1.497 1.6"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">JSON Feed</span></a></li>
     
+      
+      
+      
       <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;rss.xml" 
 
 
@@ -2179,10 +2421,14 @@
 
 
 
+ rel="alternate"
 
 
 
- type="application&#x2F;rss+xml" rel="alternate">RSS</a></li>
+
+ type="application&#x2F;rss+xml" class="frame__footer-icon" aria-label="RSS"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M14 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1zM2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z"/>
+  <path d="M5.5 12a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m-3-8.5a1 1 0 0 1 1-1c5.523 0 10 4.477 10 10a1 1 0 1 1-2 0 8 8 0 0 0-8-8 1 1 0 0 1-1-1m0 4a1 1 0 0 1 1-1 6 6 0 0 1 6 6 1 1 0 1 1-2 0 4 4 0 0 0-4-4 1 1 0 0 1-1-1"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">RSS</span></a></li>
     
     
     </ul>

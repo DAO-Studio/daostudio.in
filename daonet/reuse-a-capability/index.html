@@ -14,6 +14,12 @@
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#e9eee9">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1813">
   
+  
+  
+  
+    
+    
+  
   <title>Reuse a capability</title>
   
     
@@ -193,6 +199,13 @@
   
   
   
+  
+  
+    
+  
+  
+  
+    
     
     
     
@@ -200,15 +213,9 @@
     
     
     
-  
-    
-    
     
   
     
-    
-    
-  
     
     
     
@@ -216,15 +223,9 @@
     
     
     
-  
-    
-    
     
   
     
-    
-    
-  
     
     
     
@@ -232,15 +233,9 @@
     
     
     
-  
-    
-    
     
   
     
-    
-    
-  
     
     
     
@@ -248,11 +243,44 @@
     
     
     
+    
+  
+    
+    
+    
+    
   
     
     
     
+    
   
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
     
     
     
@@ -272,6 +300,7 @@
   
   
   <script type="importmap">{"imports":{"@base/ambient-video":"https://daostudio.in/assets/ambient-video.js","@base/analytics":"https://daostudio.in/assets/analytics-sdk.js","@base/search":"https://daostudio.in/assets/search.js","@base/search-sdk":"https://daostudio.in/assets/search-sdk.js","@base/settings":"https://daostudio.in/assets/settings.js","@base/video-reveal":"https://daostudio.in/assets/video-reveal.js","@base/webmcp":"https://daostudio.in/assets/webmcp-sdk.js"}}</script>
+    
     
     
     
@@ -348,7 +377,7 @@
   
 
 
-<script type="application/json" id="webmcp-binding">{"binding":{"contract":"publication-webmcp-v1","tools":["current_page","search"]},"currentPage":{"body_text":"Reuse a capability\nAnother team has an invoice-extraction workflow you would like to use. It returns supplier fields and payment terms, with their locations in the document. Your application could use those results to prepare a payment for review. What must travel with the workflow for you to rely on it?\nDAOnet connects discovery and reuse with execution, continuing memory and a shared account of the exchange. It is paused and remains a protocol design; this worked example explains the exchange rather than a running marketplace. Scope for any work on it is agreed through RawThoughts consulting.\nFind out what the workflow returns\nSuppose an invoice says “payment due 30 days after delivery” but gives no delivery date. The workflow should return the term and its location while leaving the due date unresolved. Your application can then ask for the delivery date. A guessed date would conceal the information the reviewer still needs.\nBefore adopting such a capability, the receiving team needs to understand which documents it supports, what it returns and what must be supplied by the application.\nImportant\nCheck both permissions. The workflow\u0027s licence governs reuse of the contribution. Permission to process the customer\u0027s invoices is a separate requirement.\nExtraction supplies information for payment review; it does not approve or execute the payment.\nFollow a version into the receiving application\nCompare two hypothetical versions against the same invoice:\nVersion\tReturned result\tConsequence for payment review\t\nA\tThe payment term, its document location and an unresolved due date\tThe reviewer can inspect the term and request the delivery date.\t\nB\tA proposed date without the supporting term or location\tThe reviewer cannot check where the date came from using this result.\t\nVersion B could support more invoice layouts and still break this application\u0027s review. The team could keep A while its dependencies remain available, or return the invoice for manual handling. “Latest” does not tell a consumer whether a change is suitable.\nTo investigate a later problem, both teams need to identify the version used, the invoice and the returned output. That lets them distinguish an unsupported document from a changed result or an error in the receiving application. Versioning makes those dependencies visible as the capability travels beyond its first use.\nLet use improve the next contribution\nReusing the workflow can also help improve it. In the design, a coordinating agent called CEO GPT arranges agents that use intelligences, the capabilities agents draw on, and playbooks from the marketplace. Their traces pass through DAOnet to ExpertGPT, the design’s name for the human-feedback service, which informs the next intelligences and playbooks offered for reuse.\nIn the invoice example, repeated confusion between a payment term and a delivery date could become a case for review. A reviewer could identify the distinction, help improve the extraction capability or its playbook, and make a revised version available to the next application. The version comparison still matters: receiving an improvement does not mean accepting it blindly.\nThe same traces connect use with credit for the contributors, although the calculation of credit and payment remains open. Recording a trace cannot itself improve a model or determine what somebody is owed; review and evaluation still have work to do.\nAfter discovery: execution, memory and observability\nFinding the workflow is only the start. Configuration connects it to your application; execution runs the chosen operation, such as extracting invoice terms. Memory keeps the invoice and its context connected across requests, so a later delivery date meets the right term.\nBoth teams also need to examine an attempt and its result. If the connection fails, did the request leave your application, did the workflow run, and did its answer return? Observability makes those events available to investigate.\nDAOnet includes a ledger and smart-contract layer for shared transaction arrangements. Which arrangements need a chain, and which could use existing infrastructure, remains open.\nWhat a shared record leaves to judgment\nA shared record could identify the version used, the agreed use and the operation attempted. The payment reviewer still needs the extraction result and enough evidence to decide whether to approve it. Recording an approval also does not tell the participants whether a payment succeeded. They need an account of the result as well as the decision.\nThe choice of infrastructure follows that coordination problem. A common ledger could help participants compare their accounts of an exchange. It cannot supply a missing delivery date, judge an invoice or make an unsupported extraction reliable.\nReuse within one application and across applications\nYojnAI approaches reuse within an application by arranging models, tools and checks for a particular operation. DAOnet\u0027s protocol extends reuse across applications and teams. Its practical question is whether sharing a capability saves the receiving team work while preserving what it needs to understand and review the result.\n","content":{"attributions":[{"principal":"organization:dspl","role":"rights-holder"}],"description":"Follow an invoice-extraction workflow into another application, keeping its version, evidence and terms of use.","documentation":true,"id":"content:dao-studio-daonet-docs","keywords":["AI capability reuse","capability versions","invoice extraction","conditions of use","shared execution records"],"language":"en","lifecycle":"published","presentation":{"theme":"theme:chassis"},"resolved_route":{"aliases":[],"canonical_url":"https://daostudio.in/daonet/reuse-a-capability/","mirrors":[],"output":"daonet/reuse-a-capability/index.html","public_url":"https://daostudio.in/daonet/reuse-a-capability/","url":"https://daostudio.in/daonet/reuse-a-capability/"},"route":{"aliases":[],"mirrors":[],"path":"/daonet/reuse-a-capability/"},"schema_type":"Article","site":"site:dao-studio","structure":{"family":{"kind":"article"},"kind":"page"},"title":"Reuse a capability"},"route":{"aliases":[],"canonical_url":"https://daostudio.in/daonet/reuse-a-capability/","mirrors":[],"output":"daonet/reuse-a-capability/index.html","public_url":"https://daostudio.in/daonet/reuse-a-capability/","url":"https://daostudio.in/daonet/reuse-a-capability/"}},"search":{"fields":["title","description","keywords","route","body","notes"],"output":"search.json","page":{"content":{"description":"Find pages, articles and collections from DAO Studio.","id":"content:dao-studio-search","language":"en","lifecycle":"published","listing":true,"presentation":{"theme":"theme:chassis"},"resolved_route":{"aliases":[],"canonical_url":"https://daostudio.in/search/","mirrors":[],"output":"search/index.html","public_url":"https://daostudio.in/search/","url":"https://daostudio.in/search/"},"route":{"aliases":[],"mirrors":[],"path":"/search/"},"site":"site:dao-studio","slug":"search","structure":{"family":{"kind":"index"},"kind":"page"},"title":"Search"},"route":{"aliases":[],"canonical_url":"https://daostudio.in/search/","mirrors":[],"output":"search/index.html","public_url":"https://daostudio.in/search/","url":"https://daostudio.in/search/"}},"profile":"english","route":"/search.json","url":"https://daostudio.in/search.json"}}</script>
+<script type="application/json" id="webmcp-binding">{"binding":{"contract":"publication-webmcp-v1","tools":["current_page","search"]},"currentPage":{"body_text":"Reuse a capability\nAnother team has an invoice-extraction workflow you would like to use. It returns supplier fields and payment terms, with their locations in the document. Your application could use those results to prepare a payment for review. What must travel with the workflow for you to rely on it?\nDAOnet connects discovery and reuse with execution, continuing memory and a shared account of the exchange. It is a paused protocol design, and no marketplace is running; this worked example follows the exchange the design describes. Scope for any work on it is agreed through RawThoughts consulting.\nFind out what the workflow returns\nSuppose an invoice says “payment due 30 days after delivery” but gives no delivery date. The workflow should return the term and its location while leaving the due date unresolved. Your application can then ask for the delivery date. A guessed date would conceal the information the reviewer still needs.\nBefore adopting such a capability, the receiving team needs to understand which documents it supports, what it returns and what must be supplied by the application.\nImportant\nCheck both permissions. The workflow\u0027s licence governs reuse of the contribution. Permission to process the customer\u0027s invoices is a separate requirement.\nExtraction supplies information for payment review; it does not approve or execute the payment.\nFollow a version into the receiving application\nCompare two hypothetical versions against the same invoice:\nVersion\tReturned result\tConsequence for payment review\t\nA\tThe payment term, its document location and an unresolved due date\tThe reviewer can inspect the term and request the delivery date.\t\nB\tA proposed date without the supporting term or location\tThe reviewer cannot check where the date came from using this result.\t\nVersion B could support more invoice layouts and still break this application\u0027s review. The team could keep A while its dependencies remain available, or return the invoice for manual handling. “Latest” does not tell a consumer whether a change is suitable.\nTo investigate a later problem, both teams need to identify the version used, the invoice and the returned output. That lets them distinguish an unsupported document from a changed result or an error in the receiving application. Versioning makes those dependencies visible as the capability travels beyond its first use.\nAfter discovery: execution, memory and observability\nFinding the workflow and choosing its version are only the start. Configuration connects it to your application; execution runs the chosen operation, such as extracting invoice terms. Memory keeps the invoice and its context connected across requests, so a later delivery date meets the right term.\nBoth teams also need to examine an attempt and its result. If the connection fails, did the request leave your application, did the workflow run, and did its answer return? Observability makes those events available to investigate.\nLet use improve the next contribution\nReusing the workflow can also help improve it. In the design, a coordinating agent called CEO GPT arranges other agents, which draw on intelligences (the capabilities agents use) and on playbooks from the marketplace. Their traces pass through DAOnet to ExpertGPT, the design’s name for the human-feedback service, which informs the next intelligences and playbooks offered for reuse.\nIn the invoice example, repeated confusion between a payment term and a delivery date could become a case for review. A reviewer could identify the distinction, help improve the extraction capability or its playbook, and make a revised version available to the next application. The version comparison matters here too: the receiving team compares the revised version with the one it uses before accepting it.\nThe same traces connect use with credit for the contributors, and how credit and payment are calculated is part of the design work. Recording a trace cannot by itself improve a model or determine what somebody is owed; review and evaluation still have work to do.\nWhat a shared record leaves to judgment\nDAOnet’s design includes a ledger and smart-contract layer for shared transactions. Deciding which transactions need the chain and which ones existing infrastructure can handle is still part of the design work.\nA shared record could identify the version used, the agreed use and the operation attempted. The payment reviewer still needs the extraction result and enough evidence to decide whether to approve it. Recording an approval also does not tell the participants whether a payment succeeded. They need an account of the result as well as the decision.\nThe choice of infrastructure follows that coordination problem. A common ledger could help participants compare their accounts of an exchange. It cannot supply a missing delivery date, judge an invoice or make an unsupported extraction reliable.\nReuse within one application and across applications\nYojnAI approaches reuse within an application by arranging models, tools and checks for a particular operation. DAOnet\u0027s protocol extends reuse across applications and teams. Its practical question is whether sharing a capability saves the receiving team work while preserving what it needs to understand and review the result.\n","content":{"attributions":[{"principal":"organization:dspl","role":"rights-holder"}],"description":"Follow an invoice-extraction workflow into another application, keeping its version, evidence and terms of use.","documentation":true,"id":"content:dao-studio-daonet-docs","keywords":["DAOnet","AI capability reuse","capability versions","invoice extraction","conditions of use","shared execution records"],"language":"en","lifecycle":"published","presentation":{"theme":"theme:chassis"},"resolved_route":{"aliases":[],"canonical_url":"https://daostudio.in/daonet/reuse-a-capability/","mirrors":[],"output":"daonet/reuse-a-capability/index.html","public_url":"https://daostudio.in/daonet/reuse-a-capability/","url":"https://daostudio.in/daonet/reuse-a-capability/"},"route":{"aliases":[],"mirrors":[],"path":"/daonet/reuse-a-capability/"},"schema_type":"Article","site":"site:dao-studio","structure":{"family":{"kind":"article"},"kind":"page"},"title":"Reuse a capability"},"route":{"aliases":[],"canonical_url":"https://daostudio.in/daonet/reuse-a-capability/","mirrors":[],"output":"daonet/reuse-a-capability/index.html","public_url":"https://daostudio.in/daonet/reuse-a-capability/","url":"https://daostudio.in/daonet/reuse-a-capability/"}},"search":{"fields":["title","description","keywords","route","body","notes"],"output":"search.json","page":{"content":{"description":"Find pages, articles and collections from DAO Studio.","id":"content:dao-studio-search","language":"en","lifecycle":"published","listing":true,"presentation":{"theme":"theme:chassis"},"resolved_route":{"aliases":[],"canonical_url":"https://daostudio.in/search/","mirrors":[],"output":"search/index.html","public_url":"https://daostudio.in/search/","url":"https://daostudio.in/search/"},"route":{"aliases":[],"mirrors":[],"path":"/search/"},"site":"site:dao-studio","slug":"search","structure":{"family":{"kind":"index"},"kind":"page"},"title":"Search"},"route":{"aliases":[],"canonical_url":"https://daostudio.in/search/","mirrors":[],"output":"search/index.html","public_url":"https://daostudio.in/search/","url":"https://daostudio.in/search/"}},"profile":"english","route":"/search.json","url":"https://daostudio.in/search.json"}}</script>
 
 
 
@@ -357,9 +386,6 @@
   
     
   
-  
-    
-    
   
   
   
@@ -386,6 +412,8 @@
     
   
     
+  <script type="module" src="https:&#x2F;&#x2F;daostudio.in&#x2F;assets&#x2F;analytics-consent.js" async fetchpriority="low"></script>
+    
   
     
   <script type="module" src="https:&#x2F;&#x2F;daostudio.in&#x2F;assets&#x2F;enquiry-context.js" async fetchpriority="low"></script>
@@ -409,7 +437,7 @@
   
 
   
-  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://daostudio.in/daonet/reuse-a-capability/#article","@type":"Article","about":[{"@id":"https://daostudio.in/daonet/#entity","@type":"CreativeWork","description":"Build on another team’s AI capability with its context, version and agreed use understood across applications.","http://purl.org/dc/terms/isPartOf":{"@id":"https://daostudio.in/#brand"},"identifier":"project:daonet","name":"DAOnet","subjectOf":[{"@id":"https://daostudio.in/daonet/","@type":"CollectionPage","identifier":"content:dao-studio-daonet","name":"DAOnet","url":"https://daostudio.in/daonet/"},{"@id":"https://daostudio.in/daonet/reuse-a-capability/#article","identifier":"content:dao-studio-daonet-docs","name":"Reuse a capability","url":"https://daostudio.in/daonet/reuse-a-capability/"},{"@id":"https://daostudio.in/daonet/mentions/","@type":"CollectionPage","identifier":"content:daonet-mentions","name":"DAOnet mentions","url":"https://daostudio.in/daonet/mentions/"}]}],"copyrightHolder":[{"@id":"https://daostudio.in/#organization"}],"creativeWorkStatus":"published","description":"Follow an invoice-extraction workflow into another application, keeping its version, evidence and terms of use.","headline":"Reuse a capability","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-chassis"}]},"identifier":"content:dao-studio-daonet-docs","inLanguage":"en","isPartOf":[{"@id":"https://daostudio.in/daonet/","@type":"CollectionPage","identifier":"content:dao-studio-daonet","name":"DAOnet","url":"https://daostudio.in/daonet/"}],"keywords":["AI capability reuse","capability versions","invoice extraction","conditions of use","shared execution records"],"mainEntityOfPage":{"@id":"https://daostudio.in/daonet/reuse-a-capability/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://daostudio.in/daonet/"},"name":"DAOnet","position":1},{"@type":"ListItem","item":{"@id":"https://daostudio.in/daonet/reuse-a-capability/"},"name":"Reuse a capability","position":2}],"numberOfItems":2}],"name":"Reuse a capability","relatedLink":["https://daostudio.in/collections/protocols-and-reuse/a-court-before-the-consequence/when-an-approval-reaches-the-effect/","https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/"],"url":"https://daostudio.in/daonet/reuse-a-capability/"},"mentions":[{"@id":"https://daostudio.in/yojnai/#entity","@type":"SoftwareApplication","applicationCategory":"DeveloperApplication","description":"Compose AI applications people can inspect, guide and improve, connecting models and tools to real organisational work.","http://purl.org/dc/terms/isPartOf":{"@id":"https://daostudio.in/#brand"},"identifier":"project:yojnai","name":"YojnAI","subjectOf":[{"@id":"https://daostudio.in/yojnai/","@type":"CollectionPage","identifier":"content:dao-studio-yojnai","name":"YojnAI","url":"https://daostudio.in/yojnai/"},{"@id":"https://daostudio.in/yojnai/compose-inspect-and-improve/#article","identifier":"content:dao-studio-yojnai-docs","name":"Compose, inspect and improve an application","url":"https://daostudio.in/yojnai/compose-inspect-and-improve/"},{"@id":"https://daostudio.in/yojnai/mentions/","@type":"CollectionPage","identifier":"content:yojnai-mentions","name":"YojnAI mentions","url":"https://daostudio.in/yojnai/mentions/"}]}],"name":"Reuse a capability","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"}],"publisher":{"@id":"https://daostudio.in/#organization","@type":"Organization","identifier":"organization:dspl","name":"DAO Studio Private Limited","sameAs":[{"@id":"https://github.com/DAO-Studio"}],"url":"https://daostudio.in/"},"text":"Reuse a capability\nAnother team has an invoice-extraction workflow you would like to use. It returns supplier fields and payment terms, with their locations in the document. Your application could use those results to prepare a payment for review. What must travel with the workflow for you to rely on it?\nDAOnet connects discovery and reuse with execution, continuing memory and a shared account of the exchange. It is paused and remains a protocol design; this worked example explains the exchange rather than a running marketplace. Scope for any work on it is agreed through RawThoughts consulting.\nFind out what the workflow returns\nSuppose an invoice says “payment due 30 days after delivery” but gives no delivery date. The workflow should return the term and its location while leaving the due date unresolved. Your application can then ask for the delivery date. A guessed date would conceal the information the reviewer still needs.\nBefore adopting such a capability, the receiving team needs to understand which documents it supports, what it returns and what must be supplied by the application.\nImportant\nCheck both permissions. The workflow\u0027s licence governs reuse of the contribution. Permission to process the customer\u0027s invoices is a separate requirement.\nExtraction supplies information for payment review; it does not approve or execute the payment.\nFollow a version into the receiving application\nCompare two hypothetical versions against the same invoice:\nVersion\tReturned result\tConsequence for payment review\t\nA\tThe payment term, its document location and an unresolved due date\tThe reviewer can inspect the term and request the delivery date.\t\nB\tA proposed date without the supporting term or location\tThe reviewer cannot check where the date came from using this result.\t\nVersion B could support more invoice layouts and still break this application\u0027s review. The team could keep A while its dependencies remain available, or return the invoice for manual handling. “Latest” does not tell a consumer whether a change is suitable.\nTo investigate a later problem, both teams need to identify the version used, the invoice and the returned output. That lets them distinguish an unsupported document from a changed result or an error in the receiving application. Versioning makes those dependencies visible as the capability travels beyond its first use.\nLet use improve the next contribution\nReusing the workflow can also help improve it. In the design, a coordinating agent called CEO GPT arranges agents that use intelligences, the capabilities agents draw on, and playbooks from the marketplace. Their traces pass through DAOnet to ExpertGPT, the design’s name for the human-feedback service, which informs the next intelligences and playbooks offered for reuse.\nIn the invoice example, repeated confusion between a payment term and a delivery date could become a case for review. A reviewer could identify the distinction, help improve the extraction capability or its playbook, and make a revised version available to the next application. The version comparison still matters: receiving an improvement does not mean accepting it blindly.\nThe same traces connect use with credit for the contributors, although the calculation of credit and payment remains open. Recording a trace cannot itself improve a model or determine what somebody is owed; review and evaluation still have work to do.\nAfter discovery: execution, memory and observability\nFinding the workflow is only the start. Configuration connects it to your application; execution runs the chosen operation, such as extracting invoice terms. Memory keeps the invoice and its context connected across requests, so a later delivery date meets the right term.\nBoth teams also need to examine an attempt and its result. If the connection fails, did the request leave your application, did the workflow run, and did its answer return? Observability makes those events available to investigate.\nDAOnet includes a ledger and smart-contract layer for shared transaction arrangements. Which arrangements need a chain, and which could use existing infrastructure, remains open.\nWhat a shared record leaves to judgment\nA shared record could identify the version used, the agreed use and the operation attempted. The payment reviewer still needs the extraction result and enough evidence to decide whether to approve it. Recording an approval also does not tell the participants whether a payment succeeded. They need an account of the result as well as the decision.\nThe choice of infrastructure follows that coordination problem. A common ledger could help participants compare their accounts of an exchange. It cannot supply a missing delivery date, judge an invoice or make an unsupported extraction reliable.\nReuse within one application and across applications\nYojnAI approaches reuse within an application by arranging models, tools and checks for a particular operation. DAOnet\u0027s protocol extends reuse across applications and teams. Its practical question is whether sharing a capability saves the receiving team work while preserving what it needs to understand and review the result.\n","url":"https://daostudio.in/daonet/reuse-a-capability/","usageInfo":{"@id":"https://daostudio.in/terms/"}}</script>
+  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://daostudio.in/daonet/reuse-a-capability/#article","@type":"Article","about":[{"@id":"https://daostudio.in/daonet/#entity","@type":"CreativeWork","description":"DAOnet is DAO Studio’s protocol design for building on another team’s AI capability with its context, version and agreed use understood across applications; no marketplace runs.","http://purl.org/dc/terms/isPartOf":{"@id":"https://daostudio.in/#brand"},"identifier":"project:daonet","name":"DAOnet","subjectOf":[{"@id":"https://daostudio.in/daonet/","@type":"CollectionPage","identifier":"content:dao-studio-daonet","name":"DAOnet","url":"https://daostudio.in/daonet/"},{"@id":"https://daostudio.in/daonet/reuse-a-capability/#article","identifier":"content:dao-studio-daonet-docs","name":"Reuse a capability","url":"https://daostudio.in/daonet/reuse-a-capability/"},{"@id":"https://daostudio.in/daonet/mentions/","@type":"CollectionPage","identifier":"content:daonet-mentions","name":"DAOnet mentions","url":"https://daostudio.in/daonet/mentions/"}]}],"copyrightHolder":[{"@id":"https://daostudio.in/#organization"}],"creativeWorkStatus":"published","description":"Follow an invoice-extraction workflow into another application, keeping its version, evidence and terms of use.","headline":"Reuse a capability","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-chassis"}]},"identifier":"content:dao-studio-daonet-docs","inLanguage":"en","isPartOf":[{"@id":"https://daostudio.in/daonet/","@type":"CollectionPage","identifier":"content:dao-studio-daonet","name":"DAOnet","url":"https://daostudio.in/daonet/"}],"keywords":["DAOnet","AI capability reuse","capability versions","invoice extraction","conditions of use","shared execution records"],"mainEntityOfPage":{"@id":"https://daostudio.in/daonet/reuse-a-capability/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://daostudio.in/daonet/"},"name":"DAOnet","position":1},{"@type":"ListItem","item":{"@id":"https://daostudio.in/daonet/reuse-a-capability/"},"name":"Reuse a capability","position":2}],"numberOfItems":2}],"name":"Reuse a capability","relatedLink":["https://daostudio.in/collections/protocols-and-reuse/a-court-before-the-consequence/when-an-approval-reaches-the-effect/","https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/"],"url":"https://daostudio.in/daonet/reuse-a-capability/"},"mentions":[{"@id":"https://daostudio.in/yojnai/#entity","@type":"SoftwareApplication","applicationCategory":"DeveloperApplication","description":"YojnAI is DAO Studio’s paused product for composing AI applications that people can inspect, guide and improve, connecting models and tools to real organisational work.","http://purl.org/dc/terms/isPartOf":{"@id":"https://daostudio.in/#brand"},"identifier":"project:yojnai","name":"YojnAI","subjectOf":[{"@id":"https://daostudio.in/yojnai/","@type":"CollectionPage","identifier":"content:dao-studio-yojnai","name":"YojnAI","url":"https://daostudio.in/yojnai/"},{"@id":"https://daostudio.in/yojnai/compose-inspect-and-improve/#article","identifier":"content:dao-studio-yojnai-docs","name":"Compose, inspect and improve an application","url":"https://daostudio.in/yojnai/compose-inspect-and-improve/"},{"@id":"https://daostudio.in/yojnai/mentions/","@type":"CollectionPage","identifier":"content:yojnai-mentions","name":"YojnAI mentions","url":"https://daostudio.in/yojnai/mentions/"}]}],"name":"Reuse a capability","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"}],"publisher":{"@id":"https://daostudio.in/#organization","@type":"Organization","identifier":"organization:dspl","name":"DAO Studio Private Limited","sameAs":[{"@id":"https://github.com/DAO-Studio"}],"url":"https://daostudio.in/"},"text":"Reuse a capability\nAnother team has an invoice-extraction workflow you would like to use. It returns supplier fields and payment terms, with their locations in the document. Your application could use those results to prepare a payment for review. What must travel with the workflow for you to rely on it?\nDAOnet connects discovery and reuse with execution, continuing memory and a shared account of the exchange. It is a paused protocol design, and no marketplace is running; this worked example follows the exchange the design describes. Scope for any work on it is agreed through RawThoughts consulting.\nFind out what the workflow returns\nSuppose an invoice says “payment due 30 days after delivery” but gives no delivery date. The workflow should return the term and its location while leaving the due date unresolved. Your application can then ask for the delivery date. A guessed date would conceal the information the reviewer still needs.\nBefore adopting such a capability, the receiving team needs to understand which documents it supports, what it returns and what must be supplied by the application.\nImportant\nCheck both permissions. The workflow\u0027s licence governs reuse of the contribution. Permission to process the customer\u0027s invoices is a separate requirement.\nExtraction supplies information for payment review; it does not approve or execute the payment.\nFollow a version into the receiving application\nCompare two hypothetical versions against the same invoice:\nVersion\tReturned result\tConsequence for payment review\t\nA\tThe payment term, its document location and an unresolved due date\tThe reviewer can inspect the term and request the delivery date.\t\nB\tA proposed date without the supporting term or location\tThe reviewer cannot check where the date came from using this result.\t\nVersion B could support more invoice layouts and still break this application\u0027s review. The team could keep A while its dependencies remain available, or return the invoice for manual handling. “Latest” does not tell a consumer whether a change is suitable.\nTo investigate a later problem, both teams need to identify the version used, the invoice and the returned output. That lets them distinguish an unsupported document from a changed result or an error in the receiving application. Versioning makes those dependencies visible as the capability travels beyond its first use.\nAfter discovery: execution, memory and observability\nFinding the workflow and choosing its version are only the start. Configuration connects it to your application; execution runs the chosen operation, such as extracting invoice terms. Memory keeps the invoice and its context connected across requests, so a later delivery date meets the right term.\nBoth teams also need to examine an attempt and its result. If the connection fails, did the request leave your application, did the workflow run, and did its answer return? Observability makes those events available to investigate.\nLet use improve the next contribution\nReusing the workflow can also help improve it. In the design, a coordinating agent called CEO GPT arranges other agents, which draw on intelligences (the capabilities agents use) and on playbooks from the marketplace. Their traces pass through DAOnet to ExpertGPT, the design’s name for the human-feedback service, which informs the next intelligences and playbooks offered for reuse.\nIn the invoice example, repeated confusion between a payment term and a delivery date could become a case for review. A reviewer could identify the distinction, help improve the extraction capability or its playbook, and make a revised version available to the next application. The version comparison matters here too: the receiving team compares the revised version with the one it uses before accepting it.\nThe same traces connect use with credit for the contributors, and how credit and payment are calculated is part of the design work. Recording a trace cannot by itself improve a model or determine what somebody is owed; review and evaluation still have work to do.\nWhat a shared record leaves to judgment\nDAOnet’s design includes a ledger and smart-contract layer for shared transactions. Deciding which transactions need the chain and which ones existing infrastructure can handle is still part of the design work.\nA shared record could identify the version used, the agreed use and the operation attempted. The payment reviewer still needs the extraction result and enough evidence to decide whether to approve it. Recording an approval also does not tell the participants whether a payment succeeded. They need an account of the result as well as the decision.\nThe choice of infrastructure follows that coordination problem. A common ledger could help participants compare their accounts of an exchange. It cannot supply a missing delivery date, judge an invoice or make an unsupported extraction reliable.\nReuse within one application and across applications\nYojnAI approaches reuse within an application by arranging models, tools and checks for a particular operation. DAOnet\u0027s protocol extends reuse across applications and teams. Its practical question is whether sharing a capability saves the receiving team work while preserving what it needs to understand and review the result.\n","url":"https://daostudio.in/daonet/reuse-a-capability/","usageInfo":{"@id":"https://daostudio.in/terms/"}}</script>
   
 
   
@@ -501,6 +529,8 @@
 
 
 
+
+
 >DAO Studio</a>
     
 
@@ -527,6 +557,8 @@
 
 
 
+
+
 ><span class="shell__icon shell__icon--search" aria-hidden="true"></span><kbd data-search-shortcut aria-hidden="true">⌘ K</kbd></a>
   
 
@@ -541,6 +573,7 @@
     <nav class="frame__nav" id="publication-navigation" aria-label="Primary navigation">
       <ul>
       
+        
         
         
         <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;" 
@@ -563,8 +596,12 @@
 
 
 
- aria-current="location">Home</a><p class="frame__destination-description">Make AI useful through composed applications, coordinated response and capabilities others can build upon.</p></li>
+
+
+ aria-current="location">Home</a><p class="frame__destination-description">DAO Studio makes AI useful through composed applications, coordinated response and capabilities others can build upon. Its products are paused and remain available through RawThoughts consulting.</p></li>
+        
       
+        
         
         
         <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;collections&#x2F;" 
@@ -587,8 +624,12 @@
 
 
 
+
+
 >Thoughts</a><p class="frame__destination-description">Three inquiries from the studio&#x27;s products: how an incident is carried from request to response, how people join an application while it is working and what a capability must preserve to serve another team. Standalone essays are on the Blog.</p></li>
+        
       
+        
         
         
         <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;blog&#x2F;" 
@@ -611,8 +652,12 @@
 
 
 
+
+
 >Blog</a><p class="frame__destination-description">Composition, feedback, response and the questions behind DAO Studio&#x27;s work.</p></li>
+        
       
+        
         
         
         <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;about&#x2F;" 
@@ -635,7 +680,10 @@
 
 
 
+
+
 >About</a><p class="frame__destination-description">How an ambition to help people create decentralised, autonomous organisations became three ways to make AI capability useful.</p></li>
+        
       
       </ul>
     </nav>
@@ -668,6 +716,11 @@
   <script>try{var h=document.currentScript.previousElementSibling,u=h&&h.querySelector(".frame__menu"),n=h&&h.querySelector(".frame__nav");if(u&&n){u.hidden=false;var c=getComputedStyle(u).display!=="none";h.setAttribute("data-navigation-mode",c?"compact":"direct");u.setAttribute("aria-expanded",String(!c));n.setAttribute("data-collapsed",String(c))}if(h){var s=h.getBoundingClientRect().height,d=document.documentElement;d.style.setProperty("--frame-header-height",s+"px");d.style.setProperty("--frame-chrome",(["fixed","sticky"].includes(getComputedStyle(h).position)?s:0)+"px")}}catch(x){}</script>
 
   <main id="main" tabindex="-1" data-structure="page" data-family="article" data-selection-scope>
+    
+    
+    
+    
+    <p hidden data-reading-cache-status>Showing a saved copy. Reload when you’re back online.</p>
     
     
     <span id="reading-overflow-label" hidden>Scroll sideways to see the rest. Use the arrow keys when focused.</span>
@@ -726,6 +779,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -797,6 +852,8 @@
 
 
 
+
+
 >Collection overview</a>
         
 <ul class="reading-siblings">
@@ -823,6 +880,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -897,6 +956,8 @@
 
 
 
+
+
 >Find out what the workflow returns</a></li>
         
       
@@ -919,29 +980,9 @@
 
 
 
+
+
 >Follow a version into the receiving application</a></li>
-        
-      
-        
-        <li data-heading-level="2"><a href="#let-use-improve-the-next-contribution" 
-
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:dao-studio"
- data-gazette-destination-content="content:dao-studio-daonet-docs"
-
-
- data-gazette-destination-theme="theme:chassis"
- 
-
-
-
-
-
->Let use improve the next contribution</a></li>
         
       
         
@@ -963,7 +1004,33 @@
 
 
 
+
+
 >After discovery: execution, memory and observability</a></li>
+        
+      
+        
+        <li data-heading-level="2"><a href="#let-use-improve-the-next-contribution" 
+
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:dao-studio"
+ data-gazette-destination-content="content:dao-studio-daonet-docs"
+
+
+ data-gazette-destination-theme="theme:chassis"
+ 
+
+
+
+
+
+
+
+>Let use improve the next contribution</a></li>
         
       
         
@@ -980,6 +1047,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1007,6 +1076,8 @@
 
 
 
+
+
 >Reuse within one application and across applications</a></li>
         
       
@@ -1027,8 +1098,13 @@
 
       </div>
       
-      <div class="publication-body"><p>Another team has an invoice-extraction workflow you would like to use. It returns supplier fields and payment terms, with their locations in the document. Your application could use those results to prepare a payment for review. What must travel with the workflow for you to rely on it?</p>
-<p><a href="https://daostudio.in/daonet/" data-gazette-link="content:dao-studio-daonet-docs#link-1" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-daonet" data-gazette-destination-site="site:dao-studio" data-gazette-destination-relationships="collection" data-gazette-destination-theme="theme:chassis">DAOnet</a> connects discovery and reuse with execution, continuing memory and a shared account of the exchange. It is paused and remains a protocol design; this worked example explains the exchange rather than a running marketplace. Scope for any work on it is agreed through <a href="https://rawthoughts.in/services/" data-gazette-link="content:dao-studio-daonet-docs#link-2" data-gazette-destination-kind="cross-site" data-gazette-destination-content="content:rawthoughts-services" data-gazette-destination-site="site:rawthoughts" data-gazette-destination-site-name="RawThoughts" data-gazette-destination-theme="theme:carrier">RawThoughts consulting</a>.</p>
+      
+
+  
+  
+
+<div class="publication-body"><p>Another team has an invoice-extraction workflow you would like to use. It returns supplier fields and payment terms, with their locations in the document. Your application could use those results to prepare a payment for review. What must travel with the workflow for you to rely on it?</p>
+<p><a href="https://daostudio.in/daonet/" data-gazette-link="content:dao-studio-daonet-docs#link-1" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-daonet" data-gazette-destination-site="site:dao-studio" data-gazette-destination-relationships="collection" data-gazette-destination-theme="theme:chassis">DAOnet</a> connects discovery and reuse with execution, continuing memory and a shared account of the exchange. It is a paused protocol design, and no marketplace is running; this worked example follows the exchange the design describes. Scope for any work on it is agreed through <a href="https://rawthoughts.in/services/" data-gazette-link="content:dao-studio-daonet-docs#link-2" data-gazette-destination-kind="cross-site" data-gazette-destination-content="content:rawthoughts-services" data-gazette-destination-site="site:rawthoughts" data-gazette-destination-site-name="RawThoughts" data-gazette-destination-theme="theme:carrier">RawThoughts consulting</a>.</p>
 <h2 id="find-out-what-the-workflow-returns">Find out what the workflow returns</h2>
 <p>Suppose an invoice says “payment due 30 days after delivery” but gives no delivery date. The workflow should return the term and its location while leaving the due date unresolved. Your application can then ask for the delivery date. A guessed date would conceal the information the reviewer still needs.</p>
 <p>Before adopting <a href="https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/" data-gazette-link="content:dao-studio-daonet-docs#link-3" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-what-a-github-for-intelligence-must-preserve" data-gazette-destination-site="site:dao-studio" data-gazette-destination-relationships="related" data-gazette-destination-theme="theme:chassis">such a capability</a>, the receiving team needs to understand which documents it supports, what it returns and what must be supplied by the application.</p>
@@ -1064,19 +1140,23 @@
 </div>
 <p>Version B could support more invoice layouts and still break this application's review. The team could keep A while its dependencies remain available, or return the invoice for manual handling. “Latest” does not tell a consumer whether a change is suitable.</p>
 <p>To investigate a later problem, both teams need to identify the version used, the invoice and the returned output. That lets them distinguish an unsupported document from a changed result or an error in the receiving application. Versioning makes those dependencies visible as the capability travels beyond its first use.</p>
-<h2 id="let-use-improve-the-next-contribution">Let use improve the next contribution</h2>
-<p>Reusing the workflow can also help improve it. In the design, a coordinating agent called CEO GPT arranges agents that use intelligences, the capabilities agents draw on, and playbooks from the marketplace. Their traces pass through DAOnet to ExpertGPT, the design’s name for the human-feedback service, which informs the next intelligences and playbooks offered for reuse.</p>
-<p>In the invoice example, repeated confusion between a payment term and a delivery date could become a case for review. A reviewer could identify the distinction, help improve the extraction capability or its playbook, and make a revised version available to the next application. The version comparison still matters: receiving an improvement does not mean accepting it blindly.</p>
-<p>The same traces connect use with credit for the contributors, although the calculation of credit and payment remains open. Recording a trace cannot itself improve a model or determine what somebody is owed; review and evaluation still have work to do.</p>
 <h2 id="after-discovery-execution-memory-and-observability">After discovery: execution, memory and observability</h2>
-<p>Finding the workflow is only the start. Configuration connects it to your application; <strong>execution</strong> runs the chosen operation, such as extracting invoice terms. <strong>Memory</strong> keeps the invoice and its context connected across requests, so a later delivery date meets the right term.</p>
+<p>Finding the workflow and choosing its version are only the start. Configuration connects it to your application; <strong>execution</strong> runs the chosen operation, such as extracting invoice terms. <strong>Memory</strong> keeps the invoice and its context connected across requests, so a later delivery date meets the right term.</p>
 <p>Both teams also need to examine an attempt and its result. If the connection fails, did the request leave your application, did the workflow run, and did its answer return? <strong>Observability</strong> makes those events available to investigate.</p>
-<p>DAOnet includes a ledger and smart-contract layer for shared transaction arrangements. Which arrangements need a chain, and which could use existing infrastructure, remains open.</p>
+<h2 id="let-use-improve-the-next-contribution">Let use improve the next contribution</h2>
+<p>Reusing the workflow can also help improve it. In the design, a coordinating agent called CEO GPT arranges other agents, which draw on intelligences (the capabilities agents use) and on playbooks from the marketplace. Their traces pass through DAOnet to ExpertGPT, the design’s name for the human-feedback service, which informs the next intelligences and playbooks offered for reuse.</p>
+<p>In the invoice example, repeated confusion between a payment term and a delivery date could become a case for review. A reviewer could identify the distinction, help improve the extraction capability or its playbook, and make a revised version available to the next application. The version comparison matters here too: the receiving team compares the revised version with the one it uses before accepting it.</p>
+<p>The same traces connect use with credit for the contributors, and how credit and payment are calculated is part of the design work. Recording a trace cannot by itself improve a model or determine what somebody is owed; review and evaluation still have work to do.</p>
 <h2 id="what-a-shared-record-leaves-to-judgment">What a shared record leaves to judgment</h2>
+<p>DAOnet’s design includes a ledger and smart-contract layer for shared transactions. Deciding which transactions need the chain and which ones existing infrastructure can handle is still part of the design work.</p>
 <p>A <a href="https://daostudio.in/collections/protocols-and-reuse/a-court-before-the-consequence/when-an-approval-reaches-the-effect/" data-gazette-link="content:dao-studio-daonet-docs#link-4" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-approval-effect" data-gazette-destination-site="site:dao-studio" data-gazette-destination-relationships="related" data-gazette-destination-theme="theme:chassis">shared record</a> could identify the version used, the agreed use and the operation attempted. The payment reviewer still needs the extraction result and enough evidence to decide whether to approve it. Recording an approval also does not tell the participants whether a payment succeeded. They need an account of the result as well as the decision.</p>
 <p>The choice of infrastructure follows that coordination problem. A common ledger could help participants compare their accounts of an exchange. It cannot supply a missing delivery date, judge an invoice or make an unsupported extraction reliable.</p>
 <h2 id="reuse-within-one-application-and-across-applications">Reuse within one application and across applications</h2>
 <p><a href="https://daostudio.in/yojnai/" data-gazette-link="content:dao-studio-daonet-docs#link-5" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-yojnai" data-gazette-destination-site="site:dao-studio" data-gazette-destination-theme="theme:chassis">YojnAI</a> approaches reuse within an application by arranging models, tools and checks for a particular operation. DAOnet's <a href="https://daostudio.in/collections/protocols-and-reuse/" data-gazette-link="content:dao-studio-daonet-docs#link-6" data-gazette-destination-kind="internal-native" data-gazette-destination-content="collection:dao-studio-protocols-and-reuse" data-gazette-destination-site="site:dao-studio" data-gazette-destination-theme="theme:chassis">protocol</a> extends reuse across applications and teams. Its practical question is whether sharing a capability saves the receiving team work while preserving what it needs to understand and review the result.</p>
+
+  <span class="publication-depth" aria-hidden="true">
+    <span data-reading-depth="25"></span><span data-reading-depth="50"></span><span data-reading-depth="75"></span><span data-reading-depth="100"></span>
+  </span>
 </div>
 
       
@@ -1122,6 +1202,8 @@
 
 
 
+
+
 >DAOnet</a></li></ul></dd></div>
   
   
@@ -1136,7 +1218,35 @@
 
 
 
-<details class="reading-keywords"><summary><span>Keywords</span> <span>5</span></summary><ul>
+<details class="reading-keywords"><summary><span>Keywords</span> <span>6</span></summary><ul>
+
+<li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=DAOnet" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:dao-studio"
+ data-gazette-destination-content="content:dao-studio-search"
+
+
+ data-gazette-destination-theme="theme:chassis"
+ 
+
+
+
+
+
+
+
+>DAOnet</a></li>
 
 <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=AI%20capability%20reuse" 
 
@@ -1157,6 +1267,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1188,6 +1300,8 @@
 
 
 
+
+
 >capability versions</a></li>
 
 <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=invoice%20extraction" 
@@ -1209,6 +1323,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1240,6 +1356,8 @@
 
 
 
+
+
 >conditions of use</a></li>
 
 <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=shared%20execution%20records" 
@@ -1261,6 +1379,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1327,6 +1447,8 @@
 
 
 
+
+
 >Some things never change. It’s time they do…</a></h3>
       <p>From YojnAI’s memory wrappers to a harder question: how could learned capacities be recombined, and what would useful reuse have to preserve?</p>
       
@@ -1352,6 +1474,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1387,8 +1511,10 @@
 
 
 
+
+
 >DAOnet</a></h3>
-      <p>Build on another team’s AI capability with its context, version and agreed use understood across applications.</p>
+      <p>DAOnet is DAO Studio’s protocol design for building on another team’s AI capability with its context, version and agreed use understood across applications; no marketplace runs.</p>
       
     </li>
   
@@ -1417,8 +1543,10 @@
 
 
 
+
+
 >YojnAI</a></h3>
-      <p>Compose AI applications people can inspect, guide and improve, connecting models and tools to real organisational work.</p>
+      <p>YojnAI is DAO Studio’s paused product for composing AI applications that people can inspect, guide and improve, connecting models and tools to real organisational work.</p>
       
     </li>
   
@@ -1442,6 +1570,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1504,6 +1634,8 @@
 
 
 
+
+
  aria-describedby=" crossing-description"
 >Learn More</a>
 </div>
@@ -1517,8 +1649,10 @@
   
 
 
+
 <span id="crossing-description" hidden>Opens another publication</span>
 <span id="external-description" hidden>Leaves this site</span>
+<span id="new-tab-description" hidden>Opens in a new tab</span>
 
 
   
@@ -1534,7 +1668,7 @@
     
     
     
-    <section class="shell__tenant" data-tenant="settings" data-tenant-title="Display settings" hidden>
+    <section class="shell__tenant" data-tenant="settings" data-tenant-title="Settings" hidden>
       <fieldset class="shell__setting" data-setting="color-mode">
         <legend>Colour mode</legend>
         <div class="shell__setting-options">
@@ -1589,6 +1723,52 @@
 
   
 
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+
+
+
+
+<fieldset class="shell__setting" data-analytics-consent aria-describedby="analytics-description"
+  data-status-off="Analytics is off."
+  data-status-loading="Turning analytics on…"
+  data-status-on="Analytics is on for this site. Choose Keep analytics off to stop."
+  data-status-failed="Analytics could not start. It remains off."
+  data-status-reload="Analytics is on for this site. Reload this page to resume measurement here." hidden>
+  <legend>Google Analytics</legend>
+  <p id="analytics-description">May we use Google Analytics to see which pages you read, how far you read and which links you follow? It helps us make the site easier to use and decide what to write about next. The <a href="https:&#x2F;&#x2F;daostudio.in&#x2F;privacy&#x2F;">Privacy notice</a> explains what we collect and how we use it.</p>
+  <div class="shell__setting-options">
+    <label><input type="radio" name="analytics-consent" value="allow">Allow analytics</label>
+    <label><input type="radio" name="analytics-consent" value="decline" checked>Keep analytics off</label>
+  </div>
+  <p class="shell__status" role="status" data-analytics-status>Analytics is off.</p>
+  <p class="shell__status" role="status" data-analytics-storage hidden>Analytics is off. Your browser could not save your choice.</p>
+  <button type="button" class="control control--secondary" data-analytics-reload hidden>Reload page</button>
+  <script type="application/json" data-analytics-binding>{"binding":{"contract":"publication-analytics-v1","measurement_id":"G-ZNG4MF79EH"},"consentVersion":"six-site-funnel-v3","publicPageUrl":"https://daostudio.in/daonet/reuse-a-capability/","campaigns":"youtube/social/rawthoughts-ecosystem/getharsh-channel, youtube/social/rawthoughts-ecosystem/rawthoughts-channel, youtube/social/rawthoughts-ecosystem/sleepwalker-channel, linkedin/social/rawthoughts-ecosystem/rawthoughts-page","coordinates":{"site":"site:dao-studio","content":"content:dao-studio-daonet-docs"}}</script>
+</fieldset>
+<div class="analytics-banner-anchor">
+<aside class="analytics-banner" data-analytics-banner aria-labelledby="analytics-banner-title" hidden>
+  <h2 id="analytics-banner-title">Optional analytics</h2>
+  <p>May we use Google Analytics to see which pages you read, how far you read and which links you follow? It helps us make the site easier to use and decide what to write about next. The <a href="https:&#x2F;&#x2F;daostudio.in&#x2F;privacy&#x2F;">Privacy notice</a> explains what we collect and how we use it. You can change your choice in <a href="#analytics-description" data-command-trigger="settings" aria-haspopup="dialog" hidden>Settings</a>.</p>
+  <div class="analytics-banner__choices">
+    <button class="control control--secondary" type="button" data-analytics-choice="allow">Allow analytics</button>
+    <button class="control control--secondary" type="button" data-analytics-choice="decline">Keep analytics off</button>
+  </div>
+  <p role="status" data-analytics-storage hidden>Analytics is off. Your browser could not save your choice.</p>
+</aside>
+</div>
 
 
       
@@ -1662,8 +1842,10 @@
 
 
 
+
+
 >DAO Studio</a>
-        <p class="frame__footer-description">Make AI useful through composed applications, coordinated response and capabilities others can build upon.</p>
+        <p class="frame__footer-description">DAO Studio makes AI useful through composed applications, coordinated response and capabilities others can build upon. Its products are paused and remain available through RawThoughts consulting.</p>
       
       </div>
       
@@ -1690,6 +1872,8 @@
 
 
 
+
+
  aria-describedby=" crossing-description"
 >Gazette</a> · <a class="frame__footer-theme" href="https:&#x2F;&#x2F;github.com&#x2F;getHarshOnline&#x2F;gazette-theme-chassis" 
 
@@ -1702,7 +1886,9 @@
 
 
 
+
  rel=" external"
+
 
 
  aria-describedby=" external-description"
@@ -1729,13 +1915,18 @@
 
 
 
+
  rel=" external"
 
 
+
  aria-describedby=" external-description"
->Email</a></li>
+ class="frame__footer-icon" aria-label="Email"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">Email</span></a></li>
         
         
+          
+          
           
           
           
@@ -1750,11 +1941,41 @@
 
 
 
+
  rel=" external"
 
 
+
  aria-describedby=" external-description"
->GitHub</a></li>
+ class="frame__footer-icon" aria-label="GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">GitHub</span></a></li>
+          
+          
+          
+          
+          
+          
+          <li><a href="https:&#x2F;&#x2F;linkedin.daostudio.in&#x2F;" 
+
+
+
+ data-gazette-destination-kind="external"
+ data-relationship="external"
+
+
+
+
+
+
+ rel=" external"
+
+
+
+ aria-describedby=" external-description"
+ class="frame__footer-icon" aria-label="LinkedIn"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">LinkedIn</span></a></li>
+          
+          
           
           
           
@@ -1770,11 +1991,14 @@
 
 
 
+
  rel=" external"
 
 
+
  aria-describedby=" external-description"
->X</a></li>
+ class="frame__footer-icon" aria-label="X"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">X</span></a></li>
           
           
         
@@ -1827,6 +2051,8 @@
 
 
 
+
+
  aria-describedby=" crossing-description"
 >Services</a></li>
     
@@ -1845,6 +2071,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1872,9 +2100,12 @@
 
 
 
+
+
 >Terms</a></li>
     
     
+      
       <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;sitemap.xml" 
 
 
@@ -1890,8 +2121,11 @@
 
 
 
+
+
  type="application&#x2F;xml">Sitemap</a></li>
     
+      
       <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;llms.txt" 
 
 
@@ -1907,10 +2141,17 @@
 
 
 
- type="text&#x2F;plain">llms.txt</a></li>
+
+
+ type="text&#x2F;plain" class="frame__footer-icon" aria-label="llms.txt"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M5.5 7a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1zM5 9.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 0 1h-2a.5.5 0 0 1-.5-.5"/>
+  <path d="M9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.5zm0 1v2A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">llms.txt</span></a></li>
     
     
     
+      
+      
+      
       <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;feed.xml" 
 
 
@@ -1923,11 +2164,22 @@
 
 
 
+ rel="alternate"
 
 
 
- type="application&#x2F;atom+xml" rel="alternate">Atom</a></li>
+
+ type="application&#x2F;atom+xml" class="frame__footer-icon" aria-label="Atom"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor">
+    <ellipse cx="8" cy="8" rx="7.25" ry="3"/>
+    <ellipse cx="8" cy="8" rx="7.25" ry="3" transform="rotate(60 8 8)"/>
+    <ellipse cx="8" cy="8" rx="7.25" ry="3" transform="rotate(120 8 8)"/>
+  </g>
+  <circle cx="8" cy="8" r="1"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">Atom</span></a></li>
     
+      
+      
+      
       <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;feed.json" 
 
 
@@ -1940,11 +2192,17 @@
 
 
 
+ rel="alternate"
 
 
 
- type="application&#x2F;feed+json" rel="alternate">JSON Feed</a></li>
+
+ type="application&#x2F;feed+json" class="frame__footer-icon" aria-label="JSON Feed"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M2.114 8.063V7.9c1.005-.102 1.497-.615 1.497-1.6V4.503c0-1.094.39-1.538 1.354-1.538h.273V2h-.376C3.25 2 2.49 2.759 2.49 4.352v1.524c0 1.094-.376 1.456-1.49 1.456v1.299c1.114 0 1.49.362 1.49 1.456v1.524c0 1.593.759 2.352 2.372 2.352h.376v-.964h-.273c-.964 0-1.354-.444-1.354-1.538V9.663c0-.984-.492-1.497-1.497-1.6M13.886 7.9v.163c-1.005.103-1.497.616-1.497 1.6v1.798c0 1.094-.39 1.538-1.354 1.538h-.273v.964h.376c1.613 0 2.372-.759 2.372-2.352v-1.524c0-1.094.376-1.456 1.49-1.456V7.332c-1.114 0-1.49-.362-1.49-1.456V4.352C13.51 2.759 12.75 2 11.138 2h-.376v.964h.273c.964 0 1.354.444 1.354 1.538V6.3c0 .984.492 1.497 1.497 1.6"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">JSON Feed</span></a></li>
     
+      
+      
+      
       <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;rss.xml" 
 
 
@@ -1957,10 +2215,14 @@
 
 
 
+ rel="alternate"
 
 
 
- type="application&#x2F;rss+xml" rel="alternate">RSS</a></li>
+
+ type="application&#x2F;rss+xml" class="frame__footer-icon" aria-label="RSS"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M14 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1zM2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z"/>
+  <path d="M5.5 12a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m-3-8.5a1 1 0 0 1 1-1c5.523 0 10 4.477 10 10a1 1 0 1 1-2 0 8 8 0 0 0-8-8 1 1 0 0 1-1-1m0 4a1 1 0 0 1 1-1 6 6 0 0 1 6 6 1 1 0 1 1-2 0 4 4 0 0 0-4-4 1 1 0 0 1-1-1"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">RSS</span></a></li>
     
     
     </ul>

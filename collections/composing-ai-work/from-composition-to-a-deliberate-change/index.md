@@ -6,7 +6,7 @@ A purchasing assistant has extracted an agreement's payment terms and is waiting
 
 Suppose the completed report is still wrong, because the reviewer disputes a payment term. The composition identifies work we can investigate; its execution record helps follow what happened. A faulty extraction, a bad lookup and a correction lost later point towards different remedies. The investigation can now choose a part to change rather than begin again from the final answer.
 
-The remedy encounters the rest of the application. A changed lookup may solve this case while confusing another supplier. The team needs to bring both cases to the candidate, see which part improved and decide whether the trade-off fits the operation. The next version then carries a particular choice: a changed source-selection rule, for example, with evidence for retaining it. The purchase gives somebody a place to contribute; investigating that contribution gives the application a way to improve beyond this one purchase.
+The remedy encounters the rest of the application. A changed lookup may solve this case while confusing another supplier. The team needs to try the changed version on both cases, see which part improved and decide whether the trade-off fits the operation. The next version then carries a particular choice: a changed source-selection rule, for example, with evidence for retaining it. The purchase gives somebody a place to contribute; investigating that contribution gives the application a way to improve beyond this one purchase.
 
 
 Reading path: [Composing AI work](https://daostudio.in/collections/composing-ai-work/) > [From composition to a deliberate change](https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/)

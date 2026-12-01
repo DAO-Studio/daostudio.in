@@ -36,7 +36,7 @@ A protocol design for finding and reusing AI capabilities with their context and
 
 **How can we discuss a product or purchase?**
 
-The products are paused. DAO Studio’s products remain available through [RawThoughts consulting](https://rawthoughts.in/services/) (on RawThoughts). Bring your requirements to discuss purchase, delivery scope and licensing with RTEPL.
+DAO Studio’s products are paused and remain available through [RawThoughts consulting](https://rawthoughts.in/services/) (on RawThoughts). Bring your requirements to discuss purchase, delivery scope and licensing with RTEPL.
 
 **How do the three products differ?**
 
@@ -44,7 +44,7 @@ YOJN Care connects the people and evidence needed for a continuing response. Yoj
 
 **Where can I read more about the work?**
 
-The [inquiries](https://daostudio.in/collections/) develop incident coordination, application composition and reuse. [About DAO Studio](https://daostudio.in/about/) connects those questions to the studio’s purpose, people and consulting route.
+The [inquiries](https://daostudio.in/collections/) develop incident coordination, application composition and reuse. [About DAO Studio](https://daostudio.in/about/) connects those questions to the studio’s purpose and people, and says how to reach the products through consulting.
 
 ## Further questions
 

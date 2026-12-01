@@ -6,7 +6,7 @@ Title: DAOnet
 
 # DAOnet
 
-DAOnet is the [DAO Studio](https://daostudio.in/) protocol design for carrying a capability beyond the application that first made it, as YojnAI composes applications and YOJN Care coordinates response; no marketplace runs. It connects discovery, agreed use and shared execution with feedback that can improve what the next team receives.
+DAOnet is the [DAO Studio](https://daostudio.in/) protocol design for carrying a capability beyond the application that first made it; no marketplace runs. Beside it, YojnAI composes applications and YOJN Care coordinates response. DAOnet lets another team find a capability, agree how it may be used and share its execution, with feedback that can improve what the next team receives.
 
 <a id="let-useful-intelligence-accumulate"></a>
 
@@ -64,8 +64,8 @@ Your purchasing application could use another team’s invoice workflow. The ext
 
 **What travels with a capability?**
 
-Its version, conditions of use and the context needed to interpret its results. The shared account connects those to who took part and what happened; people still judge whether the result is useful.
+Its version, conditions of use and the context needed to interpret its results. A shared record of the exchange connects those to who took part and what happened; people still judge whether the result is useful.
 
 **How can we obtain DAOnet?**
 
-[RawThoughts consulting](https://rawthoughts.in/services/) (on RawThoughts) is the route for the reuse, shared execution or exchange problem you want it to address, with scope, implementation and applicable licensing agreed for the engagement.
+Bring [RawThoughts consulting](https://rawthoughts.in/services/) (on RawThoughts) the reuse, shared execution or exchange problem you want DAOnet to address. Scope, implementation and applicable licensing are agreed for the engagement.

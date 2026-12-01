@@ -10,7 +10,7 @@ Author: Harsh Joshi
 
 Okay. Before we get into AI interoperability and the possible role of a blockchain, a refresher.
 
-What is a blockchain? In its most rudimentary form, a ledger. A better one, or a worse one, depending on the use case. Cryptography helps participants verify records; a consensus mechanism determines which history they accept. The familiar operations of creating, reading, updating and deleting data take a different shape when participants need to agree on a shared record. “Immutable” is shorthand for resistance to rewriting under the system's security assumptions, not a magical exemption from attack.<sup><a id="fnref-note-6c6564676572"></a>[1](#fn-note-6c6564676572)</sup> Once you have that ledger, you can do cool shit with it. DeFi was all the craze a couple of years before I wrote this in May 2024.
+What is a blockchain? In its most rudimentary form, a ledger. A better one, or a worse one, depending on the use case. Cryptography helps participants verify records; a consensus mechanism determines which history they accept. The familiar operations of creating, reading, updating and deleting data take a different shape when participants need to agree on a shared record. It's immutable, as long as its security assumptions hold.<sup><a id="fnref-note-6c6564676572"></a>[1](#fn-note-6c6564676572)</sup> Once you have that ledger, you can do cool shit with it. DeFi was all the craze a couple of years before I wrote this in May 2024.
 
 And a neural network? At this level of abstraction, a function approximator. Think of a sine wave and the periodic functions it suggests; then think of aperiodic, linear and nonlinear relationships. Given data spread through an n-dimensional space, can a network learn a useful relationship among the values? Fitting those examples is one part. Generalising beyond them is what makes the result useful. I hear “generation” is all the craze these days.
 
@@ -30,7 +30,7 @@ Did you read the paragraph above?
 
 Yes or no?
 
-That gives us a simple state to reason about. In an ordinary program, we can often name routines, describe their inputs and outputs, and expose the parts another program needs to call. For a fixed set of inputs and state, a deterministic routine produces a fixed result. Randomness and concurrency can complicate that behaviour, while the named routines still give us parts to examine and compose.
+That yes or no is what the cool kids call determinism. In an ordinary program, we can often name routines, describe their inputs and outputs, and expose the parts another program needs to call. For a fixed set of inputs and state, a deterministic routine produces a fixed result. Randomness and concurrency can complicate that behaviour, while the named routines still give us parts to examine and compose.
 
 A trained neural network offers a different problem. We can see its architecture and, where available, its parameters. That does not automatically give us a set of independent, named abilities that can be lifted out and used like ordinary routines. Knowing where multiplication occurs is not the same as knowing where “understands a supplier's exception” lives.
 
@@ -44,7 +44,7 @@ Plenty.
 
 ## Zero or one: which part can another system call?
 
-A modern AI application can look remarkably like an operating system, loosely speaking. Retrieval is part of its input/output path. Context resembles working memory. Agents resemble threads carrying out activities. These are analogies, not literal descriptions of an LLM's internals, but they help locate the work.
+A modern AI application can look remarkably like an operating system, loosely speaking. Retrieval is part of its input/output path. Context resembles working memory. Agents resemble threads carrying out activities. The analogies help locate the work.
 
 A model is invoked at a particular point in the agent flow. The orchestration framework supplies context, remembers intermediate results, chooses the next call and eventually returns an answer. Much of the application's useful behaviour lives in that arrangement around the model.
 
@@ -55,7 +55,7 @@ Now let a second system call it. Suppose the exposed choices are only:
 
 Calling that final endpoint from an ordinary application may be entirely sufficient. But when one agent system needs to work with another, the choice is limiting. It may need the state reached halfway through a task, the evidence already collected, or a callback when a particular agent has finished. Starting again at the base model discards useful work. Calling the final endpoint asks for more work than the receiving system needs.
 
-The problem is not that an API is incapable of carrying state. An application can persist memory and expose finer operations. The problem is that a wrapper which exposes only those two endpoints has not done so. Its caller cannot reach the internal memory merely because the application uses agents. And exposing that memory still says nothing about whether learned abilities inside the underlying model are independently reusable.
+An application can persist memory and expose finer operations. A wrapper that exposes only those two endpoints has not, so its caller is left with zero or one. That caller cannot reach the internal memory merely because the application uses agents. And exposing that memory still says nothing about whether learned abilities inside the underlying model are independently reusable.
 
 <a id="what-we-tried-with-yojnai"></a>
 
@@ -81,7 +81,7 @@ How would you take **K2 from M2, and I2 and I3 from M1, to make M3?**
 
 **Note**
 
-**Naming a capacity does not isolate it.** The notation makes the question easy to write. It does not establish that those capacities are cleanly located, separable or compatible. Overlap is part of the difficulty. Removing the part we call I2 might also remove something I3 relies on. Two representations that work within their own models may not mean the same thing when connected.
+**Naming a capacity does not isolate it.** The notation makes the question easy to write. The hard part is whether those capacities sit in one place, come apart cleanly and fit together, and overlap makes it harder. Removing the part we call I2 might also remove something I3 relies on. Two representations that work within their own models may not mean the same thing when connected.
 
 There are two different times at which we might attempt the combination:
 
@@ -128,7 +128,7 @@ The next component can now ask a particular question of the output. An absent pa
 
 ## Versioning is a relationship with downstream work
 
-If the extraction changes, the checking step may change even when its own code does not. A newer model might recognise more layouts and produce a different format. A revised tool might treat a missing field differently. Moving from a source location to a bare value could leave the payment check without the evidence it used to receive. Versioning connects those changes to the downstream work that depends on them; its value comes from identifying relevant behaviour and requirements.
+If the extraction changes, the checking step may change even when its own code does not. A newer model might recognise more layouts and produce a different format. A revised tool might treat a missing field differently. Moving from a source location to a bare value could leave the payment check without the evidence it used to receive. A version ties each of those changes to the work downstream that depends on it, so the team doing that work knows what behaves differently and what the new version needs.
 
 The application needs to identify which capability it used and retain enough context to investigate a regression. Keeping an earlier configuration available can support recovery, provided its dependencies can still be supplied. The practical promise of reuse is less repeated work. Unannounced changes reverse that promise when every consumer has to rediscover the same failure, reconstruct its cause and repair their application separately.
 
@@ -156,7 +156,7 @@ DAO Studio's platform and partner-product distinction made this concrete: the sh
 
 A functioning capability may already be useful to one organisation. A network would need to make something else easier: discovery, comparison, composition, payment, coordination or maintaining a shared account of versions. Contributors need demand; users need capabilities worth adopting. A useful protocol connects those needs to work people can already value, with a reason to participate beyond the hope of a larger network.
 
-[DAOnet](https://daostudio.in/daonet/) explored that protocol ambition through a proposed ledger, memory, observation and execution stack for agents. The wider goal was cumulative capability: one team’s work becoming a useful contribution to another application. A [common record](https://daostudio.in/collections/protocols-and-reuse/a-court-before-the-consequence/when-an-approval-reaches-the-effect/) could support part of the coordination, while a catalogue and intelligible interfaces could support others. The choice of mechanism should follow the interaction it improves.
+[DAOnet](https://daostudio.in/daonet/) explored that protocol ambition through a proposed ledger, memory, observation and execution stack for agents. Its wider goal was cumulative capability: one team’s work becoming a useful contribution to another application. A [common record](https://daostudio.in/collections/protocols-and-reuse/a-court-before-the-consequence/when-an-approval-reaches-the-effect/) could support part of the coordination, while a catalogue and intelligible interfaces could support others. The choice of mechanism should follow the interaction it improves.
 
 Useful work can accumulate only if its conditions remain intelligible as it travels. A shared capability should save the next person from repeating the mechanism, not force them to repeat the investigation into what it actually means.
 

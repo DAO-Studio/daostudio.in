@@ -40,7 +40,7 @@ YojnAI connects models, tools, agents and checked playbooks to an organisation�
 
 ### Sharing useful capability
 
-DAOnet is a protocol design for letting a useful capability travel beyond its first application; no marketplace runs. Receiving teams can find it, configure it for their work and keep its context across requests. Contributors and receiving teams share an account of the exchange, so both can follow what was used and what happened.
+DAOnet is a protocol design for letting a useful capability travel beyond its first application; no marketplace runs. Receiving teams can find it, configure it for their work and keep its context across requests. Contributors and receiving teams share a record of the exchange, so both can follow what was used and what happened.
 
 [DAOnet](https://daostudio.in/daonet/)
 
@@ -50,10 +50,10 @@ Consulting starts with an organisation’s records, rules and continuing work. [
 
 An accessible AI service needs the organisation behind the conversation.
 
-A natural conversation can make a service easier to reach. Behind it, people still need to supply business knowledge, inspect an unexpected result and correct the operation. Care, YojnAI and DAOnet address distinct parts of that work: human response, composed applications and capability shared between teams.
+A natural conversation can make a service easier to reach. Behind it, people still need to supply business knowledge, inspect an unexpected result and correct the operation. YOJN Care, YojnAI and DAOnet each take up a distinct part of that work.
 
 People, products and a route into your work.
 
-[Harsh Joshi](https://getharsh.in/about/) (on getHarsh) and Shashwat Pandey founded DAO Studio in October 2022. Care grew from Harsh’s earlier work leading product and engineering at Sachait, an emergency-response company; YojnAI reached pilots in investment banking, operations and the CFO office. Those experiences connect the studio’s product questions to Harsh’s wider work on making complex systems useful to people.
+[Harsh Joshi](https://getharsh.in/about/) (on getHarsh) and Shashwat Pandey founded DAO Studio in October 2022. YOJN Care grew from Harsh’s earlier work leading product and engineering at Sachait, an emergency-response company; YojnAI reached pilots in investment banking, operations and the CFO office. Those experiences connect the studio’s product questions to Harsh’s wider work on making complex systems useful to people.
 
 DAO Studio Private Limited (DSPL) owns the studio and its products. It is legally separate from RawThoughts Enterprises Private Limited (RTEPL). The products are paused. Work on them is available through RTEPL consulting engagements; enquiries and purchase conversations go through [RawThoughts’ services](https://rawthoughts.in/services/) (on RawThoughts). Any delivery and licensing must be agreed for the particular engagement.

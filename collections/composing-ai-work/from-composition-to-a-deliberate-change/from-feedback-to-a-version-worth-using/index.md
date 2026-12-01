@@ -10,7 +10,7 @@ Author: Harsh Joshi
 
 The supplier allows fourteen days, says the reviewer, not the thirty days returned by the purchasing assistant. The team could add the correction to its examples and train again. But suppose the answer faithfully followed the previous agreement. Teaching the model another sentence leaves the obsolete source in place, ready to produce the next disagreement.
 
-The objection opens a choice about what to improve. A source, a step, an explanation and the task itself can each need attention. [YojnAI](https://daostudio.in/yojnai/)’s improvement idea connected the person’s objection to that choice through feedback projects, candidate jobs and deliberately selected application versions. The intended result was a system that could become more useful through experience, with the team able to recognise which change it was choosing.
+The objection opens a choice about what to improve. A source, a step, an explanation and the task itself can each need attention. [YojnAI](https://daostudio.in/yojnai/)’s improvement idea connected the reviewer’s objection to that choice through feedback projects, improvement jobs that produce a candidate version, and application versions chosen on purpose. The aim was a system that could become more useful through experience, with the team able to recognise which change it was choosing.
 
 <a id="what-a-reviewer-s-objection-carries-with-it"></a>
 
@@ -24,9 +24,9 @@ Now suppose the source is current but the explanation is so complicated that the
 
 ## Different reviewers contribute different things
 
-The intended YojnAI designs separated access roles from expertise weighting and allowed app defaults and project-specific feedback settings to differ. The same execution could be evaluated for several purposes: a domain expert might judge an interpretation, an end user its usefulness, and another reviewer whether the operation was appropriate. Keeping their questions visible made room for disagreement that the product actually needed to address. A single combined score could hide that difference before anyone understood it.
+YojnAI’s intended design kept access roles, which decide who can review, apart from expertise weighting, which decides how much each reviewer’s assessment counts, and let a feedback project’s settings differ from the app’s defaults. The same execution could be evaluated for several purposes: a domain expert might judge an interpretation, an end user its usefulness, and another reviewer whether the operation was appropriate. Keeping their questions visible made room for disagreement that the product actually needed to address. A single combined score could hide that difference before anyone understood it.
 
-Expertise weighting also left release responsibility as a separate decision. The person best placed to identify an error need not be the person responsible for changing the customer's application. Their contribution can be valuable precisely because it informs someone else's choice. “Human in the loop” acquires a practical meaning when the system gives that contribution a question, a context and a route into the work.
+Expertise weighting also left a separate decision: who releases the change. The person best placed to identify an error need not be the person responsible for changing the customer's application. Their contribution can be valuable precisely because it informs someone else's choice. “Human in the loop” acquires a practical meaning when the system gives that contribution a question, a context and a route into the work.
 
 <a id="change-the-part-that-caused-the-problem"></a>
 
@@ -34,7 +34,7 @@ Expertise weighting also left release responsibility as a separate decision. The
 
 An application can improve through a source correction, a revised tool, a new check, a prompt change, a workflow change or model adaptation. That range was part of the appeal of treating YojnAI as [a composition](https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/agent-playbook-and-application/). The team could examine which contribution carried the failure and change it, while retaining the other work that remained useful.
 
-Suppose extraction repeatedly misses a term across a supported document family. A different model or training approach may help. Suppose the term is extracted correctly but loses its source when passed to the next step. The interface between components may be the better place to change. [Evidence of that route](https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/reading-the-work-behind-an-answer/) lets the team choose a relevant intervention instead of treating sophistication as a substitute for diagnosis.
+Suppose extraction repeatedly misses a term across a supported document family. A different model or training approach may help. Suppose the term is extracted correctly but loses its source when passed to the next step. The interface between components may be the better place to change. [Following the work behind the answer](https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/reading-the-work-behind-an-answer/) lets the team choose the change that fits, rather than reach for a more sophisticated fix in place of a diagnosis.
 
 <a id="the-candidate-meets-more-than-its-original-failure"></a>
 

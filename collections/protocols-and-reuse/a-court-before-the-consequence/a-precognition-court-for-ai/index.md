@@ -12,7 +12,7 @@ Imagine an AI powerful enough to rewrite its own programming. We have given it r
 
 That was the question behind my January 2024 thought experiment. If the safeguards live entirely inside the system they constrain, we are asking the actor to preserve the rules against which it will be judged. I wanted to put those rules somewhere it could consult but could not unilaterally rewrite. Blockchain interested me as one possible way to make that separation difficult to undo: a shared account maintained outside the AI, with the AI excluded from control of its consensus mechanism.
 
-The ambition was a fail-safe. The thought experiment is how to build one, not evidence that a blockchain has already made an AI safe.
+The ambition was a fail-safe, and the thought experiment asks how you would build one.
 
 <a id="first-it-is-a-ledger"></a>
 
@@ -30,15 +30,11 @@ The attraction remains: a powerful program should have to contend with an indepe
 
 Suppose the rules are outside the acting AI. My January 2024 proposal went as far as every atomic action: before taking any such action, the AI would submit it to a service that checks it against those rules. Permission or refusal would return before the action proceeds. The decision and the version of the rules used would enter the shared record.
 
-**Note**
-
-**A universal ambition.** Checking every atomic action was the proposed scope, not a demonstrated capability. Defining the unit of action, checking it quickly enough and dealing with consequences the checker cannot predict remain feasibility questions.
-
 Call it the *Precognition Court*: the court is supposed to act before the consequence, rather than merely explain it afterwards.
 
 The checking service would be automated but would not itself depend on another AI making an open-ended judgment. It would assess requests, identify patterns among refused actions and feed those patterns into a reward mechanism. Earning that reward would be part of the acting AI's objective, so the system would learn to stay within the rules rather than repeatedly collide with them.
 
-There are two different jobs in that proposal. The check decides whether this action may proceed under the current rule. Learning is intended to make future behaviour better. A reward for compliance cannot replace the check: the action still has to meet the rule even while the system is learning. The proposal needs a way to express the action, evaluate it and handle what the checker cannot determine. Those are substantial parts of the problem.
+There are two different jobs in that proposal. The check decides whether this action may proceed under the current rule. Learning is intended to make future behaviour better. A reward for compliance cannot replace the check: the action still has to meet the rule even while the system is learning. The proposal needs a way to say what one action is, check it fast enough and handle what the checker cannot predict. Those are the hard parts.
 
 ![An independent check uses a rule version before action; proposals, decisions and observed outcomes return through a shared record for people to review.](https://daostudio.in/collections/protocols-and-reuse/a-court-before-the-consequence/a-precognition-court-for-ai/court-action-path-light.svg)
 
@@ -52,7 +48,7 @@ Asimov's laws offer a familiar image of rules above an individual machine's pref
 
 AI researchers cannot answer that alone. The court would bring people from public policy, medicine, social science, psychology, defence and other disciplines into governing the rules. They understand different consequences of an action. The acting system would be a citizen of that arrangement, subject to its laws rather than free to change them whenever they obstructed its purpose.
 
-The record of requests and decisions would give those people something to examine. Repeated refusals could reveal a harmful strategy, a badly described request or a rule blocking a legitimate need. They would have to distinguish those possibilities, investigate consequences and amend the rule deliberately. The record supplies cases; it does not supply the answer to every case.
+The record of requests and decisions would give those people something to examine. Repeated refusals could reveal a harmful strategy, a badly described request or a rule blocking a legitimate need. They would have to distinguish those possibilities, investigate consequences and amend the rule deliberately. The record supplies the cases, and the people answer them.
 
 That is why keeping the AI outside the voting mechanism matters to the idea. It separates producing an action from deciding the rules under which the action is permitted. The people changing the rules still need a mandate, and the people affected need a way to question them. A technically independent court could otherwise concentrate all the consequential choices in another unaccountable institution.
 
@@ -60,7 +56,7 @@ That is why keeping the AI outside the voting mechanism matters to the idea. It 
 
 ## The rule has to reach the action
 
-My proposed hardwiring went as far as dedicated circuitry integrated into each deployed AI, routing every command that reached it through the external check and back before continuing. It was meant to make the court compulsory for every atomic action, rather than another instruction the AI could choose to ignore. Ensuring that no action could bypass such a circuit remained part of the problem.
+My proposed hardwiring went as far as dedicated circuitry integrated into each deployed AI, routing every command that reached it through the external check and back before continuing. It was meant to make the court compulsory for every atomic action, rather than another instruction the AI could choose to ignore. Making sure no action could slip past that circuit remained part of the problem.
 
 A smaller, invented example helps expose what that requirement means. A document service prepares a report and obtains approval for version one. It then changes a passage before release. The earlier decision does not automatically approve version two. The release tool has to examine the version actually being sent and the decision that applies to it. If the service also holds an unrestricted upload credential, it can bypass the court altogether.
 
@@ -82,9 +78,9 @@ This is the wider possibility that made decentralisation interesting to me: peop
 
 ## The helmet
 
-When I first wrote this, I did not expect a rogue AGI any time soon. Relax\! This is just a fun thought experiment. The engineering difficulties do not make the question uninteresting. They tell us what the proposed fail-safe would have to survive: a changed rule, a mistaken judgment, an attacker and an action trying to leave through another door.
+When I first wrote this, I did not expect a rogue AGI any time soon. Relax\! This is just a fun thought experiment. Its engineering difficulties tell us what the proposed fail-safe would have to survive: a changed rule, a mistaken judgment, an attacker and an action trying to leave through another door.
 
-My uncle's advice was simpler: you do not need a helmet every day; you need it on the day you have an accident. You do not know which day that will be, so put it on.
+As my uncle always said: “You don't need a helmet every day. You need it on the days when you have an accident. But you never know when that accident might happen, so always put your helmet on\!”
 
 That is the spirit of the court. Think about the restraint before the accident, and make sure it is attached to something that can actually restrain the action.
 

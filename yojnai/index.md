@@ -73,7 +73,7 @@ No. The team evaluates a candidate improvement and chooses which version to use.
 
 **Where has YojnAI been used?**
 
-Pilots in investment banking, operations and the CFO office covered invoices, agreements and research calculations. The partner companies own those applications. [The deployment account](https://daostudio.in/blog/follow-the-data/) explains the data paths and reported model results with their limits.
+Pilots in investment banking, operations and the CFO office covered invoices, agreements and research calculations. The partner companies own those applications. [Follow the data, not the deployment label](https://daostudio.in/blog/follow-the-data/) explains the data paths and the model results reported from those pilots, with their limits.
 
 **How can we obtain YojnAI?**
 

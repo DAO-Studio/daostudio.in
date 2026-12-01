@@ -47,9 +47,9 @@ The people view orders requests by urgency: unattended SOS, active SOS, unattend
 
 ## A correction needs to reach the continuing incident
 
-Consider an accidental SOS. Cancelling before it is sent differs from correcting it after the service receives it. Someone may already be acting on the second request. Changing the local screen is not enough: the correction needs to reach those people, and the person cancelling needs to see whether it arrived.
+Consider an accidental SOS. Cancelling before it is sent differs from correcting it after the service receives it. By then, someone may already be acting on it. Changing the local screen is not enough: the correction needs to reach those people, and the person cancelling needs to see whether it arrived.
 
-Care's SOS flow carries the termination to the community separately from acknowledgement. The request's correction also needs to survive reconnection, so a delayed message cannot restore the earlier request without its update.
+When an SOS is stopped, Care's flow tells the community in a message of its own, separate from any acknowledgement. The request's correction also needs to survive reconnection, so a delayed message cannot restore the earlier request without its update.
 
 [An interface with room to act](https://daostudio.in/collections/coordinating-emergencies/an-interface-with-room-to-act/) examines these interaction choices. The [monitor's view](https://daostudio.in/yojn-care/review-and-handover/) follows what happens when the request reaches another person.
 

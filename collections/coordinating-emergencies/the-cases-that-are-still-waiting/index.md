@@ -10,7 +10,7 @@ Author: Harsh Joshi
 
 A reviewer has examined the image and called the person responsible for the property. The call remains unanswered. At the end of the shift, the case is still waiting, but the report wants a result: success, failure or false alarm. Which box should the reviewer choose?
 
-The report is asking for a completed judgment before the service has obtained one. The missing answer belongs to work somebody may still finish. An event the process has no way to handle needs a different intervention. [YOJN Care](https://daostudio.in/yojn-care/) brings these questions together: where did the response stop, and what would let it continue? Tidying the report must not erase the work.
+The report is asking for a completed judgment before the service has obtained one. The missing answer belongs to work somebody may still finish. That makes it different from an event the process has no way to handle, which calls for another kind of intervention. [YOJN Care](https://daostudio.in/yojn-care/) brings these questions together: where did the response stop, and what would let it continue? Tidying the report must not erase the work.
 
 <a id="a-pending-case-still-holds-a-question"></a>
 
@@ -26,7 +26,7 @@ Process noise asks another question: did something happen outside the categories
 
 Work through the combinations of observations and response routes, and the ordinary flow soon branches. An image is incomplete. The owner cannot be reached. A reviewer and a later validator disagree. The event changes while somebody is handling it. A catalogue of such cases asks what the service can know and do at each point, including the paths an ordinary-case diagram might leave out.
 
-The catalogue's value lies in coverage of possibilities. Ten designed cases for one outcome and ten for another can help expose different decisions without implying that the outcomes occur equally often. Those proportions describe how we constructed the catalogue. Field observations would answer the separate question of frequency. Keeping that distinction visible lets the design explore cases freely without turning its assumed distribution into a reported operating rate.
+The catalogue's value lies in coverage of possibilities. Ten designed cases for one outcome and ten for another can help expose different decisions without implying that the outcomes occur equally often. Those proportions describe how we built the catalogue. How often each outcome happens is a question for field observations, and keeping the two apart leaves the design free to explore cases.
 
 <a id="the-original-buckets-kept-that-distinction"></a>
 
@@ -50,7 +50,7 @@ The boundaries show which cases belong inside each population, not their relativ
 | The same validated-crime group among completed outcomes | All completed outcomes | How much of the completed work took this path? |
 | Cases awaiting final validation | All recorded events | How much recorded work is awaiting final validation? |
 
-For unfinished work, let $P$ count cases awaiting final validation and $R$ count every recorded event once in the same reporting window. Then $P/R$ gives the pending share. $R$ includes completed outcomes, pending judgments and unresolved process exceptions; it is not silently replaced by $N+P$. An exception can still need process repair even when it is not waiting for the particular validation that defines $P$.
+For unfinished work, let $P$ count cases awaiting final validation and $R$ count every recorded event once in the same reporting window. Then $P/R$ gives the pending share. $R$ includes completed outcomes, pending judgments and unresolved process exceptions, so it is not silently replaced by $N+P$. An exception can still need process repair even when it is not waiting for the particular validation that defines $P$.
 
 Understating a crime as suspicion creates a different problem from repeatedly asking people to examine false alarms. Both deserve investigation. Keeping them separate lets the service ask where it missed a serious event and where it created unnecessary work, without expecting one percentage to explain both.
 
@@ -88,17 +88,17 @@ A client's classification may be the agreed operational reference, but it is sti
 
 Evaluation changes the work when it becomes an incentive. Suppose completed cases earn a reward while unresolved cases count against a reviewer. That arrangement creates a reason to finalise a label before the missing confirmation arrives. If agreement with a later client judgment is the only rewarded result, guessing the expected answer may become more attractive than describing uncertainty accurately.
 
-Holmström and Milgrom's [multitask incentive analysis](https://doi.org/10.1093/jleo/7.special_issue.24) examines how rewards for measurable work can redirect attention away from other valuable duties that are harder to measure. Its formal model is not a ready-made compensation policy for a response service. The relevant question is what a score encourages the reviewer to neglect. Speed, careful interpretation, context gathering and a reliable handoff can compete for the same attention even though the service needs them together.
+Holmström and Milgrom's [multitask incentive analysis](https://doi.org/10.1093/jleo/7.special_issue.24) examines how rewards for measurable work can redirect attention away from other valuable duties that are harder to measure. Its formal model is no ready-made compensation policy for a response service. The question it raises for one is this: what does a score encourage the reviewer to neglect? Speed, careful interpretation, context gathering and a reliable handoff can compete for the same attention even though the service needs them together.
 
 Adding more scores does not automatically repair the incentive. A count of evidence requests could reward unnecessary requests. A penalty for disagreement could discourage challenge to a poor reference judgment. The comparison needs an account of good handling before its numbers acquire consequences. Reviewing a sample of completed, pending and disputed cases can help expose what the measures are missing; the review itself needs enough independence and context to avoid simply reproducing the original label.
 
-Accountability remains possible within this richer account. A reviewer can ignore available evidence, leave an accepted task unattended or fail to make a required handoff. Naming the actual failure makes feedback more actionable than a general penalty for a disappointing outcome. It also leaves room for service-level failures to be corrected as service-level failures. Good individual decisions still depend on [capacity and recurring work across the service](https://daostudio.in/collections/coordinating-emergencies/the-cost-of-continuing-response/); a performance score cannot supply the missing shift or maintain the equipment carrying the evidence.
+Reviewers can still be held accountable within this richer account. A reviewer can ignore available evidence, leave an accepted task unattended or fail to make a required handoff. Naming the actual failure makes feedback more actionable than a general penalty for a disappointing outcome. It also leaves room for service-level failures to be corrected as service-level failures. Good individual decisions still depend on [capacity and recurring work across the service](https://daostudio.in/collections/coordinating-emergencies/the-cost-of-continuing-response/); a performance score cannot supply the missing shift or maintain the equipment carrying the evidence.
 
 <a id="a-changing-service-changes-the-comparison"></a>
 
 ## A changing service changes the comparison
 
-A revised detector changes which events enter the workflow. A revised procedure can change what a label means. A different staffing arrangement can change handling time. A before-and-after comparison that omits those changes may attribute improvement to the wrong cause, especially if the easier cases enter one period and the difficult cases another. The conditions under which the result was obtained are part of what makes the result interpretable.
+A revised detector changes which events enter the workflow. A revised procedure can change what a label means. A different staffing arrangement can change handling time. A before-and-after comparison that omits those changes may attribute improvement to the wrong cause, especially if the easier cases enter one period and the difficult cases another. A result makes sense only alongside the conditions it was obtained under.
 
 The point of evaluation is to make the service easier to understand and improve. A useful account can show a reviewer making a sound judgment, a connection preventing review and an unanswered confirmation in the same operation. Those distinctions keep uncertainty available for work instead of silently converting it into achievement or error. Pending then becomes a question someone can pursue, rather than noise the report learns to hide.
 

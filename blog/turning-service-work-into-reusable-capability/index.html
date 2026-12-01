@@ -14,6 +14,12 @@
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#e9eee9">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1813">
   
+  
+  
+  
+    
+    
+  
   <title>Turning service work into reusable capability</title>
   
     
@@ -193,6 +199,13 @@
   
   
   
+  
+  
+    
+  
+  
+  
+    
     
     
     
@@ -200,15 +213,9 @@
     
     
     
-  
-    
-    
     
   
     
-    
-    
-  
     
     
     
@@ -216,15 +223,9 @@
     
     
     
-  
-    
-    
     
   
     
-    
-    
-  
     
     
     
@@ -232,15 +233,9 @@
     
     
     
-  
-    
-    
     
   
     
-    
-    
-  
     
     
     
@@ -248,11 +243,44 @@
     
     
     
+    
+  
+    
+    
+    
+    
   
     
     
     
+    
   
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
     
     
     
@@ -272,6 +300,7 @@
   
   
   <script type="importmap">{"imports":{"@base/ambient-video":"https://daostudio.in/assets/ambient-video.js","@base/analytics":"https://daostudio.in/assets/analytics-sdk.js","@base/search":"https://daostudio.in/assets/search.js","@base/search-sdk":"https://daostudio.in/assets/search-sdk.js","@base/settings":"https://daostudio.in/assets/settings.js","@base/video-reveal":"https://daostudio.in/assets/video-reveal.js","@base/webmcp":"https://daostudio.in/assets/webmcp-sdk.js"}}</script>
+    
     
     
     
@@ -348,7 +377,7 @@
   
 
 
-<script type="application/json" id="webmcp-binding">{"binding":{"contract":"publication-webmcp-v1","tools":["current_page","search"]},"currentPage":{"body_text":"Turning service work into reusable capability\nSuppose the second customer asks for a report that sounds almost exactly like the one a team finished last month. The task looks familiar until the documents arrive: the columns differ, the approval comes from another person and a familiar category means something else. How much of last month\u0027s work has the team actually saved?\nThat question sat inside DAO Studio\u0027s service-to-product ambition. Consulting put the team close enough to an organisation to understand a useful problem. A product would let that work accumulate: a configurable application, a reusable mechanism and a handover through which the next team could use and improve it. The next customer would receive more than another round of custom development. The interesting part was finding what could remain stable as the organisation around it changed.\nThe studio’s earlier proposition\nThe 2022 Startup-as-a-Service proposal joined venture setup to shared delivery. DAO Studio would lead a group supplying strategy, design, engineering, quality assurance and operations. A discounted development fee paid ahead of each phase was paired with a proposed share of future revenue. The product was to reach its first market entry and a handover, then remain listed as a utility under defined platform terms, including an initial exclusive period and a cap on revenue sharing.\nThat made two different bets. Hands-on work would help a venture reach something useful; a platform listing would give the resulting utility a route beyond the original engagement. The question underneath them still stands: can the reusable part earn its upkeep after the people who created it hand the work over?\nA creative and design partnership and a consumer-app prototyping proposal explored different sides of that arrangement. Neither made every partner’s product a studio-owned asset. The intended right to turn the work into a template needed to stay distinct from ownership of the customer’s product and from the actual rights agreed for a particular engagement.\nTwo reports that only look alike\nImagine a team building a weekly purchasing report for a small business. It brings together invoice data, checks missing fields and prepares a manager\u0027s summary. Another business asks for something similar. The extraction routine may travel, while supplier records, approval rules and explanations of unusual transactions remain with the first business. The new customer uses another source format, defines a purchasing category differently and has a different approver. The product question is now precise: which mechanism can remain stable across those changes?\nThe two reports give us a way to examine the resemblance. Perhaps both need to identify a supplier and retain where an amount came from, while only the first uses a particular approval threshold. The common work can become a unit worth maintaining. The threshold remains an explanation of one customer\u0027s operation. Copying the whole solution would carry both together; rebuilding everything would throw away the discovery. A product begins to take shape when the team can make that difference usable by somebody else.\nFinding the stable part\nA reusable unit exposes what it needs and what it produces. In the reporting example, that could mean an explicit input format, a rule for representing missing values and an output that retains the relevant source locations. Those stable choices leave customer-specific policies as configuration with a named owner. A different approver can use the same extraction mechanism without changing every customer\u0027s approval rule. A new source format gives the adapter work to do rather than silently losing fields until the data fits.\nThe boundary could be made explicit:\nShared mechanism\tCustomer-specific setting\t\nReturn an amount with currency and source location\tWhich purchasing category it belongs to\t\nRepresent an absent value as unresolved\tWho must supply or review that value\t\nDetect an unsupported input format\tWhich source systems this customer connects\t\nProduce a versioned extraction result\tWhich manager may accept the report\t\nThe second customer can change the right-hand column without redefining the extraction result for everyone. An unsupported document still needs a recognisable failure path rather than an empty report that looks like no purchases occurred. A version, known dependencies and the conditions under which the capability was evaluated give the next team somewhere to begin investigating it.\nGeneralisation does not supply permission\nCaution\nRemoving a name does not establish reuse rights. An artefact called a template may still contain a customer\u0027s confidential process, licensed material or distinctive configuration after their name is removed. The arrangement needs to distinguish the shared platform, the customer\u0027s deliverable, their data and any permitted reuse. A reusable input convention can belong to the platform while a particular mapping expresses the customer\u0027s process. The actual rights and agreement determine whether either can travel to another use.\nDAO Studio explored templatising service work, while YojnAI distinguished the shared platform from a partner\u0027s product. That distinction gives reuse a concrete form: the platform can develop while the partner keeps the work and records belonging to their application. Other cases may require independent implementation, an approved abstraction or an explicit licence. Sometimes a lesson informs the next design while the original artefact stays with its owner.\nA handover is part of the product decision\nConsulting can rely on a person who remembers the exceptions. A product has to make more of that knowledge available to the next team. For the report, a handover would explain how to connect the sources, change the permitted configuration, review an uncertain result and recover a failed run. It would also identify the responsibilities that stay with the provider and those the customer\u0027s team accepts. These choices give the shared units a particular operating context.\nAn easy setup screen can conceal configuration upkeep, evaluation and repair that somebody still has to perform. Without an intelligible handover, a supposedly self-service product may simply move that work into an invisible support queue. Its value depends on another team being able to operate the capability within understood limits, including the ordinary exceptions through which the report becomes useful to them.\nThe first adoption and the wider network\nDAO Studio also explored DAOnet, a network through which people could discover and compose capabilities. That introduced a circular adoption problem: contributors want demand, while users want capabilities they can already rely on. A service for one customer can reveal the first need, and a working reusable unit can make the next adoption easier. The reporting tool can deliver value to one business before hundreds of others join.\nA network could then improve discovery and coordination around that contribution. Its terms would need to make joining useful to the business: obtaining an ordinary report should not depend on surrendering its private process or participating in an unrelated token system. The capability\u0027s value gives the network something to connect; the network\u0027s value comes from making that connection easier.\nSupport can consume the product budget\nService income was one proposed source of support for product development and research; the studio’s earlier plan also depended on raising capital. They were not interchangeable sources of money. Service income first had to cover delivery and the continuing work needed to support the customer. Delivery has to leave enough capacity for product development to happen rather than consume it through unfinished support.\nA low installation cost says little if every new configuration creates hours of unpriced work. Subscription and conversion forecasts can help plan the operation, but their usefulness depends on demand and costs becoming observable as the service develops. The reusable mechanism should reduce reconstruction across customers; otherwise the product budget may only be subsidising repeated custom delivery.\nConsider a deliberately simple monthly budget. A service brings in 100 units of revenue. Delivery uses 60, continuing support uses 15 and the common operating costs use 10. That leaves 15 for product work or a reserve. If exceptional requests lift support to 30, the whole 15 has gone before anyone improves the shared mechanism. Calling part of the income a product budget does not create the time to spend it.\nReuse has an economic effect when it changes that arrangement. A clearer setup path might reduce the next customer\u0027s delivery effort; a fix to a common mechanism might reduce support across existing customers. Both can release capacity for another improvement. But generalising a capability also creates its own testing, documentation and compatibility work. The relevant comparison includes that upkeep. The product is becoming more sustainable when the shared work costs less than the reconstruction it prevents, without leaving the customer\u0027s exceptions unpaid and unattended.\nThis is why a second adoption matters more than a reusable-looking codebase. It exposes what travels, what has to be configured and what still depends on the original team. Service income can finance discovery; the resulting product has to earn its continuing maintenance through adoption. Research retains a different freedom: it can pursue an important possibility before there is a customer ready to pay for it, provided the studio can afford that time.\n","content":{"attributions":[{"principal":"person:harsh","role":"author"}],"description":"The second customer\u0027s similar request reveals which part of a service can become a product.","id":"content:dao-studio-service-to-reusable-capability","keywords":["service to product","Startup-as-a-Service","reusable capability","customer-specific configuration","product handover","product budget"],"language":"en","lifecycle":"published","modified":"2026-11-21T09:00:00+05:30","presentation":{"theme":"theme:chassis"},"published":"2024-06-18","resolved_route":{"aliases":[],"canonical_url":"https://daostudio.in/blog/turning-service-work-into-reusable-capability/","mirrors":[],"output":"blog/turning-service-work-into-reusable-capability/index.html","public_url":"https://daostudio.in/blog/turning-service-work-into-reusable-capability/","url":"https://daostudio.in/blog/turning-service-work-into-reusable-capability/"},"route":{"aliases":[],"mirrors":[],"path":"/blog/turning-service-work-into-reusable-capability/"},"schema_type":"Article","site":"site:dao-studio","structure":{"family":{"kind":"article"},"kind":"page"},"title":"Turning service work into reusable capability"},"route":{"aliases":[],"canonical_url":"https://daostudio.in/blog/turning-service-work-into-reusable-capability/","mirrors":[],"output":"blog/turning-service-work-into-reusable-capability/index.html","public_url":"https://daostudio.in/blog/turning-service-work-into-reusable-capability/","url":"https://daostudio.in/blog/turning-service-work-into-reusable-capability/"}},"search":{"fields":["title","description","keywords","route","body","notes"],"output":"search.json","page":{"content":{"description":"Find pages, articles and collections from DAO Studio.","id":"content:dao-studio-search","language":"en","lifecycle":"published","listing":true,"presentation":{"theme":"theme:chassis"},"resolved_route":{"aliases":[],"canonical_url":"https://daostudio.in/search/","mirrors":[],"output":"search/index.html","public_url":"https://daostudio.in/search/","url":"https://daostudio.in/search/"},"route":{"aliases":[],"mirrors":[],"path":"/search/"},"site":"site:dao-studio","slug":"search","structure":{"family":{"kind":"index"},"kind":"page"},"title":"Search"},"route":{"aliases":[],"canonical_url":"https://daostudio.in/search/","mirrors":[],"output":"search/index.html","public_url":"https://daostudio.in/search/","url":"https://daostudio.in/search/"}},"profile":"english","route":"/search.json","url":"https://daostudio.in/search.json"}}</script>
+<script type="application/json" id="webmcp-binding">{"binding":{"contract":"publication-webmcp-v1","tools":["current_page","search"]},"currentPage":{"body_text":"Turning service work into reusable capability\nSuppose the second customer asks for a report that sounds almost exactly like the one a team finished last month. The task looks familiar until the documents arrive: the columns differ, the approval comes from another person and a familiar category means something else. How much of last month\u0027s work has the team actually saved?\nThat question sat inside our service-to-product ambition at DAO Studio. Consulting put us close enough to an organisation to understand a useful problem. A product would let that work accumulate: a configurable application, a reusable mechanism and a handover through which the next team could use and improve it. The next customer would receive more than another round of custom development. The interesting part was finding what could remain stable as the organisation around it changed.\nTwo reports that only look alike\nImagine a team building a weekly purchasing report for a small business. It brings together invoice data, checks missing fields and prepares a manager\u0027s summary. Another business asks for something similar. The extraction routine may travel, while supplier records, approval rules and explanations of unusual transactions remain with the first business. The new customer uses another source format, defines a purchasing category differently and has a different approver. The product question is now precise: which mechanism can remain stable across those changes?\nThe two reports give us a way to examine the resemblance. Perhaps both need to identify a supplier and retain where an amount came from, while only the first uses a particular approval threshold. The common work can become a unit worth maintaining. The threshold remains an explanation of one customer\u0027s operation. Copying the whole solution would carry both together; rebuilding everything would throw away the discovery. A product begins to take shape when the team can make that difference usable by somebody else.\nFinding the stable part\nA reusable unit exposes what it needs and what it produces. In the reporting example, that could mean an explicit input format, a rule for representing missing values and an output that retains the relevant source locations. Those stable choices leave customer-specific policies as configuration with a named owner. A different approver can use the same extraction mechanism without changing every customer\u0027s approval rule. A new source format gives the adapter work to do rather than silently losing fields until the data fits.\nThe boundary could be made explicit:\nShared mechanism\tCustomer-specific setting\t\nReturn an amount with currency and source location\tWhich purchasing category it belongs to\t\nRepresent an absent value as unresolved\tWho must supply or review that value\t\nDetect an unsupported input format\tWhich source systems this customer connects\t\nProduce a versioned extraction result\tWhich manager may accept the report\t\nThe second customer can change the right-hand column without redefining the extraction result for everyone. An unsupported document still needs a recognisable failure path rather than an empty report that looks like no purchases occurred. A version, known dependencies and the conditions under which the capability was evaluated give the next team somewhere to begin investigating it.\nThe studio’s earlier proposition\nThe 2022 Startup-as-a-Service proposal joined venture setup to shared delivery. DAO Studio would lead a group supplying strategy, design, engineering, quality assurance and operations. A discounted development fee paid ahead of each phase was paired with a proposed share of future revenue. The product was to reach its first market entry and a handover, then remain listed as a utility under defined platform terms, including an initial exclusive period and a cap on revenue sharing.\nThat made two different bets. Hands-on work would help a venture reach something useful; a platform listing would give the resulting utility a route beyond the original engagement. The question underneath them still stands: can the reusable part earn its upkeep after the people who created it hand the work over?\nA creative and design partnership and a consumer-app prototyping proposal explored different sides of that arrangement. Neither made every partner’s product a studio-owned asset. The intended right to turn the work into a template needed to stay distinct from ownership of the customer’s product and from the actual rights agreed for a particular engagement.\nGeneralisation does not supply permission\nCaution\nRemoving a name does not establish reuse rights. An artefact called a template may still contain a customer\u0027s confidential process, licensed material or distinctive configuration after their name is removed. The arrangement needs to distinguish the shared platform, the customer\u0027s deliverable, their data and any permitted reuse. A reusable input convention can belong to the platform while a particular mapping expresses the customer\u0027s process. The actual rights and agreement determine whether either can travel to another use.\nWe explored templatising service work at DAO Studio, while YojnAI distinguished the shared platform from a partner\u0027s product. That distinction gives reuse a concrete form: the platform can develop while the partner keeps the work and records belonging to their application. Other cases may require independent implementation, an approved abstraction or an explicit licence. Sometimes a lesson informs the next design while the original artefact stays with its owner.\nA handover is part of the product decision\nConsulting can rely on a person who remembers the exceptions. A product has to make more of that knowledge available to the next team. For the report, a handover would explain how to connect the sources, change the permitted configuration, review an uncertain result and recover a failed run. It would also identify the responsibilities that stay with the provider and those the customer\u0027s team accepts. These choices give the shared units a particular operating context.\nAn easy setup screen can conceal configuration upkeep, evaluation and repair that somebody still has to perform. Without a handover the next team can follow, a supposedly self-service product may simply move that work into a support queue nobody sees. Its value depends on another team being able to run the capability knowing its limits, including the ordinary exceptions that make the report useful to them.\nThe first adoption and the wider network\nWe also explored DAOnet, a network through which people could discover and compose capabilities. That introduced a circular adoption problem: contributors want demand, while users want capabilities they can already rely on. A service for one customer can reveal the first need, and a working reusable unit can make the next adoption easier. The reporting tool can deliver value to one business before hundreds of others join.\nA network could then improve discovery and coordination around that contribution. Its terms would need to make joining useful to the business: obtaining an ordinary report should not depend on surrendering its private process or participating in an unrelated token system. The capability\u0027s value gives the network something to connect; the network\u0027s value comes from making that connection easier.\nSupport can consume the product budget\nService income was one proposed source of support for product development and research; our earlier plan also depended on raising capital. They were not interchangeable sources of money. Service income first had to cover delivery and the continuing work needed to support the customer. Delivery has to leave enough capacity for product development to happen rather than consume it through unfinished support.\nA low installation cost says little if every new configuration creates hours of unpriced work. Subscription and conversion forecasts help plan the operation once the running service shows what demand and costs really are. The reusable mechanism should reduce reconstruction across customers; otherwise the product budget may only be subsidising repeated custom delivery.\nConsider a deliberately simple monthly budget. A service brings in 100 units of revenue. Delivery uses 60, continuing support uses 15 and the common operating costs use 10. That leaves 15 for product work or a reserve. If exceptional requests lift support to 30, the whole 15 has gone before anyone improves the shared mechanism. Calling part of the income a product budget does not create the time to spend it.\nReuse has an economic effect when it changes that arrangement. A clearer setup path might reduce the next customer\u0027s delivery effort; a fix to a common mechanism might reduce support across existing customers. Both can release capacity for another improvement. But generalising a capability also creates its own testing, documentation and compatibility work. The relevant comparison includes that upkeep. The product is becoming more sustainable when the shared work costs less than the reconstruction it prevents, without leaving the customer\u0027s exceptions unpaid and unattended.\nThis is why a second adoption matters more than a reusable-looking codebase. It exposes what travels, what has to be configured and what still depends on the original team. Service income can finance discovery; the resulting product has to earn its continuing maintenance through adoption. Research retains a different freedom: it can pursue an important possibility before there is a customer ready to pay for it, provided the studio can afford that time.\n","content":{"attributions":[{"principal":"person:harsh","role":"author"}],"description":"The second customer\u0027s similar request reveals which part of a service can become a product.","id":"content:dao-studio-service-to-reusable-capability","keywords":["service to product","Startup-as-a-Service","reusable capability","customer-specific configuration","product handover","product budget"],"language":"en","lifecycle":"published","modified":"2026-11-28T10:32:50+05:30","presentation":{"theme":"theme:chassis"},"published":"2024-06-18","resolved_route":{"aliases":[],"canonical_url":"https://daostudio.in/blog/turning-service-work-into-reusable-capability/","mirrors":[],"output":"blog/turning-service-work-into-reusable-capability/index.html","public_url":"https://daostudio.in/blog/turning-service-work-into-reusable-capability/","url":"https://daostudio.in/blog/turning-service-work-into-reusable-capability/"},"route":{"aliases":[],"mirrors":[],"path":"/blog/turning-service-work-into-reusable-capability/"},"schema_type":"Article","site":"site:dao-studio","structure":{"family":{"kind":"article"},"kind":"page"},"title":"Turning service work into reusable capability"},"route":{"aliases":[],"canonical_url":"https://daostudio.in/blog/turning-service-work-into-reusable-capability/","mirrors":[],"output":"blog/turning-service-work-into-reusable-capability/index.html","public_url":"https://daostudio.in/blog/turning-service-work-into-reusable-capability/","url":"https://daostudio.in/blog/turning-service-work-into-reusable-capability/"}},"search":{"fields":["title","description","keywords","route","body","notes"],"output":"search.json","page":{"content":{"description":"Find pages, articles and collections from DAO Studio.","id":"content:dao-studio-search","language":"en","lifecycle":"published","listing":true,"presentation":{"theme":"theme:chassis"},"resolved_route":{"aliases":[],"canonical_url":"https://daostudio.in/search/","mirrors":[],"output":"search/index.html","public_url":"https://daostudio.in/search/","url":"https://daostudio.in/search/"},"route":{"aliases":[],"mirrors":[],"path":"/search/"},"site":"site:dao-studio","slug":"search","structure":{"family":{"kind":"index"},"kind":"page"},"title":"Search"},"route":{"aliases":[],"canonical_url":"https://daostudio.in/search/","mirrors":[],"output":"search/index.html","public_url":"https://daostudio.in/search/","url":"https://daostudio.in/search/"}},"profile":"english","route":"/search.json","url":"https://daostudio.in/search.json"}}</script>
 
 
 
@@ -357,9 +386,6 @@
   
     
   
-  
-    
-    
   
   
   
@@ -386,6 +412,8 @@
     
   
     
+  <script type="module" src="https:&#x2F;&#x2F;daostudio.in&#x2F;assets&#x2F;analytics-consent.js" async fetchpriority="low"></script>
+    
   
     
   <script type="module" src="https:&#x2F;&#x2F;daostudio.in&#x2F;assets&#x2F;enquiry-context.js" async fetchpriority="low"></script>
@@ -409,7 +437,7 @@
   
 
   
-  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://daostudio.in/blog/turning-service-work-into-reusable-capability/#article","@type":"Article","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.linkedin.com/in/getharsh/"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-21T09:00:00+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2024-06-18"},"description":"The second customer\u0027s similar request reveals which part of a service can become a product.","headline":"Turning service work into reusable capability","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-chassis"}]},"identifier":"content:dao-studio-service-to-reusable-capability","inLanguage":"en","keywords":["service to product","Startup-as-a-Service","reusable capability","customer-specific configuration","product handover","product budget"],"mainEntityOfPage":{"@id":"https://daostudio.in/blog/turning-service-work-into-reusable-capability/","@type":"WebPage","name":"Turning service work into reusable capability","relatedLink":["https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/agent-playbook-and-application/","https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/"],"url":"https://daostudio.in/blog/turning-service-work-into-reusable-capability/"},"mentions":[{"@id":"https://daostudio.in/daonet/#entity","@type":"CreativeWork","description":"Build on another team’s AI capability with its context, version and agreed use understood across applications.","http://purl.org/dc/terms/isPartOf":{"@id":"https://daostudio.in/#brand"},"identifier":"project:daonet","name":"DAOnet","subjectOf":[{"@id":"https://daostudio.in/daonet/","@type":"CollectionPage","identifier":"content:dao-studio-daonet","name":"DAOnet","url":"https://daostudio.in/daonet/"},{"@id":"https://daostudio.in/daonet/reuse-a-capability/#article","identifier":"content:dao-studio-daonet-docs","name":"Reuse a capability","url":"https://daostudio.in/daonet/reuse-a-capability/"},{"@id":"https://daostudio.in/daonet/mentions/","@type":"CollectionPage","identifier":"content:daonet-mentions","name":"DAOnet mentions","url":"https://daostudio.in/daonet/mentions/"}]},{"@id":"https://daostudio.in/yojnai/#entity","@type":"SoftwareApplication","applicationCategory":"DeveloperApplication","description":"Compose AI applications people can inspect, guide and improve, connecting models and tools to real organisational work.","http://purl.org/dc/terms/isPartOf":{"@id":"https://daostudio.in/#brand"},"identifier":"project:yojnai","name":"YojnAI","subjectOf":[{"@id":"https://daostudio.in/yojnai/","@type":"CollectionPage","identifier":"content:dao-studio-yojnai","name":"YojnAI","url":"https://daostudio.in/yojnai/"},{"@id":"https://daostudio.in/yojnai/compose-inspect-and-improve/#article","identifier":"content:dao-studio-yojnai-docs","name":"Compose, inspect and improve an application","url":"https://daostudio.in/yojnai/compose-inspect-and-improve/"},{"@id":"https://daostudio.in/yojnai/mentions/","@type":"CollectionPage","identifier":"content:yojnai-mentions","name":"YojnAI mentions","url":"https://daostudio.in/yojnai/mentions/"}]}],"name":"Turning service work into reusable capability","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"}],"publisher":{"@id":"https://daostudio.in/#organization","@type":"Organization","identifier":"organization:dspl","name":"DAO Studio Private Limited","sameAs":[{"@id":"https://github.com/DAO-Studio"}],"url":"https://daostudio.in/"},"text":"Turning service work into reusable capability\nSuppose the second customer asks for a report that sounds almost exactly like the one a team finished last month. The task looks familiar until the documents arrive: the columns differ, the approval comes from another person and a familiar category means something else. How much of last month\u0027s work has the team actually saved?\nThat question sat inside DAO Studio\u0027s service-to-product ambition. Consulting put the team close enough to an organisation to understand a useful problem. A product would let that work accumulate: a configurable application, a reusable mechanism and a handover through which the next team could use and improve it. The next customer would receive more than another round of custom development. The interesting part was finding what could remain stable as the organisation around it changed.\nThe studio’s earlier proposition\nThe 2022 Startup-as-a-Service proposal joined venture setup to shared delivery. DAO Studio would lead a group supplying strategy, design, engineering, quality assurance and operations. A discounted development fee paid ahead of each phase was paired with a proposed share of future revenue. The product was to reach its first market entry and a handover, then remain listed as a utility under defined platform terms, including an initial exclusive period and a cap on revenue sharing.\nThat made two different bets. Hands-on work would help a venture reach something useful; a platform listing would give the resulting utility a route beyond the original engagement. The question underneath them still stands: can the reusable part earn its upkeep after the people who created it hand the work over?\nA creative and design partnership and a consumer-app prototyping proposal explored different sides of that arrangement. Neither made every partner’s product a studio-owned asset. The intended right to turn the work into a template needed to stay distinct from ownership of the customer’s product and from the actual rights agreed for a particular engagement.\nTwo reports that only look alike\nImagine a team building a weekly purchasing report for a small business. It brings together invoice data, checks missing fields and prepares a manager\u0027s summary. Another business asks for something similar. The extraction routine may travel, while supplier records, approval rules and explanations of unusual transactions remain with the first business. The new customer uses another source format, defines a purchasing category differently and has a different approver. The product question is now precise: which mechanism can remain stable across those changes?\nThe two reports give us a way to examine the resemblance. Perhaps both need to identify a supplier and retain where an amount came from, while only the first uses a particular approval threshold. The common work can become a unit worth maintaining. The threshold remains an explanation of one customer\u0027s operation. Copying the whole solution would carry both together; rebuilding everything would throw away the discovery. A product begins to take shape when the team can make that difference usable by somebody else.\nFinding the stable part\nA reusable unit exposes what it needs and what it produces. In the reporting example, that could mean an explicit input format, a rule for representing missing values and an output that retains the relevant source locations. Those stable choices leave customer-specific policies as configuration with a named owner. A different approver can use the same extraction mechanism without changing every customer\u0027s approval rule. A new source format gives the adapter work to do rather than silently losing fields until the data fits.\nThe boundary could be made explicit:\nShared mechanism\tCustomer-specific setting\t\nReturn an amount with currency and source location\tWhich purchasing category it belongs to\t\nRepresent an absent value as unresolved\tWho must supply or review that value\t\nDetect an unsupported input format\tWhich source systems this customer connects\t\nProduce a versioned extraction result\tWhich manager may accept the report\t\nThe second customer can change the right-hand column without redefining the extraction result for everyone. An unsupported document still needs a recognisable failure path rather than an empty report that looks like no purchases occurred. A version, known dependencies and the conditions under which the capability was evaluated give the next team somewhere to begin investigating it.\nGeneralisation does not supply permission\nCaution\nRemoving a name does not establish reuse rights. An artefact called a template may still contain a customer\u0027s confidential process, licensed material or distinctive configuration after their name is removed. The arrangement needs to distinguish the shared platform, the customer\u0027s deliverable, their data and any permitted reuse. A reusable input convention can belong to the platform while a particular mapping expresses the customer\u0027s process. The actual rights and agreement determine whether either can travel to another use.\nDAO Studio explored templatising service work, while YojnAI distinguished the shared platform from a partner\u0027s product. That distinction gives reuse a concrete form: the platform can develop while the partner keeps the work and records belonging to their application. Other cases may require independent implementation, an approved abstraction or an explicit licence. Sometimes a lesson informs the next design while the original artefact stays with its owner.\nA handover is part of the product decision\nConsulting can rely on a person who remembers the exceptions. A product has to make more of that knowledge available to the next team. For the report, a handover would explain how to connect the sources, change the permitted configuration, review an uncertain result and recover a failed run. It would also identify the responsibilities that stay with the provider and those the customer\u0027s team accepts. These choices give the shared units a particular operating context.\nAn easy setup screen can conceal configuration upkeep, evaluation and repair that somebody still has to perform. Without an intelligible handover, a supposedly self-service product may simply move that work into an invisible support queue. Its value depends on another team being able to operate the capability within understood limits, including the ordinary exceptions through which the report becomes useful to them.\nThe first adoption and the wider network\nDAO Studio also explored DAOnet, a network through which people could discover and compose capabilities. That introduced a circular adoption problem: contributors want demand, while users want capabilities they can already rely on. A service for one customer can reveal the first need, and a working reusable unit can make the next adoption easier. The reporting tool can deliver value to one business before hundreds of others join.\nA network could then improve discovery and coordination around that contribution. Its terms would need to make joining useful to the business: obtaining an ordinary report should not depend on surrendering its private process or participating in an unrelated token system. The capability\u0027s value gives the network something to connect; the network\u0027s value comes from making that connection easier.\nSupport can consume the product budget\nService income was one proposed source of support for product development and research; the studio’s earlier plan also depended on raising capital. They were not interchangeable sources of money. Service income first had to cover delivery and the continuing work needed to support the customer. Delivery has to leave enough capacity for product development to happen rather than consume it through unfinished support.\nA low installation cost says little if every new configuration creates hours of unpriced work. Subscription and conversion forecasts can help plan the operation, but their usefulness depends on demand and costs becoming observable as the service develops. The reusable mechanism should reduce reconstruction across customers; otherwise the product budget may only be subsidising repeated custom delivery.\nConsider a deliberately simple monthly budget. A service brings in 100 units of revenue. Delivery uses 60, continuing support uses 15 and the common operating costs use 10. That leaves 15 for product work or a reserve. If exceptional requests lift support to 30, the whole 15 has gone before anyone improves the shared mechanism. Calling part of the income a product budget does not create the time to spend it.\nReuse has an economic effect when it changes that arrangement. A clearer setup path might reduce the next customer\u0027s delivery effort; a fix to a common mechanism might reduce support across existing customers. Both can release capacity for another improvement. But generalising a capability also creates its own testing, documentation and compatibility work. The relevant comparison includes that upkeep. The product is becoming more sustainable when the shared work costs less than the reconstruction it prevents, without leaving the customer\u0027s exceptions unpaid and unattended.\nThis is why a second adoption matters more than a reusable-looking codebase. It exposes what travels, what has to be configured and what still depends on the original team. Service income can finance discovery; the resulting product has to earn its continuing maintenance through adoption. Research retains a different freedom: it can pursue an important possibility before there is a customer ready to pay for it, provided the studio can afford that time.\n","url":"https://daostudio.in/blog/turning-service-work-into-reusable-capability/","usageInfo":{"@id":"https://daostudio.in/terms/"}}</script>
+  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://daostudio.in/blog/turning-service-work-into-reusable-capability/#article","@type":"Article","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2024-06-18"},"description":"The second customer\u0027s similar request reveals which part of a service can become a product.","headline":"Turning service work into reusable capability","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-chassis"}]},"identifier":"content:dao-studio-service-to-reusable-capability","inLanguage":"en","keywords":["service to product","Startup-as-a-Service","reusable capability","customer-specific configuration","product handover","product budget"],"mainEntityOfPage":{"@id":"https://daostudio.in/blog/turning-service-work-into-reusable-capability/","@type":"WebPage","name":"Turning service work into reusable capability","relatedLink":["https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/agent-playbook-and-application/","https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/"],"url":"https://daostudio.in/blog/turning-service-work-into-reusable-capability/"},"mentions":[{"@id":"https://daostudio.in/daonet/#entity","@type":"CreativeWork","description":"DAOnet is DAO Studio’s protocol design for building on another team’s AI capability with its context, version and agreed use understood across applications; no marketplace runs.","http://purl.org/dc/terms/isPartOf":{"@id":"https://daostudio.in/#brand"},"identifier":"project:daonet","name":"DAOnet","subjectOf":[{"@id":"https://daostudio.in/daonet/","@type":"CollectionPage","identifier":"content:dao-studio-daonet","name":"DAOnet","url":"https://daostudio.in/daonet/"},{"@id":"https://daostudio.in/daonet/reuse-a-capability/#article","identifier":"content:dao-studio-daonet-docs","name":"Reuse a capability","url":"https://daostudio.in/daonet/reuse-a-capability/"},{"@id":"https://daostudio.in/daonet/mentions/","@type":"CollectionPage","identifier":"content:daonet-mentions","name":"DAOnet mentions","url":"https://daostudio.in/daonet/mentions/"}]},{"@id":"https://daostudio.in/yojnai/#entity","@type":"SoftwareApplication","applicationCategory":"DeveloperApplication","description":"YojnAI is DAO Studio’s paused product for composing AI applications that people can inspect, guide and improve, connecting models and tools to real organisational work.","http://purl.org/dc/terms/isPartOf":{"@id":"https://daostudio.in/#brand"},"identifier":"project:yojnai","name":"YojnAI","subjectOf":[{"@id":"https://daostudio.in/yojnai/","@type":"CollectionPage","identifier":"content:dao-studio-yojnai","name":"YojnAI","url":"https://daostudio.in/yojnai/"},{"@id":"https://daostudio.in/yojnai/compose-inspect-and-improve/#article","identifier":"content:dao-studio-yojnai-docs","name":"Compose, inspect and improve an application","url":"https://daostudio.in/yojnai/compose-inspect-and-improve/"},{"@id":"https://daostudio.in/yojnai/mentions/","@type":"CollectionPage","identifier":"content:yojnai-mentions","name":"YojnAI mentions","url":"https://daostudio.in/yojnai/mentions/"}]}],"name":"Turning service work into reusable capability","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"}],"publisher":{"@id":"https://daostudio.in/#organization","@type":"Organization","identifier":"organization:dspl","name":"DAO Studio Private Limited","sameAs":[{"@id":"https://github.com/DAO-Studio"}],"url":"https://daostudio.in/"},"text":"Turning service work into reusable capability\nSuppose the second customer asks for a report that sounds almost exactly like the one a team finished last month. The task looks familiar until the documents arrive: the columns differ, the approval comes from another person and a familiar category means something else. How much of last month\u0027s work has the team actually saved?\nThat question sat inside our service-to-product ambition at DAO Studio. Consulting put us close enough to an organisation to understand a useful problem. A product would let that work accumulate: a configurable application, a reusable mechanism and a handover through which the next team could use and improve it. The next customer would receive more than another round of custom development. The interesting part was finding what could remain stable as the organisation around it changed.\nTwo reports that only look alike\nImagine a team building a weekly purchasing report for a small business. It brings together invoice data, checks missing fields and prepares a manager\u0027s summary. Another business asks for something similar. The extraction routine may travel, while supplier records, approval rules and explanations of unusual transactions remain with the first business. The new customer uses another source format, defines a purchasing category differently and has a different approver. The product question is now precise: which mechanism can remain stable across those changes?\nThe two reports give us a way to examine the resemblance. Perhaps both need to identify a supplier and retain where an amount came from, while only the first uses a particular approval threshold. The common work can become a unit worth maintaining. The threshold remains an explanation of one customer\u0027s operation. Copying the whole solution would carry both together; rebuilding everything would throw away the discovery. A product begins to take shape when the team can make that difference usable by somebody else.\nFinding the stable part\nA reusable unit exposes what it needs and what it produces. In the reporting example, that could mean an explicit input format, a rule for representing missing values and an output that retains the relevant source locations. Those stable choices leave customer-specific policies as configuration with a named owner. A different approver can use the same extraction mechanism without changing every customer\u0027s approval rule. A new source format gives the adapter work to do rather than silently losing fields until the data fits.\nThe boundary could be made explicit:\nShared mechanism\tCustomer-specific setting\t\nReturn an amount with currency and source location\tWhich purchasing category it belongs to\t\nRepresent an absent value as unresolved\tWho must supply or review that value\t\nDetect an unsupported input format\tWhich source systems this customer connects\t\nProduce a versioned extraction result\tWhich manager may accept the report\t\nThe second customer can change the right-hand column without redefining the extraction result for everyone. An unsupported document still needs a recognisable failure path rather than an empty report that looks like no purchases occurred. A version, known dependencies and the conditions under which the capability was evaluated give the next team somewhere to begin investigating it.\nThe studio’s earlier proposition\nThe 2022 Startup-as-a-Service proposal joined venture setup to shared delivery. DAO Studio would lead a group supplying strategy, design, engineering, quality assurance and operations. A discounted development fee paid ahead of each phase was paired with a proposed share of future revenue. The product was to reach its first market entry and a handover, then remain listed as a utility under defined platform terms, including an initial exclusive period and a cap on revenue sharing.\nThat made two different bets. Hands-on work would help a venture reach something useful; a platform listing would give the resulting utility a route beyond the original engagement. The question underneath them still stands: can the reusable part earn its upkeep after the people who created it hand the work over?\nA creative and design partnership and a consumer-app prototyping proposal explored different sides of that arrangement. Neither made every partner’s product a studio-owned asset. The intended right to turn the work into a template needed to stay distinct from ownership of the customer’s product and from the actual rights agreed for a particular engagement.\nGeneralisation does not supply permission\nCaution\nRemoving a name does not establish reuse rights. An artefact called a template may still contain a customer\u0027s confidential process, licensed material or distinctive configuration after their name is removed. The arrangement needs to distinguish the shared platform, the customer\u0027s deliverable, their data and any permitted reuse. A reusable input convention can belong to the platform while a particular mapping expresses the customer\u0027s process. The actual rights and agreement determine whether either can travel to another use.\nWe explored templatising service work at DAO Studio, while YojnAI distinguished the shared platform from a partner\u0027s product. That distinction gives reuse a concrete form: the platform can develop while the partner keeps the work and records belonging to their application. Other cases may require independent implementation, an approved abstraction or an explicit licence. Sometimes a lesson informs the next design while the original artefact stays with its owner.\nA handover is part of the product decision\nConsulting can rely on a person who remembers the exceptions. A product has to make more of that knowledge available to the next team. For the report, a handover would explain how to connect the sources, change the permitted configuration, review an uncertain result and recover a failed run. It would also identify the responsibilities that stay with the provider and those the customer\u0027s team accepts. These choices give the shared units a particular operating context.\nAn easy setup screen can conceal configuration upkeep, evaluation and repair that somebody still has to perform. Without a handover the next team can follow, a supposedly self-service product may simply move that work into a support queue nobody sees. Its value depends on another team being able to run the capability knowing its limits, including the ordinary exceptions that make the report useful to them.\nThe first adoption and the wider network\nWe also explored DAOnet, a network through which people could discover and compose capabilities. That introduced a circular adoption problem: contributors want demand, while users want capabilities they can already rely on. A service for one customer can reveal the first need, and a working reusable unit can make the next adoption easier. The reporting tool can deliver value to one business before hundreds of others join.\nA network could then improve discovery and coordination around that contribution. Its terms would need to make joining useful to the business: obtaining an ordinary report should not depend on surrendering its private process or participating in an unrelated token system. The capability\u0027s value gives the network something to connect; the network\u0027s value comes from making that connection easier.\nSupport can consume the product budget\nService income was one proposed source of support for product development and research; our earlier plan also depended on raising capital. They were not interchangeable sources of money. Service income first had to cover delivery and the continuing work needed to support the customer. Delivery has to leave enough capacity for product development to happen rather than consume it through unfinished support.\nA low installation cost says little if every new configuration creates hours of unpriced work. Subscription and conversion forecasts help plan the operation once the running service shows what demand and costs really are. The reusable mechanism should reduce reconstruction across customers; otherwise the product budget may only be subsidising repeated custom delivery.\nConsider a deliberately simple monthly budget. A service brings in 100 units of revenue. Delivery uses 60, continuing support uses 15 and the common operating costs use 10. That leaves 15 for product work or a reserve. If exceptional requests lift support to 30, the whole 15 has gone before anyone improves the shared mechanism. Calling part of the income a product budget does not create the time to spend it.\nReuse has an economic effect when it changes that arrangement. A clearer setup path might reduce the next customer\u0027s delivery effort; a fix to a common mechanism might reduce support across existing customers. Both can release capacity for another improvement. But generalising a capability also creates its own testing, documentation and compatibility work. The relevant comparison includes that upkeep. The product is becoming more sustainable when the shared work costs less than the reconstruction it prevents, without leaving the customer\u0027s exceptions unpaid and unattended.\nThis is why a second adoption matters more than a reusable-looking codebase. It exposes what travels, what has to be configured and what still depends on the original team. Service income can finance discovery; the resulting product has to earn its continuing maintenance through adoption. Research retains a different freedom: it can pursue an important possibility before there is a customer ready to pay for it, provided the studio can afford that time.\n","url":"https://daostudio.in/blog/turning-service-work-into-reusable-capability/","usageInfo":{"@id":"https://daostudio.in/terms/"}}</script>
   
 
   
@@ -501,6 +529,8 @@
 
 
 
+
+
 >DAO Studio</a>
     
 
@@ -527,6 +557,8 @@
 
 
 
+
+
 ><span class="shell__icon shell__icon--search" aria-hidden="true"></span><kbd data-search-shortcut aria-hidden="true">⌘ K</kbd></a>
   
 
@@ -541,6 +573,7 @@
     <nav class="frame__nav" id="publication-navigation" aria-label="Primary navigation">
       <ul>
       
+        
         
         
         <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;" 
@@ -563,8 +596,12 @@
 
 
 
->Home</a><p class="frame__destination-description">Make AI useful through composed applications, coordinated response and capabilities others can build upon.</p></li>
+
+
+>Home</a><p class="frame__destination-description">DAO Studio makes AI useful through composed applications, coordinated response and capabilities others can build upon. Its products are paused and remain available through RawThoughts consulting.</p></li>
+        
       
+        
         
         
         <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;collections&#x2F;" 
@@ -587,8 +624,12 @@
 
 
 
+
+
 >Thoughts</a><p class="frame__destination-description">Three inquiries from the studio&#x27;s products: how an incident is carried from request to response, how people join an application while it is working and what a capability must preserve to serve another team. Standalone essays are on the Blog.</p></li>
+        
       
+        
         
         
         <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;blog&#x2F;" 
@@ -611,8 +652,12 @@
 
 
 
+
+
  aria-current="location">Blog</a><p class="frame__destination-description">Composition, feedback, response and the questions behind DAO Studio&#x27;s work.</p></li>
+        
       
+        
         
         
         <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;about&#x2F;" 
@@ -635,7 +680,10 @@
 
 
 
+
+
 >About</a><p class="frame__destination-description">How an ambition to help people create decentralised, autonomous organisations became three ways to make AI capability useful.</p></li>
+        
       
       </ul>
     </nav>
@@ -668,6 +716,11 @@
   <script>try{var h=document.currentScript.previousElementSibling,u=h&&h.querySelector(".frame__menu"),n=h&&h.querySelector(".frame__nav");if(u&&n){u.hidden=false;var c=getComputedStyle(u).display!=="none";h.setAttribute("data-navigation-mode",c?"compact":"direct");u.setAttribute("aria-expanded",String(!c));n.setAttribute("data-collapsed",String(c))}if(h){var s=h.getBoundingClientRect().height,d=document.documentElement;d.style.setProperty("--frame-header-height",s+"px");d.style.setProperty("--frame-chrome",(["fixed","sticky"].includes(getComputedStyle(h).position)?s:0)+"px")}}catch(x){}</script>
 
   <main id="main" tabindex="-1" data-structure="page" data-family="article" data-selection-scope>
+    
+    
+    
+    
+    <p hidden data-reading-cache-status>Showing a saved copy. Reload when you’re back online.</p>
     
     
     <span id="reading-overflow-label" hidden>Scroll sideways to see the rest. Use the arrow keys when focused.</span>
@@ -768,28 +821,6 @@
         
       
         
-        <li data-heading-level="2"><a href="#the-studio-s-earlier-proposition" 
-
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:dao-studio"
- data-gazette-destination-content="content:dao-studio-service-to-reusable-capability"
-
-
- data-gazette-destination-theme="theme:chassis"
- 
-
-
-
-
-
->The studio’s earlier proposition</a></li>
-        
-      
-        
         <li data-heading-level="2"><a href="#two-reports-that-only-look-alike" 
 
 
@@ -803,6 +834,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -830,7 +863,33 @@
 
 
 
+
+
 >Finding the stable part</a></li>
+        
+      
+        
+        <li data-heading-level="2"><a href="#the-studio-s-earlier-proposition" 
+
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:dao-studio"
+ data-gazette-destination-content="content:dao-studio-service-to-reusable-capability"
+
+
+ data-gazette-destination-theme="theme:chassis"
+ 
+
+
+
+
+
+
+
+>The studio’s earlier proposition</a></li>
         
       
         
@@ -847,6 +906,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -874,6 +935,8 @@
 
 
 
+
+
 >A handover is part of the product decision</a></li>
         
       
@@ -891,6 +954,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -918,6 +983,8 @@
 
 
 
+
+
 >Support can consume the product budget</a></li>
         
       
@@ -938,12 +1005,13 @@
 
       </div>
       
-      <div class="publication-body"><p>Suppose the second customer asks for a report that sounds almost exactly like the one a team finished last month. The task looks familiar until the documents arrive: the columns differ, the approval comes from another person and a familiar category means something else. How much of last month's work has the team actually saved?</p>
-<p>That question sat inside DAO Studio's service-to-product ambition. Consulting put the team close enough to an organisation to understand a useful problem. A product would let that work accumulate: a configurable application, a reusable mechanism and a handover through which the next team could use and improve it. The next customer would receive more than another round of custom development. The interesting part was finding what could remain stable as the organisation around it changed.</p>
-<h2 id="the-studio-s-earlier-proposition">The studio’s earlier proposition</h2>
-<p>The 2022 Startup-as-a-Service proposal joined venture setup to shared delivery. DAO Studio would lead a group supplying strategy, design, engineering, quality assurance and operations. A discounted development fee paid ahead of each phase was paired with a proposed share of future revenue. The product was to reach its first market entry and a handover, then remain listed as a utility under defined platform terms, including an initial exclusive period and a cap on revenue sharing.</p>
-<p>That made two different bets. Hands-on work would help a venture reach something useful; a platform listing would give the resulting utility a route beyond the original engagement. The question underneath them still stands: can the reusable part earn its upkeep after the people who created it hand the work over?</p>
-<p>A creative and design partnership and a consumer-app prototyping proposal explored different sides of that arrangement. Neither made every partner’s product a studio-owned asset. The intended right to turn the work into a template needed to stay distinct from ownership of the customer’s product and from the actual rights agreed for a particular engagement.</p>
+      
+
+  
+  
+
+<div class="publication-body"><p>Suppose the second customer asks for a report that sounds almost exactly like the one a team finished last month. The task looks familiar until the documents arrive: the columns differ, the approval comes from another person and a familiar category means something else. How much of last month's work has the team actually saved?</p>
+<p>That question sat inside our service-to-product ambition at DAO Studio. Consulting put us close enough to an organisation to understand a useful problem. A product would let that work accumulate: a configurable application, a reusable mechanism and a handover through which the next team could use and improve it. The next customer would receive more than another round of custom development. The interesting part was finding what could remain stable as the organisation around it changed.</p>
 <h2 id="two-reports-that-only-look-alike">Two reports that only look alike</h2>
 <p>Imagine a team building a weekly purchasing report for a small business. It brings together invoice data, checks missing fields and prepares a manager's summary. Another business asks for something similar. The extraction routine may travel, while supplier records, approval rules and explanations of unusual transactions remain with the first business. The new customer uses another source format, defines a purchasing category differently and has a different approver. The product question is now precise: which mechanism can remain stable across those changes?</p>
 <p>The two reports give us a way to examine the resemblance. Perhaps both need to identify a supplier and retain where an amount came from, while only the first uses a particular approval threshold. The common work can become a unit worth maintaining. The threshold remains an explanation of one customer's operation. Copying the whole solution would carry both together; rebuilding everything would throw away the discovery. A product begins to take shape when the team can make that difference usable by somebody else.</p>
@@ -979,24 +1047,32 @@
 </table>
 </div>
 <p>The second customer can change the right-hand column without redefining the extraction result for everyone. An unsupported document still needs a recognisable failure path rather than an empty report that looks like no purchases occurred. A version, known dependencies and <a href="https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/" data-gazette-link="content:dao-studio-service-to-reusable-capability#link-1" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-what-a-github-for-intelligence-must-preserve" data-gazette-destination-site="site:dao-studio" data-gazette-destination-relationships="related" data-gazette-destination-theme="theme:chassis">the conditions under which the capability was evaluated</a> give the next team somewhere to begin investigating it.</p>
+<h2 id="the-studio-s-earlier-proposition">The studio’s earlier proposition</h2>
+<p>The 2022 Startup-as-a-Service proposal joined venture setup to shared delivery. DAO Studio would lead a group supplying strategy, design, engineering, quality assurance and operations. A discounted development fee paid ahead of each phase was paired with a proposed share of future revenue. The product was to reach its first market entry and a handover, then remain listed as a utility under defined platform terms, including an initial exclusive period and a cap on revenue sharing.</p>
+<p>That made two different bets. Hands-on work would help a venture reach something useful; a platform listing would give the resulting utility a route beyond the original engagement. The question underneath them still stands: can the reusable part earn its upkeep after the people who created it hand the work over?</p>
+<p>A creative and design partnership and a consumer-app prototyping proposal explored different sides of that arrangement. Neither made every partner’s product a studio-owned asset. The intended right to turn the work into a template needed to stay distinct from ownership of the customer’s product and from the actual rights agreed for a particular engagement.</p>
 <h2 id="generalisation-does-not-supply-permission">Generalisation does not supply permission</h2>
 <div class="markdown-alert markdown-alert-caution">
 <p class="markdown-alert-title">Caution</p>
 <p><strong>Removing a name does not establish reuse rights.</strong> An artefact called a template may still contain a customer's confidential process, licensed material or distinctive configuration after their name is removed. The arrangement needs to distinguish the shared platform, the customer's deliverable, their data and any permitted reuse. A reusable input convention can belong to the platform while a particular mapping expresses the customer's process. The actual rights and agreement determine whether either can travel to another use.</p>
 </div>
-<p>DAO Studio explored templatising service work, while <a href="https://daostudio.in/yojnai/" data-gazette-link="content:dao-studio-service-to-reusable-capability#link-2" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-yojnai" data-gazette-destination-site="site:dao-studio" data-gazette-destination-theme="theme:chassis">YojnAI</a> distinguished the shared platform from a partner's product. That distinction gives reuse a concrete form: the platform can develop while the partner keeps the work and records belonging to their application. Other cases may require independent implementation, an approved abstraction or an explicit licence. Sometimes a lesson informs the next design while the original artefact stays with its owner.</p>
+<p>We explored templatising service work at DAO Studio, while <a href="https://daostudio.in/yojnai/" data-gazette-link="content:dao-studio-service-to-reusable-capability#link-2" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-yojnai" data-gazette-destination-site="site:dao-studio" data-gazette-destination-theme="theme:chassis">YojnAI</a> distinguished the shared platform from a partner's product. That distinction gives reuse a concrete form: the platform can develop while the partner keeps the work and records belonging to their application. Other cases may require independent implementation, an approved abstraction or an explicit licence. Sometimes a lesson informs the next design while the original artefact stays with its owner.</p>
 <h2 id="a-handover-is-part-of-the-product-decision">A handover is part of the product decision</h2>
 <p>Consulting can rely on a person who remembers the exceptions. A product has to make more of that knowledge available to the next team. For the report, a handover would explain how to connect the sources, change the permitted configuration, review an uncertain result and recover a failed run. It would also identify the responsibilities that stay with the provider and those the customer's team accepts. These choices give <a href="https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/agent-playbook-and-application/" data-gazette-link="content:dao-studio-service-to-reusable-capability#link-3" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-agent-playbook-and-application" data-gazette-destination-site="site:dao-studio" data-gazette-destination-relationships="related" data-gazette-destination-theme="theme:chassis">the shared units a particular operating context</a>.</p>
-<p>An easy setup screen can conceal configuration upkeep, evaluation and repair that somebody still has to perform. Without an intelligible handover, a supposedly self-service product may simply move that work into an invisible support queue. Its value depends on another team being able to operate the capability within understood limits, including the ordinary exceptions through which the report becomes useful to them.</p>
+<p>An easy setup screen can conceal configuration upkeep, evaluation and repair that somebody still has to perform. Without a handover the next team can follow, a supposedly self-service product may simply move that work into a support queue nobody sees. Its value depends on another team being able to run the capability knowing its limits, including the ordinary exceptions that make the report useful to them.</p>
 <h2 id="the-first-adoption-and-the-wider-network">The first adoption and the wider network</h2>
-<p>DAO Studio also explored <a href="https://daostudio.in/daonet/" data-gazette-link="content:dao-studio-service-to-reusable-capability#link-4" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-daonet" data-gazette-destination-site="site:dao-studio" data-gazette-destination-theme="theme:chassis">DAOnet</a>, a network through which people could discover and compose capabilities. That introduced a circular adoption problem: contributors want demand, while users want capabilities they can already rely on. A service for one customer can reveal the first need, and a working reusable unit can make the next adoption easier. The reporting tool can deliver value to one business before hundreds of others join.</p>
+<p>We also explored <a href="https://daostudio.in/daonet/" data-gazette-link="content:dao-studio-service-to-reusable-capability#link-4" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-daonet" data-gazette-destination-site="site:dao-studio" data-gazette-destination-theme="theme:chassis">DAOnet</a>, a network through which people could discover and compose capabilities. That introduced a circular adoption problem: contributors want demand, while users want capabilities they can already rely on. A service for one customer can reveal the first need, and a working reusable unit can make the next adoption easier. The reporting tool can deliver value to one business before hundreds of others join.</p>
 <p>A network could then improve discovery and coordination around that contribution. Its terms would need to make joining useful to the business: obtaining an ordinary report should not depend on surrendering its private process or participating in an unrelated token system. The capability's value gives the network something to connect; the network's value comes from making that connection easier.</p>
 <h2 id="support-can-consume-the-product-budget">Support can consume the product budget</h2>
-<p>Service income was one proposed source of support for product development and research; the studio’s earlier plan also depended on raising capital. They were not interchangeable sources of money. Service income first had to cover delivery and the continuing work needed to support the customer. Delivery has to leave enough capacity for product development to happen rather than consume it through unfinished support.</p>
-<p>A low installation cost says little if every new configuration creates hours of unpriced work. Subscription and conversion forecasts can help plan the operation, but their usefulness depends on demand and costs becoming observable as the service develops. The reusable mechanism should reduce reconstruction across customers; otherwise the product budget may only be subsidising repeated custom delivery.</p>
+<p>Service income was one proposed source of support for product development and research; our earlier plan also depended on raising capital. They were not interchangeable sources of money. Service income first had to cover delivery and the continuing work needed to support the customer. Delivery has to leave enough capacity for product development to happen rather than consume it through unfinished support.</p>
+<p>A low installation cost says little if every new configuration creates hours of unpriced work. Subscription and conversion forecasts help plan the operation once the running service shows what demand and costs really are. The reusable mechanism should reduce reconstruction across customers; otherwise the product budget may only be subsidising repeated custom delivery.</p>
 <p>Consider a deliberately simple monthly budget. A service brings in 100 units of revenue. Delivery uses 60, continuing support uses 15 and the common operating costs use 10. That leaves 15 for product work or a reserve. If exceptional requests lift support to 30, the whole 15 has gone before anyone improves the shared mechanism. Calling part of the income a product budget does not create the time to spend it.</p>
 <p>Reuse has an economic effect when it changes that arrangement. A clearer setup path might reduce the next customer's delivery effort; a fix to a common mechanism might reduce support across existing customers. Both can release capacity for another improvement. But generalising a capability also creates its own testing, documentation and compatibility work. The relevant comparison includes that upkeep. The product is becoming more sustainable when the shared work costs less than the reconstruction it prevents, without leaving the customer's exceptions unpaid and unattended.</p>
 <p>This is why a second adoption matters more than a reusable-looking codebase. It exposes what travels, what has to be configured and what still depends on the original team. Service income can finance discovery; the resulting product has to earn its continuing maintenance through adoption. Research retains a different freedom: it can pursue an important possibility before there is a customer ready to pay for it, provided the studio can afford that time.</p>
+
+  <span class="publication-depth" aria-hidden="true">
+    <span data-reading-depth="25"></span><span data-reading-depth="50"></span><span data-reading-depth="75"></span><span data-reading-depth="100"></span>
+  </span>
 </div>
 
       
@@ -1018,7 +1094,7 @@
 
 <dl class="reading-credit">
   <div class="reading-byline"><dt>By</dt> <dd>
-<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" 
+<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
 
 
   
@@ -1038,7 +1114,9 @@
  data-gazette-destination-theme="theme:chronicle"
  
 
+
  rel="author"
+
 
 
  aria-describedby=" crossing-description"
@@ -1046,7 +1124,7 @@
 </dd></div>
   
   <div class="reading-date"><dt>Published</dt> <dd><time datetime="2024-06-18">18 June 2024</time></dd></div>
-  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-21T09:00:00+05:30">21 November 2026</time></dd></div>
+  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
 </dl>
 
 
@@ -1084,6 +1162,8 @@
 
 
 
+
+
 >service to product</a></li>
 
 <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=Startup-as-a-Service" 
@@ -1105,6 +1185,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1136,6 +1218,8 @@
 
 
 
+
+
 >reusable capability</a></li>
 
 <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=customer-specific%20configuration" 
@@ -1157,6 +1241,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1188,6 +1274,8 @@
 
 
 
+
+
 >product handover</a></li>
 
 <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=product%20budget" 
@@ -1209,6 +1297,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1275,6 +1365,8 @@
 
 
 
+
+
 >Some things never change. It’s time they do…</a></h3>
       <p>From YojnAI’s memory wrappers to a harder question: how could learned capacities be recombined, and what would useful reuse have to preserve?</p>
       
@@ -1300,6 +1392,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1335,8 +1429,10 @@
 
 
 
+
+
 >DAOnet</a></h3>
-      <p>Build on another team’s AI capability with its context, version and agreed use understood across applications.</p>
+      <p>DAOnet is DAO Studio’s protocol design for building on another team’s AI capability with its context, version and agreed use understood across applications; no marketplace runs.</p>
       
     </li>
   
@@ -1365,8 +1461,10 @@
 
 
 
+
+
 >YojnAI</a></h3>
-      <p>Compose AI applications people can inspect, guide and improve, connecting models and tools to real organisational work.</p>
+      <p>YojnAI is DAO Studio’s paused product for composing AI applications that people can inspect, guide and improve, connecting models and tools to real organisational work.</p>
       
     </li>
   
@@ -1390,6 +1488,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1452,6 +1552,8 @@
 
 
 
+
+
  aria-describedby=" crossing-description"
 >Learn More</a>
 </div>
@@ -1465,8 +1567,10 @@
   
 
 
+
 <span id="crossing-description" hidden>Opens another publication</span>
 <span id="external-description" hidden>Leaves this site</span>
+<span id="new-tab-description" hidden>Opens in a new tab</span>
 
 
   
@@ -1482,7 +1586,7 @@
     
     
     
-    <section class="shell__tenant" data-tenant="settings" data-tenant-title="Display settings" hidden>
+    <section class="shell__tenant" data-tenant="settings" data-tenant-title="Settings" hidden>
       <fieldset class="shell__setting" data-setting="color-mode">
         <legend>Colour mode</legend>
         <div class="shell__setting-options">
@@ -1537,6 +1641,52 @@
 
   
 
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+
+
+
+
+<fieldset class="shell__setting" data-analytics-consent aria-describedby="analytics-description"
+  data-status-off="Analytics is off."
+  data-status-loading="Turning analytics on…"
+  data-status-on="Analytics is on for this site. Choose Keep analytics off to stop."
+  data-status-failed="Analytics could not start. It remains off."
+  data-status-reload="Analytics is on for this site. Reload this page to resume measurement here." hidden>
+  <legend>Google Analytics</legend>
+  <p id="analytics-description">May we use Google Analytics to see which pages you read, how far you read and which links you follow? It helps us make the site easier to use and decide what to write about next. The <a href="https:&#x2F;&#x2F;daostudio.in&#x2F;privacy&#x2F;">Privacy notice</a> explains what we collect and how we use it.</p>
+  <div class="shell__setting-options">
+    <label><input type="radio" name="analytics-consent" value="allow">Allow analytics</label>
+    <label><input type="radio" name="analytics-consent" value="decline" checked>Keep analytics off</label>
+  </div>
+  <p class="shell__status" role="status" data-analytics-status>Analytics is off.</p>
+  <p class="shell__status" role="status" data-analytics-storage hidden>Analytics is off. Your browser could not save your choice.</p>
+  <button type="button" class="control control--secondary" data-analytics-reload hidden>Reload page</button>
+  <script type="application/json" data-analytics-binding>{"binding":{"contract":"publication-analytics-v1","measurement_id":"G-ZNG4MF79EH"},"consentVersion":"six-site-funnel-v3","publicPageUrl":"https://daostudio.in/blog/turning-service-work-into-reusable-capability/","campaigns":"youtube/social/rawthoughts-ecosystem/getharsh-channel, youtube/social/rawthoughts-ecosystem/rawthoughts-channel, youtube/social/rawthoughts-ecosystem/sleepwalker-channel, linkedin/social/rawthoughts-ecosystem/rawthoughts-page","coordinates":{"site":"site:dao-studio","content":"content:dao-studio-service-to-reusable-capability"}}</script>
+</fieldset>
+<div class="analytics-banner-anchor">
+<aside class="analytics-banner" data-analytics-banner aria-labelledby="analytics-banner-title" hidden>
+  <h2 id="analytics-banner-title">Optional analytics</h2>
+  <p>May we use Google Analytics to see which pages you read, how far you read and which links you follow? It helps us make the site easier to use and decide what to write about next. The <a href="https:&#x2F;&#x2F;daostudio.in&#x2F;privacy&#x2F;">Privacy notice</a> explains what we collect and how we use it. You can change your choice in <a href="#analytics-description" data-command-trigger="settings" aria-haspopup="dialog" hidden>Settings</a>.</p>
+  <div class="analytics-banner__choices">
+    <button class="control control--secondary" type="button" data-analytics-choice="allow">Allow analytics</button>
+    <button class="control control--secondary" type="button" data-analytics-choice="decline">Keep analytics off</button>
+  </div>
+  <p role="status" data-analytics-storage hidden>Analytics is off. Your browser could not save your choice.</p>
+</aside>
+</div>
 
 
       
@@ -1610,8 +1760,10 @@
 
 
 
+
+
 >DAO Studio</a>
-        <p class="frame__footer-description">Make AI useful through composed applications, coordinated response and capabilities others can build upon.</p>
+        <p class="frame__footer-description">DAO Studio makes AI useful through composed applications, coordinated response and capabilities others can build upon. Its products are paused and remain available through RawThoughts consulting.</p>
       
       </div>
       
@@ -1638,6 +1790,8 @@
 
 
 
+
+
  aria-describedby=" crossing-description"
 >Gazette</a> · <a class="frame__footer-theme" href="https:&#x2F;&#x2F;github.com&#x2F;getHarshOnline&#x2F;gazette-theme-chassis" 
 
@@ -1650,7 +1804,9 @@
 
 
 
+
  rel=" external"
+
 
 
  aria-describedby=" external-description"
@@ -1677,13 +1833,18 @@
 
 
 
+
  rel=" external"
 
 
+
  aria-describedby=" external-description"
->Email</a></li>
+ class="frame__footer-icon" aria-label="Email"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">Email</span></a></li>
         
         
+          
+          
           
           
           
@@ -1698,11 +1859,41 @@
 
 
 
+
  rel=" external"
 
 
+
  aria-describedby=" external-description"
->GitHub</a></li>
+ class="frame__footer-icon" aria-label="GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">GitHub</span></a></li>
+          
+          
+          
+          
+          
+          
+          <li><a href="https:&#x2F;&#x2F;linkedin.daostudio.in&#x2F;" 
+
+
+
+ data-gazette-destination-kind="external"
+ data-relationship="external"
+
+
+
+
+
+
+ rel=" external"
+
+
+
+ aria-describedby=" external-description"
+ class="frame__footer-icon" aria-label="LinkedIn"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">LinkedIn</span></a></li>
+          
+          
           
           
           
@@ -1718,11 +1909,14 @@
 
 
 
+
  rel=" external"
 
 
+
  aria-describedby=" external-description"
->X</a></li>
+ class="frame__footer-icon" aria-label="X"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">X</span></a></li>
           
           
         
@@ -1775,6 +1969,8 @@
 
 
 
+
+
  aria-describedby=" crossing-description"
 >Services</a></li>
     
@@ -1793,6 +1989,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1820,9 +2018,12 @@
 
 
 
+
+
 >Terms</a></li>
     
     
+      
       <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;sitemap.xml" 
 
 
@@ -1838,8 +2039,11 @@
 
 
 
+
+
  type="application&#x2F;xml">Sitemap</a></li>
     
+      
       <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;llms.txt" 
 
 
@@ -1855,10 +2059,17 @@
 
 
 
- type="text&#x2F;plain">llms.txt</a></li>
+
+
+ type="text&#x2F;plain" class="frame__footer-icon" aria-label="llms.txt"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M5.5 7a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1zM5 9.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 0 1h-2a.5.5 0 0 1-.5-.5"/>
+  <path d="M9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.5zm0 1v2A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">llms.txt</span></a></li>
     
     
     
+      
+      
+      
       <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;feed.xml" 
 
 
@@ -1871,11 +2082,22 @@
 
 
 
+ rel="alternate"
 
 
 
- type="application&#x2F;atom+xml" rel="alternate">Atom</a></li>
+
+ type="application&#x2F;atom+xml" class="frame__footer-icon" aria-label="Atom"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor">
+    <ellipse cx="8" cy="8" rx="7.25" ry="3"/>
+    <ellipse cx="8" cy="8" rx="7.25" ry="3" transform="rotate(60 8 8)"/>
+    <ellipse cx="8" cy="8" rx="7.25" ry="3" transform="rotate(120 8 8)"/>
+  </g>
+  <circle cx="8" cy="8" r="1"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">Atom</span></a></li>
     
+      
+      
+      
       <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;feed.json" 
 
 
@@ -1888,11 +2110,17 @@
 
 
 
+ rel="alternate"
 
 
 
- type="application&#x2F;feed+json" rel="alternate">JSON Feed</a></li>
+
+ type="application&#x2F;feed+json" class="frame__footer-icon" aria-label="JSON Feed"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M2.114 8.063V7.9c1.005-.102 1.497-.615 1.497-1.6V4.503c0-1.094.39-1.538 1.354-1.538h.273V2h-.376C3.25 2 2.49 2.759 2.49 4.352v1.524c0 1.094-.376 1.456-1.49 1.456v1.299c1.114 0 1.49.362 1.49 1.456v1.524c0 1.593.759 2.352 2.372 2.352h.376v-.964h-.273c-.964 0-1.354-.444-1.354-1.538V9.663c0-.984-.492-1.497-1.497-1.6M13.886 7.9v.163c-1.005.103-1.497.616-1.497 1.6v1.798c0 1.094-.39 1.538-1.354 1.538h-.273v.964h.376c1.613 0 2.372-.759 2.372-2.352v-1.524c0-1.094.376-1.456 1.49-1.456V7.332c-1.114 0-1.49-.362-1.49-1.456V4.352C13.51 2.759 12.75 2 11.138 2h-.376v.964h.273c.964 0 1.354.444 1.354 1.538V6.3c0 .984.492 1.497 1.497 1.6"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">JSON Feed</span></a></li>
     
+      
+      
+      
       <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;rss.xml" 
 
 
@@ -1905,10 +2133,14 @@
 
 
 
+ rel="alternate"
 
 
 
- type="application&#x2F;rss+xml" rel="alternate">RSS</a></li>
+
+ type="application&#x2F;rss+xml" class="frame__footer-icon" aria-label="RSS"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M14 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1zM2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z"/>
+  <path d="M5.5 12a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m-3-8.5a1 1 0 0 1 1-1c5.523 0 10 4.477 10 10a1 1 0 1 1-2 0 8 8 0 0 0-8-8 1 1 0 0 1-1-1m0 4a1 1 0 0 1 1-1 6 6 0 0 1 6 6 1 1 0 1 1-2 0 4 4 0 0 0-4-4 1 1 0 0 1-1-1"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">RSS</span></a></li>
     
     
     </ul>

@@ -14,6 +14,12 @@
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#e9eee9">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1813">
   
+  
+  
+  
+    
+    
+  
   <title>Follow the data, not the deployment label</title>
   
     
@@ -193,6 +199,13 @@
   
   
   
+  
+  
+    
+  
+  
+  
+    
     
     
     
@@ -200,15 +213,9 @@
     
     
     
-  
-    
-    
     
   
     
-    
-    
-  
     
     
     
@@ -216,15 +223,9 @@
     
     
     
-  
-    
-    
     
   
     
-    
-    
-  
     
     
     
@@ -232,15 +233,9 @@
     
     
     
-  
-    
-    
     
   
     
-    
-    
-  
     
     
     
@@ -248,11 +243,44 @@
     
     
     
+    
+  
+    
+    
+    
+    
   
     
     
     
+    
   
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
+    
+    
+    
+  
+    
     
     
     
@@ -272,6 +300,7 @@
   
   
   <script type="importmap">{"imports":{"@base/ambient-video":"https://daostudio.in/assets/ambient-video.js","@base/analytics":"https://daostudio.in/assets/analytics-sdk.js","@base/search":"https://daostudio.in/assets/search.js","@base/search-sdk":"https://daostudio.in/assets/search-sdk.js","@base/settings":"https://daostudio.in/assets/settings.js","@base/video-reveal":"https://daostudio.in/assets/video-reveal.js","@base/webmcp":"https://daostudio.in/assets/webmcp-sdk.js"}}</script>
+    
     
     
     
@@ -348,7 +377,7 @@
   
 
 
-<script type="application/json" id="webmcp-binding">{"binding":{"contract":"publication-webmcp-v1","tools":["current_page","search"]},"currentPage":{"body_text":"Follow the data, not the deployment label\nThe customer has installed the application on their own machine. They ask it a question about a document stored there, receive an answer and later send a correction. Where did the document go? Where is the correction now? If they stop the application, which parts of that exchange remain elsewhere?\nThe installation answers only part of those questions. It can keep retrieval close to the customer\u0027s records while sending prepared context to a provider\u0027s gateway, using another organisation\u0027s model and retaining a trace in a separate store. Those connections are the service the customer has chosen to depend on. Following them gives “self-hosted” a more useful meaning than either a promise that everything stayed local or a reason to discount the control the local component really provides.\nYojnAI\u0027s operating model makes this distinction concrete. Customer-side instances and databases were intended to connect to services and caches hosted by DAO Studio. Create, Deploy, Improve and Comply described different responsibilities: configure the composition, serve its requests, prepare improvements from feedback, and govern access or personal-information exchange. Their relationship determined the application the customer would actually operate.\nA local model is one part of the system\nIn YojnAI’s pilots in investment banking, operations and the CFO office, I adapted a 4-bit Mistral 7B model through reinforcement learning from human feedback: MMLU comparable to GPT-3.5, BigBench above 70%, and self-hosting at about $1.75 an hour. Those are the results I reported at the time. The hourly figure is not the cost of delivering and supporting the whole application.\nThe February 2024 operating design made the split explicit. The customer’s infrastructure held the application, integration, model instances and trace, user and document databases. YOJN hosted gateways, microservices and stores for configuration, feedback and metrics. Installing the model beside the customer’s documents therefore left other parts of the operation crossing that boundary. A self-hosted model and a wholly local service were different arrangements in the studio’s own design.\nWhere each thing goes\nFollowing that exchange means distinguishing the source document from the context prepared for a model, and both from the execution record. The source can remain in the customer\u0027s system while a selected passage travels in a request. The trace might retain the passage, a source identifier or only the result; each choice changes what can later be investigated and what information remains outside the customer\u0027s machine. Feedback then creates another record with its own destination and use. One exchange has produced several continuing relationships, even if the customer saw a single answer.\nAn illustrative hybrid deployment makes the questions easier to locate.\nObject\tExample path\tWhat the customer needs to know\t\nSource document\tCustomer store → customer-side retrieval\tWhich component can read the original?\t\nPrepared context\tRetrieval → hosted gateway → selected model provider\tWhich passages leave the local environment?\t\nModel result\tProvider → application\tWhere is it retained and attached to the request?\t\nDiagnostic trace\tSelected steps → diagnostic store\tDoes it contain passages, identifiers or only operational metadata?\t\nReviewer correction\tReview screen → feedback project\tWhich application and permitted improvement purpose does it serve?\t\nMoving the model changes one row of this map; it does not automatically move the diagnostic or feedback stores. A box labelled “cloud” or “on-premise” is too broad to show the customer which dependencies remain. Each transfer and continuing record needs its own destination and purpose.\nCreation, deployment, improvement and compliance are separate jobs\nCreation is the work of preparing the composition and its connections. Deployment makes a selected arrangement available for requests. Improvement examines feedback and prepares changes. Compliance concerns the conditions under which information and access are handled.\nThose roles can be served through different components and by different people. In YojnAI’s operating design, creation began as consulting and deployment as installation services; broader self-service was a proposed extension. A configuration screen did not remove the work of understanding the source or adapting the workflow, and a local deployment could still depend on the provider\u0027s improvement process. The customer\u0027s own people also need a way to keep their knowledge current and correct a mismatch in use. Describing that continuing relationship gives the customer a more useful choice than treating the location of installation as a promise of independence.\nWho runs it, and who owns it\nA customer can administer infrastructure while the application includes platform code, a partner-owned configuration and a third-party model. The ability to stop a process or copy a file concerns technical control; the rights in those components follow their own arrangements. Receiving a trace similarly gives the provider information without making its contents unrestricted platform material.\nDAO Studio\u0027s platform and partner-product distinction made this an actual commercial boundary. The platform could be reused while the partner\u0027s application and records remained with their owner. Keeping that distinction through the deployment arrangement makes both kinds of control intelligible: who can operate the system and which components or records each party may use for another purpose.\nDiagnostics is a use, not merely a by-product\nAn execution record can help diagnose a failure, understand cost or improve the platform, while containing information the customer never intended to contribute to a general training corpus. Retaining it therefore creates a relationship around its use, not merely a technical by-product of serving the request. The customer needs to understand which diagnostic information the provider requires, why it is retained and whether improvement means repairing this application or using the material elsewhere. Those questions make the agreed purpose specific enough to shape the handling path.\nYojnAI\u0027s terms distinguished consent-bound diagnostic and improvement use. That agreement and its technical enforcement have different roles: the agreement defines the permitted purpose, while the actual handling path must implement it. A diagnostic record can help a provider repair the application without becoming unrestricted material for another use. The customer needs a way to understand that purpose and exercise the control the arrangement promises.\nThe exit is part of the choice\nA customer deciding to depend on a system needs an account of what happens if the relationship changes. Retaining the configuration, exporting records, replacing a hosted gateway and restoring an earlier version each depend on a different part of the arrangement. Model and tool licences may constrain the next environment even when the customer holds a local copy. Recovery requires the selected version, its dependencies and the customer\u0027s own state to fit together; an installer completing successfully establishes only one part of that work.\nA provider may offer something the customer reasonably wants to depend on. A hosted service can make the operation easier to maintain, while a local component gives the customer control over another part. The meaningful promise is an arrangement they can understand, operate and leave on known terms. Deployment location contributes to that choice alongside the purpose of transfers, the rights in the components and a workable exit.\n","content":{"attributions":[{"principal":"person:harsh","role":"author"}],"description":"A document can begin on the customer\u0027s machine while its request, trace and feedback continue through other services.","id":"content:dao-studio-self-hosted-is-not-a-data-map","keywords":["self-hosted AI","local model","data path","hosted gateway","diagnostic traces","feedback records","leaving a provider"],"language":"en","lifecycle":"published","modified":"2026-11-21T09:00:00+05:30","presentation":{"theme":"theme:chassis"},"published":"2024-05-21","resolved_route":{"aliases":[],"canonical_url":"https://daostudio.in/blog/follow-the-data/","mirrors":[],"output":"blog/follow-the-data/index.html","public_url":"https://daostudio.in/blog/follow-the-data/","url":"https://daostudio.in/blog/follow-the-data/"},"route":{"aliases":[],"mirrors":[],"path":"/blog/follow-the-data/"},"schema_type":"TechArticle","site":"site:dao-studio","structure":{"family":{"kind":"article"},"kind":"page"},"title":"Follow the data, not the deployment label"},"route":{"aliases":[],"canonical_url":"https://daostudio.in/blog/follow-the-data/","mirrors":[],"output":"blog/follow-the-data/index.html","public_url":"https://daostudio.in/blog/follow-the-data/","url":"https://daostudio.in/blog/follow-the-data/"}},"search":{"fields":["title","description","keywords","route","body","notes"],"output":"search.json","page":{"content":{"description":"Find pages, articles and collections from DAO Studio.","id":"content:dao-studio-search","language":"en","lifecycle":"published","listing":true,"presentation":{"theme":"theme:chassis"},"resolved_route":{"aliases":[],"canonical_url":"https://daostudio.in/search/","mirrors":[],"output":"search/index.html","public_url":"https://daostudio.in/search/","url":"https://daostudio.in/search/"},"route":{"aliases":[],"mirrors":[],"path":"/search/"},"site":"site:dao-studio","slug":"search","structure":{"family":{"kind":"index"},"kind":"page"},"title":"Search"},"route":{"aliases":[],"canonical_url":"https://daostudio.in/search/","mirrors":[],"output":"search/index.html","public_url":"https://daostudio.in/search/","url":"https://daostudio.in/search/"}},"profile":"english","route":"/search.json","url":"https://daostudio.in/search.json"}}</script>
+<script type="application/json" id="webmcp-binding">{"binding":{"contract":"publication-webmcp-v1","tools":["current_page","search"]},"currentPage":{"body_text":"Follow the data, not the deployment label\nThe customer has installed the application on their own machine. They ask it a question about a document stored there, receive an answer and later send a correction. Where did the document go? Where is the correction now? If they stop the application, which parts of that exchange remain elsewhere?\nThe installation answers only part of those questions. It can keep retrieval close to the customer\u0027s records while sending prepared context to a provider\u0027s gateway, using another organisation\u0027s model and retaining a trace in a separate store. Those connections are the service the customer has chosen to depend on. Following them shows what “self-hosted” gives the customer: real control over the local component, and connections that carry their data beyond it.\nYojnAI\u0027s operating model makes this distinction concrete. Customer-side instances and databases were intended to connect to services and caches hosted by DAO Studio. Create, Deploy, Improve and Comply described different responsibilities: configure the composition, serve its requests, prepare improvements from feedback, and govern access or personal-information exchange. Their relationship determined the application the customer would actually operate.\nA local model is one part of the system\nIn YojnAI’s pilots in investment banking, operations and the CFO office, I adapted a 4-bit Mistral 7B model through reinforcement learning from human feedback: MMLU comparable to GPT-3.5, BigBench above 70%, and self-hosting at about $1.75 an hour. Those are the results I reported at the time. The hourly figure is not the cost of delivering and supporting the whole application.\nThe February 2024 operating design made the split explicit. The customer’s infrastructure held the application, integration, model instances and trace, user and document databases. YOJN hosted gateways, microservices and stores for configuration, feedback and metrics. Installing the model beside the customer’s documents therefore left other parts of the operation crossing that boundary. A self-hosted model and a wholly local service were different arrangements in our own design.\nWhere each thing goes\nFollowing that exchange means distinguishing the source document from the context prepared for a model, and both from the execution record. The source can remain in the customer\u0027s system while a selected passage travels in a request. The trace might retain the passage, a source identifier or only the result; each choice changes what can later be investigated and what information remains outside the customer\u0027s machine. Feedback then creates another record with its own destination and use. The customer saw a single answer, and the exchange has produced several continuing relationships.\nAn illustrative hybrid deployment makes the questions easier to locate.\nObject\tExample path\tWhat the customer needs to know\t\nSource document\tCustomer store → customer-side retrieval\tWhich component can read the original?\t\nPrepared context\tRetrieval → hosted gateway → selected model provider\tWhich passages leave the local environment?\t\nModel result\tProvider → application\tWhere is it retained and attached to the request?\t\nDiagnostic trace\tSelected steps → diagnostic store\tDoes it contain passages, identifiers or only operational metadata?\t\nReviewer correction\tReview screen → feedback project\tWhich application and permitted improvement purpose does it serve?\t\nMoving the model changes one row of this map; it does not automatically move the diagnostic or feedback stores. A box labelled “cloud” or “on-premise” is too broad to show the customer which dependencies remain. Each transfer and continuing record needs its own destination and purpose.\nCreation, deployment, improvement and compliance are separate jobs\nCreation is the work of preparing the composition and its connections. Deployment makes a selected arrangement available for requests. Improvement examines feedback and prepares changes. Compliance concerns the conditions under which information and access are handled.\nThose roles can be served through different components and by different people. In YojnAI’s operating design, creation began as consulting and deployment as installation services; broader self-service was a proposed extension. A configuration screen did not remove the work of understanding the source or adapting the workflow, and a local deployment could still depend on the provider\u0027s improvement process. The customer\u0027s own people also need a way to keep their knowledge current and correct a mismatch in use. Describing that continuing relationship lets the customer see how far a local installation makes them independent.\nWho runs it, and who owns it\nA customer can administer infrastructure while the application includes platform code, a partner-owned configuration and a third-party model. The ability to stop a process or copy a file concerns technical control; the rights in those components follow their own arrangements. In the same way, a provider that receives a trace holds the information, and its contents stay limited to the uses agreed for them.\nDAO Studio\u0027s platform and partner-product distinction made this an actual commercial boundary. The platform could be reused while the partner\u0027s application and records remained with their owner. Keeping that distinction through the deployment arrangement keeps both kinds of control clear: who can operate the system and which components or records each party may use for another purpose.\nDiagnostics is a use, not merely a by-product\nAn execution record can help diagnose a failure, understand cost or improve the platform, while containing information the customer never intended to contribute to a general training corpus. Keeping it is therefore a use in its own right. The customer needs to understand which diagnostic information the provider requires, why it is retained and whether improvement means repairing this application or using the material elsewhere. Those questions make the agreed purpose specific enough to shape the handling path.\nYojnAI\u0027s terms distinguished consent-bound diagnostic and improvement use. That agreement and its technical enforcement have different roles: the agreement defines the permitted purpose, while the actual handling path must implement it. Together they let a diagnostic record help a provider repair the application without serving a use the customer never agreed to. The customer needs a way to understand that purpose and exercise the control the arrangement promises.\nThe exit is part of the choice\nA customer deciding to depend on a system needs an account of what happens if the relationship changes. Retaining the configuration, exporting records, replacing a hosted gateway and restoring an earlier version each depend on a different part of the arrangement. Model and tool licences may constrain the next environment even when the customer holds a local copy. Recovery requires the selected version, its dependencies and the customer\u0027s own state to fit together; a successful install is only one part of that work.\nA provider may offer something the customer reasonably wants to depend on. A hosted service can make the operation easier to maintain, while a local component gives the customer control over another part. The meaningful promise is an arrangement they can understand, operate and leave on known terms. Deployment location contributes to that choice alongside the purpose of transfers, the rights in the components and a workable exit.\n","content":{"attributions":[{"principal":"person:harsh","role":"author"}],"description":"A document can begin on the customer\u0027s machine while its request, trace and feedback continue through other services.","id":"content:dao-studio-self-hosted-is-not-a-data-map","keywords":["YojnAI","self-hosted AI","local model","data path","hosted gateway","diagnostic traces","feedback records","leaving a provider"],"language":"en","lifecycle":"published","modified":"2026-11-28T10:32:50+05:30","presentation":{"theme":"theme:chassis"},"published":"2024-05-21","resolved_route":{"aliases":[],"canonical_url":"https://daostudio.in/blog/follow-the-data/","mirrors":[],"output":"blog/follow-the-data/index.html","public_url":"https://daostudio.in/blog/follow-the-data/","url":"https://daostudio.in/blog/follow-the-data/"},"route":{"aliases":[],"mirrors":[],"path":"/blog/follow-the-data/"},"schema_type":"TechArticle","site":"site:dao-studio","structure":{"family":{"kind":"article"},"kind":"page"},"title":"Follow the data, not the deployment label"},"route":{"aliases":[],"canonical_url":"https://daostudio.in/blog/follow-the-data/","mirrors":[],"output":"blog/follow-the-data/index.html","public_url":"https://daostudio.in/blog/follow-the-data/","url":"https://daostudio.in/blog/follow-the-data/"}},"search":{"fields":["title","description","keywords","route","body","notes"],"output":"search.json","page":{"content":{"description":"Find pages, articles and collections from DAO Studio.","id":"content:dao-studio-search","language":"en","lifecycle":"published","listing":true,"presentation":{"theme":"theme:chassis"},"resolved_route":{"aliases":[],"canonical_url":"https://daostudio.in/search/","mirrors":[],"output":"search/index.html","public_url":"https://daostudio.in/search/","url":"https://daostudio.in/search/"},"route":{"aliases":[],"mirrors":[],"path":"/search/"},"site":"site:dao-studio","slug":"search","structure":{"family":{"kind":"index"},"kind":"page"},"title":"Search"},"route":{"aliases":[],"canonical_url":"https://daostudio.in/search/","mirrors":[],"output":"search/index.html","public_url":"https://daostudio.in/search/","url":"https://daostudio.in/search/"}},"profile":"english","route":"/search.json","url":"https://daostudio.in/search.json"}}</script>
 
 
 
@@ -357,9 +386,6 @@
   
     
   
-  
-    
-    
   
   
   
@@ -386,6 +412,8 @@
     
   
     
+  <script type="module" src="https:&#x2F;&#x2F;daostudio.in&#x2F;assets&#x2F;analytics-consent.js" async fetchpriority="low"></script>
+    
   
     
   <script type="module" src="https:&#x2F;&#x2F;daostudio.in&#x2F;assets&#x2F;enquiry-context.js" async fetchpriority="low"></script>
@@ -409,7 +437,7 @@
   
 
   
-  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://daostudio.in/blog/follow-the-data/#article","@type":"TechArticle","about":[{"@id":"https://daostudio.in/yojnai/#entity","@type":"SoftwareApplication","applicationCategory":"DeveloperApplication","description":"Compose AI applications people can inspect, guide and improve, connecting models and tools to real organisational work.","http://purl.org/dc/terms/isPartOf":{"@id":"https://daostudio.in/#brand"},"identifier":"project:yojnai","name":"YojnAI","subjectOf":[{"@id":"https://daostudio.in/yojnai/","@type":"CollectionPage","identifier":"content:dao-studio-yojnai","name":"YojnAI","url":"https://daostudio.in/yojnai/"},{"@id":"https://daostudio.in/yojnai/compose-inspect-and-improve/#article","identifier":"content:dao-studio-yojnai-docs","name":"Compose, inspect and improve an application","url":"https://daostudio.in/yojnai/compose-inspect-and-improve/"},{"@id":"https://daostudio.in/yojnai/mentions/","@type":"CollectionPage","identifier":"content:yojnai-mentions","name":"YojnAI mentions","url":"https://daostudio.in/yojnai/mentions/"}]}],"author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.linkedin.com/in/getharsh/"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-21T09:00:00+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2024-05-21"},"description":"A document can begin on the customer\u0027s machine while its request, trace and feedback continue through other services.","headline":"Follow the data, not the deployment label","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-chassis"}]},"identifier":"content:dao-studio-self-hosted-is-not-a-data-map","inLanguage":"en","keywords":["self-hosted AI","local model","data path","hosted gateway","diagnostic traces","feedback records","leaving a provider"],"mainEntityOfPage":{"@id":"https://daostudio.in/blog/follow-the-data/","@type":"WebPage","name":"Follow the data, not the deployment label","url":"https://daostudio.in/blog/follow-the-data/"},"name":"Follow the data, not the deployment label","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"}],"publisher":{"@id":"https://daostudio.in/#organization","@type":"Organization","identifier":"organization:dspl","name":"DAO Studio Private Limited","sameAs":[{"@id":"https://github.com/DAO-Studio"}],"url":"https://daostudio.in/"},"text":"Follow the data, not the deployment label\nThe customer has installed the application on their own machine. They ask it a question about a document stored there, receive an answer and later send a correction. Where did the document go? Where is the correction now? If they stop the application, which parts of that exchange remain elsewhere?\nThe installation answers only part of those questions. It can keep retrieval close to the customer\u0027s records while sending prepared context to a provider\u0027s gateway, using another organisation\u0027s model and retaining a trace in a separate store. Those connections are the service the customer has chosen to depend on. Following them gives “self-hosted” a more useful meaning than either a promise that everything stayed local or a reason to discount the control the local component really provides.\nYojnAI\u0027s operating model makes this distinction concrete. Customer-side instances and databases were intended to connect to services and caches hosted by DAO Studio. Create, Deploy, Improve and Comply described different responsibilities: configure the composition, serve its requests, prepare improvements from feedback, and govern access or personal-information exchange. Their relationship determined the application the customer would actually operate.\nA local model is one part of the system\nIn YojnAI’s pilots in investment banking, operations and the CFO office, I adapted a 4-bit Mistral 7B model through reinforcement learning from human feedback: MMLU comparable to GPT-3.5, BigBench above 70%, and self-hosting at about $1.75 an hour. Those are the results I reported at the time. The hourly figure is not the cost of delivering and supporting the whole application.\nThe February 2024 operating design made the split explicit. The customer’s infrastructure held the application, integration, model instances and trace, user and document databases. YOJN hosted gateways, microservices and stores for configuration, feedback and metrics. Installing the model beside the customer’s documents therefore left other parts of the operation crossing that boundary. A self-hosted model and a wholly local service were different arrangements in the studio’s own design.\nWhere each thing goes\nFollowing that exchange means distinguishing the source document from the context prepared for a model, and both from the execution record. The source can remain in the customer\u0027s system while a selected passage travels in a request. The trace might retain the passage, a source identifier or only the result; each choice changes what can later be investigated and what information remains outside the customer\u0027s machine. Feedback then creates another record with its own destination and use. One exchange has produced several continuing relationships, even if the customer saw a single answer.\nAn illustrative hybrid deployment makes the questions easier to locate.\nObject\tExample path\tWhat the customer needs to know\t\nSource document\tCustomer store → customer-side retrieval\tWhich component can read the original?\t\nPrepared context\tRetrieval → hosted gateway → selected model provider\tWhich passages leave the local environment?\t\nModel result\tProvider → application\tWhere is it retained and attached to the request?\t\nDiagnostic trace\tSelected steps → diagnostic store\tDoes it contain passages, identifiers or only operational metadata?\t\nReviewer correction\tReview screen → feedback project\tWhich application and permitted improvement purpose does it serve?\t\nMoving the model changes one row of this map; it does not automatically move the diagnostic or feedback stores. A box labelled “cloud” or “on-premise” is too broad to show the customer which dependencies remain. Each transfer and continuing record needs its own destination and purpose.\nCreation, deployment, improvement and compliance are separate jobs\nCreation is the work of preparing the composition and its connections. Deployment makes a selected arrangement available for requests. Improvement examines feedback and prepares changes. Compliance concerns the conditions under which information and access are handled.\nThose roles can be served through different components and by different people. In YojnAI’s operating design, creation began as consulting and deployment as installation services; broader self-service was a proposed extension. A configuration screen did not remove the work of understanding the source or adapting the workflow, and a local deployment could still depend on the provider\u0027s improvement process. The customer\u0027s own people also need a way to keep their knowledge current and correct a mismatch in use. Describing that continuing relationship gives the customer a more useful choice than treating the location of installation as a promise of independence.\nWho runs it, and who owns it\nA customer can administer infrastructure while the application includes platform code, a partner-owned configuration and a third-party model. The ability to stop a process or copy a file concerns technical control; the rights in those components follow their own arrangements. Receiving a trace similarly gives the provider information without making its contents unrestricted platform material.\nDAO Studio\u0027s platform and partner-product distinction made this an actual commercial boundary. The platform could be reused while the partner\u0027s application and records remained with their owner. Keeping that distinction through the deployment arrangement makes both kinds of control intelligible: who can operate the system and which components or records each party may use for another purpose.\nDiagnostics is a use, not merely a by-product\nAn execution record can help diagnose a failure, understand cost or improve the platform, while containing information the customer never intended to contribute to a general training corpus. Retaining it therefore creates a relationship around its use, not merely a technical by-product of serving the request. The customer needs to understand which diagnostic information the provider requires, why it is retained and whether improvement means repairing this application or using the material elsewhere. Those questions make the agreed purpose specific enough to shape the handling path.\nYojnAI\u0027s terms distinguished consent-bound diagnostic and improvement use. That agreement and its technical enforcement have different roles: the agreement defines the permitted purpose, while the actual handling path must implement it. A diagnostic record can help a provider repair the application without becoming unrestricted material for another use. The customer needs a way to understand that purpose and exercise the control the arrangement promises.\nThe exit is part of the choice\nA customer deciding to depend on a system needs an account of what happens if the relationship changes. Retaining the configuration, exporting records, replacing a hosted gateway and restoring an earlier version each depend on a different part of the arrangement. Model and tool licences may constrain the next environment even when the customer holds a local copy. Recovery requires the selected version, its dependencies and the customer\u0027s own state to fit together; an installer completing successfully establishes only one part of that work.\nA provider may offer something the customer reasonably wants to depend on. A hosted service can make the operation easier to maintain, while a local component gives the customer control over another part. The meaningful promise is an arrangement they can understand, operate and leave on known terms. Deployment location contributes to that choice alongside the purpose of transfers, the rights in the components and a workable exit.\n","url":"https://daostudio.in/blog/follow-the-data/","usageInfo":{"@id":"https://daostudio.in/terms/"}}</script>
+  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://daostudio.in/blog/follow-the-data/#article","@type":"TechArticle","about":[{"@id":"https://daostudio.in/yojnai/#entity","@type":"SoftwareApplication","applicationCategory":"DeveloperApplication","description":"YojnAI is DAO Studio’s paused product for composing AI applications that people can inspect, guide and improve, connecting models and tools to real organisational work.","http://purl.org/dc/terms/isPartOf":{"@id":"https://daostudio.in/#brand"},"identifier":"project:yojnai","name":"YojnAI","subjectOf":[{"@id":"https://daostudio.in/yojnai/","@type":"CollectionPage","identifier":"content:dao-studio-yojnai","name":"YojnAI","url":"https://daostudio.in/yojnai/"},{"@id":"https://daostudio.in/yojnai/compose-inspect-and-improve/#article","identifier":"content:dao-studio-yojnai-docs","name":"Compose, inspect and improve an application","url":"https://daostudio.in/yojnai/compose-inspect-and-improve/"},{"@id":"https://daostudio.in/yojnai/mentions/","@type":"CollectionPage","identifier":"content:yojnai-mentions","name":"YojnAI mentions","url":"https://daostudio.in/yojnai/mentions/"}]}],"author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2024-05-21"},"description":"A document can begin on the customer\u0027s machine while its request, trace and feedback continue through other services.","headline":"Follow the data, not the deployment label","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-chassis"}]},"identifier":"content:dao-studio-self-hosted-is-not-a-data-map","inLanguage":"en","keywords":["YojnAI","self-hosted AI","local model","data path","hosted gateway","diagnostic traces","feedback records","leaving a provider"],"mainEntityOfPage":{"@id":"https://daostudio.in/blog/follow-the-data/","@type":"WebPage","name":"Follow the data, not the deployment label","url":"https://daostudio.in/blog/follow-the-data/"},"name":"Follow the data, not the deployment label","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"}],"publisher":{"@id":"https://daostudio.in/#organization","@type":"Organization","identifier":"organization:dspl","name":"DAO Studio Private Limited","sameAs":[{"@id":"https://github.com/DAO-Studio"}],"url":"https://daostudio.in/"},"text":"Follow the data, not the deployment label\nThe customer has installed the application on their own machine. They ask it a question about a document stored there, receive an answer and later send a correction. Where did the document go? Where is the correction now? If they stop the application, which parts of that exchange remain elsewhere?\nThe installation answers only part of those questions. It can keep retrieval close to the customer\u0027s records while sending prepared context to a provider\u0027s gateway, using another organisation\u0027s model and retaining a trace in a separate store. Those connections are the service the customer has chosen to depend on. Following them shows what “self-hosted” gives the customer: real control over the local component, and connections that carry their data beyond it.\nYojnAI\u0027s operating model makes this distinction concrete. Customer-side instances and databases were intended to connect to services and caches hosted by DAO Studio. Create, Deploy, Improve and Comply described different responsibilities: configure the composition, serve its requests, prepare improvements from feedback, and govern access or personal-information exchange. Their relationship determined the application the customer would actually operate.\nA local model is one part of the system\nIn YojnAI’s pilots in investment banking, operations and the CFO office, I adapted a 4-bit Mistral 7B model through reinforcement learning from human feedback: MMLU comparable to GPT-3.5, BigBench above 70%, and self-hosting at about $1.75 an hour. Those are the results I reported at the time. The hourly figure is not the cost of delivering and supporting the whole application.\nThe February 2024 operating design made the split explicit. The customer’s infrastructure held the application, integration, model instances and trace, user and document databases. YOJN hosted gateways, microservices and stores for configuration, feedback and metrics. Installing the model beside the customer’s documents therefore left other parts of the operation crossing that boundary. A self-hosted model and a wholly local service were different arrangements in our own design.\nWhere each thing goes\nFollowing that exchange means distinguishing the source document from the context prepared for a model, and both from the execution record. The source can remain in the customer\u0027s system while a selected passage travels in a request. The trace might retain the passage, a source identifier or only the result; each choice changes what can later be investigated and what information remains outside the customer\u0027s machine. Feedback then creates another record with its own destination and use. The customer saw a single answer, and the exchange has produced several continuing relationships.\nAn illustrative hybrid deployment makes the questions easier to locate.\nObject\tExample path\tWhat the customer needs to know\t\nSource document\tCustomer store → customer-side retrieval\tWhich component can read the original?\t\nPrepared context\tRetrieval → hosted gateway → selected model provider\tWhich passages leave the local environment?\t\nModel result\tProvider → application\tWhere is it retained and attached to the request?\t\nDiagnostic trace\tSelected steps → diagnostic store\tDoes it contain passages, identifiers or only operational metadata?\t\nReviewer correction\tReview screen → feedback project\tWhich application and permitted improvement purpose does it serve?\t\nMoving the model changes one row of this map; it does not automatically move the diagnostic or feedback stores. A box labelled “cloud” or “on-premise” is too broad to show the customer which dependencies remain. Each transfer and continuing record needs its own destination and purpose.\nCreation, deployment, improvement and compliance are separate jobs\nCreation is the work of preparing the composition and its connections. Deployment makes a selected arrangement available for requests. Improvement examines feedback and prepares changes. Compliance concerns the conditions under which information and access are handled.\nThose roles can be served through different components and by different people. In YojnAI’s operating design, creation began as consulting and deployment as installation services; broader self-service was a proposed extension. A configuration screen did not remove the work of understanding the source or adapting the workflow, and a local deployment could still depend on the provider\u0027s improvement process. The customer\u0027s own people also need a way to keep their knowledge current and correct a mismatch in use. Describing that continuing relationship lets the customer see how far a local installation makes them independent.\nWho runs it, and who owns it\nA customer can administer infrastructure while the application includes platform code, a partner-owned configuration and a third-party model. The ability to stop a process or copy a file concerns technical control; the rights in those components follow their own arrangements. In the same way, a provider that receives a trace holds the information, and its contents stay limited to the uses agreed for them.\nDAO Studio\u0027s platform and partner-product distinction made this an actual commercial boundary. The platform could be reused while the partner\u0027s application and records remained with their owner. Keeping that distinction through the deployment arrangement keeps both kinds of control clear: who can operate the system and which components or records each party may use for another purpose.\nDiagnostics is a use, not merely a by-product\nAn execution record can help diagnose a failure, understand cost or improve the platform, while containing information the customer never intended to contribute to a general training corpus. Keeping it is therefore a use in its own right. The customer needs to understand which diagnostic information the provider requires, why it is retained and whether improvement means repairing this application or using the material elsewhere. Those questions make the agreed purpose specific enough to shape the handling path.\nYojnAI\u0027s terms distinguished consent-bound diagnostic and improvement use. That agreement and its technical enforcement have different roles: the agreement defines the permitted purpose, while the actual handling path must implement it. Together they let a diagnostic record help a provider repair the application without serving a use the customer never agreed to. The customer needs a way to understand that purpose and exercise the control the arrangement promises.\nThe exit is part of the choice\nA customer deciding to depend on a system needs an account of what happens if the relationship changes. Retaining the configuration, exporting records, replacing a hosted gateway and restoring an earlier version each depend on a different part of the arrangement. Model and tool licences may constrain the next environment even when the customer holds a local copy. Recovery requires the selected version, its dependencies and the customer\u0027s own state to fit together; a successful install is only one part of that work.\nA provider may offer something the customer reasonably wants to depend on. A hosted service can make the operation easier to maintain, while a local component gives the customer control over another part. The meaningful promise is an arrangement they can understand, operate and leave on known terms. Deployment location contributes to that choice alongside the purpose of transfers, the rights in the components and a workable exit.\n","url":"https://daostudio.in/blog/follow-the-data/","usageInfo":{"@id":"https://daostudio.in/terms/"}}</script>
   
 
   
@@ -501,6 +529,8 @@
 
 
 
+
+
 >DAO Studio</a>
     
 
@@ -527,6 +557,8 @@
 
 
 
+
+
 ><span class="shell__icon shell__icon--search" aria-hidden="true"></span><kbd data-search-shortcut aria-hidden="true">⌘ K</kbd></a>
   
 
@@ -541,6 +573,7 @@
     <nav class="frame__nav" id="publication-navigation" aria-label="Primary navigation">
       <ul>
       
+        
         
         
         <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;" 
@@ -563,8 +596,12 @@
 
 
 
->Home</a><p class="frame__destination-description">Make AI useful through composed applications, coordinated response and capabilities others can build upon.</p></li>
+
+
+>Home</a><p class="frame__destination-description">DAO Studio makes AI useful through composed applications, coordinated response and capabilities others can build upon. Its products are paused and remain available through RawThoughts consulting.</p></li>
+        
       
+        
         
         
         <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;collections&#x2F;" 
@@ -587,8 +624,12 @@
 
 
 
+
+
 >Thoughts</a><p class="frame__destination-description">Three inquiries from the studio&#x27;s products: how an incident is carried from request to response, how people join an application while it is working and what a capability must preserve to serve another team. Standalone essays are on the Blog.</p></li>
+        
       
+        
         
         
         <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;blog&#x2F;" 
@@ -611,8 +652,12 @@
 
 
 
+
+
  aria-current="location">Blog</a><p class="frame__destination-description">Composition, feedback, response and the questions behind DAO Studio&#x27;s work.</p></li>
+        
       
+        
         
         
         <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;about&#x2F;" 
@@ -635,7 +680,10 @@
 
 
 
+
+
 >About</a><p class="frame__destination-description">How an ambition to help people create decentralised, autonomous organisations became three ways to make AI capability useful.</p></li>
+        
       
       </ul>
     </nav>
@@ -668,6 +716,11 @@
   <script>try{var h=document.currentScript.previousElementSibling,u=h&&h.querySelector(".frame__menu"),n=h&&h.querySelector(".frame__nav");if(u&&n){u.hidden=false;var c=getComputedStyle(u).display!=="none";h.setAttribute("data-navigation-mode",c?"compact":"direct");u.setAttribute("aria-expanded",String(!c));n.setAttribute("data-collapsed",String(c))}if(h){var s=h.getBoundingClientRect().height,d=document.documentElement;d.style.setProperty("--frame-header-height",s+"px");d.style.setProperty("--frame-chrome",(["fixed","sticky"].includes(getComputedStyle(h).position)?s:0)+"px")}}catch(x){}</script>
 
   <main id="main" tabindex="-1" data-structure="page" data-family="article" data-selection-scope>
+    
+    
+    
+    
+    <p hidden data-reading-cache-status>Showing a saved copy. Reload when you’re back online.</p>
     
     
     <span id="reading-overflow-label" hidden>Scroll sideways to see the rest. Use the arrow keys when focused.</span>
@@ -786,6 +839,8 @@
 
 
 
+
+
 >A local model is one part of the system</a></li>
         
       
@@ -803,6 +858,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -830,6 +887,8 @@
 
 
 
+
+
 >Creation, deployment, improvement and compliance are separate jobs</a></li>
         
       
@@ -847,6 +906,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -874,6 +935,8 @@
 
 
 
+
+
 >Diagnostics is a use, not merely a by-product</a></li>
         
       
@@ -891,6 +954,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -916,14 +981,19 @@
 
       </div>
       
-      <div class="publication-body"><p>The customer has installed the application on their own machine. They ask it a question about a document stored there, receive an answer and later send a correction. Where did the document go? Where is the correction now? If they stop the application, which parts of that exchange remain elsewhere?</p>
-<p>The installation answers only part of those questions. It can keep retrieval close to the customer's records while sending prepared context to a provider's gateway, using another organisation's model and retaining a trace in a separate store. Those connections are the service the customer has chosen to depend on. Following them gives “self-hosted” a more useful meaning than either a promise that everything stayed local or a reason to discount the control the local component really provides.</p>
+      
+
+  
+  
+
+<div class="publication-body"><p>The customer has installed the application on their own machine. They ask it a question about a document stored there, receive an answer and later send a correction. Where did the document go? Where is the correction now? If they stop the application, which parts of that exchange remain elsewhere?</p>
+<p>The installation answers only part of those questions. It can keep retrieval close to the customer's records while sending prepared context to a provider's gateway, using another organisation's model and retaining a trace in a separate store. Those connections are the service the customer has chosen to depend on. Following them shows what “self-hosted” gives the customer: real control over the local component, and connections that carry their data beyond it.</p>
 <p><a href="https://daostudio.in/yojnai/" data-gazette-link="content:dao-studio-self-hosted-is-not-a-data-map#link-1" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-yojnai" data-gazette-destination-site="site:dao-studio" data-gazette-destination-theme="theme:chassis">YojnAI</a>'s operating model makes this distinction concrete. Customer-side instances and databases were intended to connect to services and caches hosted by DAO Studio. Create, Deploy, Improve and Comply described different responsibilities: configure the composition, serve its requests, prepare improvements from feedback, and govern access or personal-information exchange. Their relationship determined the application the customer would actually operate.</p>
 <h2 id="a-local-model-is-one-part-of-the-system">A local model is one part of the system</h2>
 <p>In YojnAI’s pilots in investment banking, operations and the CFO office, I adapted a 4-bit Mistral 7B model through reinforcement learning from human feedback: MMLU comparable to GPT-3.5, BigBench above 70%, and self-hosting at about $1.75 an hour. Those are the results I reported at the time. The hourly figure is not the cost of delivering and supporting the whole application.</p>
-<p>The February 2024 operating design made the split explicit. The customer’s infrastructure held the application, integration, model instances and trace, user and document databases. YOJN hosted gateways, microservices and stores for configuration, feedback and metrics. Installing the model beside the customer’s documents therefore left other parts of the operation crossing that boundary. A self-hosted model and a wholly local service were different arrangements in the studio’s own design.</p>
+<p>The February 2024 operating design made the split explicit. The customer’s infrastructure held the application, integration, model instances and trace, user and document databases. YOJN hosted gateways, microservices and stores for configuration, feedback and metrics. Installing the model beside the customer’s documents therefore left other parts of the operation crossing that boundary. A self-hosted model and a wholly local service were different arrangements in our own design.</p>
 <h2 id="where-each-thing-goes">Where each thing goes</h2>
-<p>Following that exchange means distinguishing the source document from the context prepared for a model, and both from the <a href="https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/reading-the-work-behind-an-answer/" data-gazette-link="content:dao-studio-self-hosted-is-not-a-data-map#link-2" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-a-trace-is-not-an-explanation" data-gazette-destination-site="site:dao-studio" data-gazette-destination-theme="theme:chassis">execution record</a>. The source can remain in the customer's system while a selected passage travels in a request. The trace might retain the passage, a source identifier or only the result; each choice changes what can later be investigated and what information remains outside the customer's machine. Feedback then creates another record with its own destination and use. One exchange has produced several continuing relationships, even if the customer saw a single answer.</p>
+<p>Following that exchange means distinguishing the source document from the context prepared for a model, and both from the <a href="https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/reading-the-work-behind-an-answer/" data-gazette-link="content:dao-studio-self-hosted-is-not-a-data-map#link-2" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-a-trace-is-not-an-explanation" data-gazette-destination-site="site:dao-studio" data-gazette-destination-theme="theme:chassis">execution record</a>. The source can remain in the customer's system while a selected passage travels in a request. The trace might retain the passage, a source identifier or only the result; each choice changes what can later be investigated and what information remains outside the customer's machine. Feedback then creates another record with its own destination and use. The customer saw a single answer, and the exchange has produced several continuing relationships.</p>
 <p>An illustrative hybrid deployment makes the questions easier to locate.</p>
 <section class="reading-comparison" aria-label="Objects, data paths and customer questions"><div data-gazette-table>
 <table>
@@ -967,16 +1037,20 @@
 <p>Moving the model changes one row of this map; it does not automatically move the diagnostic or feedback stores. A box labelled “cloud” or “on-premise” is too broad to show the customer which dependencies remain. Each transfer and continuing record needs its own destination and purpose.</p>
 <h2 id="creation-deployment-improvement-and-compliance-are-separate-jobs">Creation, deployment, improvement and compliance are separate jobs</h2>
 <p>Creation is the work of preparing <a href="https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/agent-playbook-and-application/" data-gazette-link="content:dao-studio-self-hosted-is-not-a-data-map#link-3" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-agent-playbook-and-application" data-gazette-destination-site="site:dao-studio" data-gazette-destination-theme="theme:chassis">the composition</a> and its connections. Deployment makes a selected arrangement available for requests. Improvement examines feedback and prepares changes. Compliance concerns the conditions under which information and access are handled.</p>
-<p>Those roles can be served through different components and by different people. In YojnAI’s operating design, creation began as consulting and deployment as installation services; broader self-service was a proposed extension. A configuration screen did not remove the work of understanding the source or adapting the workflow, and a local deployment could still depend on the provider's improvement process. The <a href="https://daostudio.in/blog/the-organisation-around-the-ai/" data-gazette-link="content:dao-studio-self-hosted-is-not-a-data-map#link-4" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-the-organisation-around-the-ai" data-gazette-destination-site="site:dao-studio" data-gazette-destination-theme="theme:chassis">customer's own people</a> also need a way to keep their knowledge current and correct a mismatch in use. Describing that continuing relationship gives the customer a more useful choice than treating the location of installation as a promise of independence.</p>
+<p>Those roles can be served through different components and by different people. In YojnAI’s operating design, creation began as consulting and deployment as installation services; broader self-service was a proposed extension. A configuration screen did not remove the work of understanding the source or adapting the workflow, and a local deployment could still depend on the provider's improvement process. The <a href="https://daostudio.in/blog/the-organisation-around-the-ai/" data-gazette-link="content:dao-studio-self-hosted-is-not-a-data-map#link-4" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-the-organisation-around-the-ai" data-gazette-destination-site="site:dao-studio" data-gazette-destination-theme="theme:chassis">customer's own people</a> also need a way to keep their knowledge current and correct a mismatch in use. Describing that continuing relationship lets the customer see how far a local installation makes them independent.</p>
 <h2 id="who-runs-it-and-who-owns-it">Who runs it, and who owns it</h2>
-<p>A customer can administer infrastructure while the application includes platform code, a partner-owned configuration and a third-party model. The ability to stop a process or copy a file concerns technical control; the rights in those components follow their own arrangements. Receiving a trace similarly gives the provider information without making its contents unrestricted platform material.</p>
-<p>DAO Studio's platform and partner-product distinction made this an actual commercial boundary. The platform could be reused while the partner's application and records remained with their owner. Keeping that distinction through the deployment arrangement makes both kinds of control intelligible: who can operate the system and which components or records each party may use for another purpose.</p>
+<p>A customer can administer infrastructure while the application includes platform code, a partner-owned configuration and a third-party model. The ability to stop a process or copy a file concerns technical control; the rights in those components follow their own arrangements. In the same way, a provider that receives a trace holds the information, and its contents stay limited to the uses agreed for them.</p>
+<p>DAO Studio's platform and partner-product distinction made this an actual commercial boundary. The platform could be reused while the partner's application and records remained with their owner. Keeping that distinction through the deployment arrangement keeps both kinds of control clear: who can operate the system and which components or records each party may use for another purpose.</p>
 <h2 id="diagnostics-is-a-use-not-merely-a-by-product">Diagnostics is a use, not merely a by-product</h2>
-<p>An execution record can help diagnose a failure, understand cost or improve the platform, while containing information the customer never intended to contribute to a general training corpus. Retaining it therefore creates a relationship around its use, not merely a technical by-product of serving the request. The customer needs to understand which diagnostic information the provider requires, why it is retained and whether improvement means repairing this application or using the material elsewhere. Those questions make the agreed purpose specific enough to shape the handling path.</p>
-<p>YojnAI's terms distinguished consent-bound diagnostic and improvement use. That agreement and its technical enforcement have different roles: the agreement defines the permitted purpose, while the actual handling path must implement it. A diagnostic record can help a provider repair the application without becoming unrestricted material for another use. The customer needs a way to understand that purpose and exercise the control the arrangement promises.</p>
+<p>An execution record can help diagnose a failure, understand cost or improve the platform, while containing information the customer never intended to contribute to a general training corpus. Keeping it is therefore a use in its own right. The customer needs to understand which diagnostic information the provider requires, why it is retained and whether improvement means repairing this application or using the material elsewhere. Those questions make the agreed purpose specific enough to shape the handling path.</p>
+<p>YojnAI's terms distinguished consent-bound diagnostic and improvement use. That agreement and its technical enforcement have different roles: the agreement defines the permitted purpose, while the actual handling path must implement it. Together they let a diagnostic record help a provider repair the application without serving a use the customer never agreed to. The customer needs a way to understand that purpose and exercise the control the arrangement promises.</p>
 <h2 id="the-exit-is-part-of-the-choice">The exit is part of the choice</h2>
-<p>A customer deciding to depend on a system needs an account of what happens if the relationship changes. Retaining the configuration, exporting records, replacing a hosted gateway and restoring an earlier version each depend on a different part of the arrangement. Model and tool licences may constrain the next environment even when the customer holds a local copy. Recovery requires the selected version, its dependencies and the customer's own state to fit together; an installer completing successfully establishes only one part of that work.</p>
+<p>A customer deciding to depend on a system needs an account of what happens if the relationship changes. Retaining the configuration, exporting records, replacing a hosted gateway and restoring an earlier version each depend on a different part of the arrangement. Model and tool licences may constrain the next environment even when the customer holds a local copy. Recovery requires the selected version, its dependencies and the customer's own state to fit together; a successful install is only one part of that work.</p>
 <p>A provider may offer something the customer reasonably wants to depend on. A hosted service can make the operation easier to maintain, while a local component gives the customer control over another part. The meaningful promise is an arrangement they can understand, operate and leave on known terms. Deployment location contributes to that choice alongside the purpose of transfers, the rights in the components and a workable exit.</p>
+
+  <span class="publication-depth" aria-hidden="true">
+    <span data-reading-depth="25"></span><span data-reading-depth="50"></span><span data-reading-depth="75"></span><span data-reading-depth="100"></span>
+  </span>
 </div>
 
       
@@ -998,7 +1072,7 @@
 
 <dl class="reading-credit">
   <div class="reading-byline"><dt>By</dt> <dd>
-<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" 
+<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
 
 
   
@@ -1018,7 +1092,9 @@
  data-gazette-destination-theme="theme:chronicle"
  
 
+
  rel="author"
+
 
 
  aria-describedby=" crossing-description"
@@ -1048,9 +1124,11 @@
 
 
 
+
+
 >YojnAI</a></li></ul></dd></div>
   <div class="reading-date"><dt>Published</dt> <dd><time datetime="2024-05-21">21 May 2024</time></dd></div>
-  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-21T09:00:00+05:30">21 November 2026</time></dd></div>
+  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
 </dl>
 
 
@@ -1062,7 +1140,35 @@
 
 
 
-<details class="reading-keywords"><summary><span>Keywords</span> <span>7</span></summary><ul>
+<details class="reading-keywords"><summary><span>Keywords</span> <span>8</span></summary><ul>
+
+<li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=YojnAI" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:dao-studio"
+ data-gazette-destination-content="content:dao-studio-search"
+
+
+ data-gazette-destination-theme="theme:chassis"
+ 
+
+
+
+
+
+
+
+>YojnAI</a></li>
 
 <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=self-hosted%20AI" 
 
@@ -1083,6 +1189,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1114,6 +1222,8 @@
 
 
 
+
+
 >local model</a></li>
 
 <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=data%20path" 
@@ -1135,6 +1245,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1166,6 +1278,8 @@
 
 
 
+
+
 >hosted gateway</a></li>
 
 <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=diagnostic%20traces" 
@@ -1187,6 +1301,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1218,6 +1334,8 @@
 
 
 
+
+
 >feedback records</a></li>
 
 <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=leaving%20a%20provider" 
@@ -1239,6 +1357,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1305,8 +1425,10 @@
 
 
 
+
+
 >YojnAI</a></h3>
-      <p>Compose AI applications people can inspect, guide and improve, connecting models and tools to real organisational work.</p>
+      <p>YojnAI is DAO Studio’s paused product for composing AI applications that people can inspect, guide and improve, connecting models and tools to real organisational work.</p>
       
     </li>
   
@@ -1335,38 +1457,10 @@
 
 
 
+
+
 >Reading the work behind an answer</a></h3>
       <p>Following a disputed payment term through retrieval, extraction and review turns a wrong answer into a useful investigation.</p>
-      
-    </li>
-  
-    <li class="reading-card card-surface">
-      <h3><a class="reading-related__title" href="https:&#x2F;&#x2F;daostudio.in&#x2F;collections&#x2F;composing-ai-work&#x2F;from-composition-to-a-deliberate-change&#x2F;agent-playbook-and-application&#x2F;" 
-
-
-  
-  
-  
-  
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:dao-studio"
- data-gazette-destination-content="content:dao-studio-agent-playbook-and-application"
-
-
- data-gazette-destination-theme="theme:chassis"
- 
-
-
-
-
-
->An agent, a playbook and an application</a></h3>
-      <p>A pending purchase shows how agents, checked playbooks and application state let other people and systems join the work.</p>
       
     </li>
   
@@ -1395,8 +1489,42 @@
 
 
 
+
+
 >Compose, inspect and improve an application</a></h3>
       <p>Follow a purchase request through agents and playbooks, and see where people can supply context or correct a result.</p>
+      
+    </li>
+  
+    <li class="reading-card card-surface">
+      <h3><a class="reading-related__title" href="https:&#x2F;&#x2F;daostudio.in&#x2F;collections&#x2F;composing-ai-work&#x2F;from-composition-to-a-deliberate-change&#x2F;agent-playbook-and-application&#x2F;" 
+
+
+  
+  
+  
+  
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:dao-studio"
+ data-gazette-destination-content="content:dao-studio-agent-playbook-and-application"
+
+
+ data-gazette-destination-theme="theme:chassis"
+ 
+
+
+
+
+
+
+
+>An agent, a playbook and an application</a></h3>
+      <p>A pending purchase shows how agents, checked playbooks and application state let other people and systems join the work.</p>
       
     </li>
   
@@ -1420,6 +1548,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1482,6 +1612,8 @@
 
 
 
+
+
  aria-describedby=" crossing-description"
 >Learn More</a>
 </div>
@@ -1495,8 +1627,10 @@
   
 
 
+
 <span id="crossing-description" hidden>Opens another publication</span>
 <span id="external-description" hidden>Leaves this site</span>
+<span id="new-tab-description" hidden>Opens in a new tab</span>
 
 
   
@@ -1512,7 +1646,7 @@
     
     
     
-    <section class="shell__tenant" data-tenant="settings" data-tenant-title="Display settings" hidden>
+    <section class="shell__tenant" data-tenant="settings" data-tenant-title="Settings" hidden>
       <fieldset class="shell__setting" data-setting="color-mode">
         <legend>Colour mode</legend>
         <div class="shell__setting-options">
@@ -1567,6 +1701,52 @@
 
   
 
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+
+
+
+
+<fieldset class="shell__setting" data-analytics-consent aria-describedby="analytics-description"
+  data-status-off="Analytics is off."
+  data-status-loading="Turning analytics on…"
+  data-status-on="Analytics is on for this site. Choose Keep analytics off to stop."
+  data-status-failed="Analytics could not start. It remains off."
+  data-status-reload="Analytics is on for this site. Reload this page to resume measurement here." hidden>
+  <legend>Google Analytics</legend>
+  <p id="analytics-description">May we use Google Analytics to see which pages you read, how far you read and which links you follow? It helps us make the site easier to use and decide what to write about next. The <a href="https:&#x2F;&#x2F;daostudio.in&#x2F;privacy&#x2F;">Privacy notice</a> explains what we collect and how we use it.</p>
+  <div class="shell__setting-options">
+    <label><input type="radio" name="analytics-consent" value="allow">Allow analytics</label>
+    <label><input type="radio" name="analytics-consent" value="decline" checked>Keep analytics off</label>
+  </div>
+  <p class="shell__status" role="status" data-analytics-status>Analytics is off.</p>
+  <p class="shell__status" role="status" data-analytics-storage hidden>Analytics is off. Your browser could not save your choice.</p>
+  <button type="button" class="control control--secondary" data-analytics-reload hidden>Reload page</button>
+  <script type="application/json" data-analytics-binding>{"binding":{"contract":"publication-analytics-v1","measurement_id":"G-ZNG4MF79EH"},"consentVersion":"six-site-funnel-v3","publicPageUrl":"https://daostudio.in/blog/follow-the-data/","campaigns":"youtube/social/rawthoughts-ecosystem/getharsh-channel, youtube/social/rawthoughts-ecosystem/rawthoughts-channel, youtube/social/rawthoughts-ecosystem/sleepwalker-channel, linkedin/social/rawthoughts-ecosystem/rawthoughts-page","coordinates":{"site":"site:dao-studio","content":"content:dao-studio-self-hosted-is-not-a-data-map"}}</script>
+</fieldset>
+<div class="analytics-banner-anchor">
+<aside class="analytics-banner" data-analytics-banner aria-labelledby="analytics-banner-title" hidden>
+  <h2 id="analytics-banner-title">Optional analytics</h2>
+  <p>May we use Google Analytics to see which pages you read, how far you read and which links you follow? It helps us make the site easier to use and decide what to write about next. The <a href="https:&#x2F;&#x2F;daostudio.in&#x2F;privacy&#x2F;">Privacy notice</a> explains what we collect and how we use it. You can change your choice in <a href="#analytics-description" data-command-trigger="settings" aria-haspopup="dialog" hidden>Settings</a>.</p>
+  <div class="analytics-banner__choices">
+    <button class="control control--secondary" type="button" data-analytics-choice="allow">Allow analytics</button>
+    <button class="control control--secondary" type="button" data-analytics-choice="decline">Keep analytics off</button>
+  </div>
+  <p role="status" data-analytics-storage hidden>Analytics is off. Your browser could not save your choice.</p>
+</aside>
+</div>
 
 
       
@@ -1640,8 +1820,10 @@
 
 
 
+
+
 >DAO Studio</a>
-        <p class="frame__footer-description">Make AI useful through composed applications, coordinated response and capabilities others can build upon.</p>
+        <p class="frame__footer-description">DAO Studio makes AI useful through composed applications, coordinated response and capabilities others can build upon. Its products are paused and remain available through RawThoughts consulting.</p>
       
       </div>
       
@@ -1668,6 +1850,8 @@
 
 
 
+
+
  aria-describedby=" crossing-description"
 >Gazette</a> · <a class="frame__footer-theme" href="https:&#x2F;&#x2F;github.com&#x2F;getHarshOnline&#x2F;gazette-theme-chassis" 
 
@@ -1680,7 +1864,9 @@
 
 
 
+
  rel=" external"
+
 
 
  aria-describedby=" external-description"
@@ -1707,13 +1893,18 @@
 
 
 
+
  rel=" external"
 
 
+
  aria-describedby=" external-description"
->Email</a></li>
+ class="frame__footer-icon" aria-label="Email"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">Email</span></a></li>
         
         
+          
+          
           
           
           
@@ -1728,11 +1919,41 @@
 
 
 
+
  rel=" external"
 
 
+
  aria-describedby=" external-description"
->GitHub</a></li>
+ class="frame__footer-icon" aria-label="GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">GitHub</span></a></li>
+          
+          
+          
+          
+          
+          
+          <li><a href="https:&#x2F;&#x2F;linkedin.daostudio.in&#x2F;" 
+
+
+
+ data-gazette-destination-kind="external"
+ data-relationship="external"
+
+
+
+
+
+
+ rel=" external"
+
+
+
+ aria-describedby=" external-description"
+ class="frame__footer-icon" aria-label="LinkedIn"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">LinkedIn</span></a></li>
+          
+          
           
           
           
@@ -1748,11 +1969,14 @@
 
 
 
+
  rel=" external"
 
 
+
  aria-describedby=" external-description"
->X</a></li>
+ class="frame__footer-icon" aria-label="X"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">X</span></a></li>
           
           
         
@@ -1805,6 +2029,8 @@
 
 
 
+
+
  aria-describedby=" crossing-description"
 >Services</a></li>
     
@@ -1823,6 +2049,8 @@
 
  data-gazette-destination-theme="theme:chassis"
  
+
+
 
 
 
@@ -1850,9 +2078,12 @@
 
 
 
+
+
 >Terms</a></li>
     
     
+      
       <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;sitemap.xml" 
 
 
@@ -1868,8 +2099,11 @@
 
 
 
+
+
  type="application&#x2F;xml">Sitemap</a></li>
     
+      
       <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;llms.txt" 
 
 
@@ -1885,10 +2119,17 @@
 
 
 
- type="text&#x2F;plain">llms.txt</a></li>
+
+
+ type="text&#x2F;plain" class="frame__footer-icon" aria-label="llms.txt"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M5.5 7a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1zM5 9.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 0 1h-2a.5.5 0 0 1-.5-.5"/>
+  <path d="M9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.5zm0 1v2A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">llms.txt</span></a></li>
     
     
     
+      
+      
+      
       <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;feed.xml" 
 
 
@@ -1901,11 +2142,22 @@
 
 
 
+ rel="alternate"
 
 
 
- type="application&#x2F;atom+xml" rel="alternate">Atom</a></li>
+
+ type="application&#x2F;atom+xml" class="frame__footer-icon" aria-label="Atom"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor">
+    <ellipse cx="8" cy="8" rx="7.25" ry="3"/>
+    <ellipse cx="8" cy="8" rx="7.25" ry="3" transform="rotate(60 8 8)"/>
+    <ellipse cx="8" cy="8" rx="7.25" ry="3" transform="rotate(120 8 8)"/>
+  </g>
+  <circle cx="8" cy="8" r="1"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">Atom</span></a></li>
     
+      
+      
+      
       <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;feed.json" 
 
 
@@ -1918,11 +2170,17 @@
 
 
 
+ rel="alternate"
 
 
 
- type="application&#x2F;feed+json" rel="alternate">JSON Feed</a></li>
+
+ type="application&#x2F;feed+json" class="frame__footer-icon" aria-label="JSON Feed"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M2.114 8.063V7.9c1.005-.102 1.497-.615 1.497-1.6V4.503c0-1.094.39-1.538 1.354-1.538h.273V2h-.376C3.25 2 2.49 2.759 2.49 4.352v1.524c0 1.094-.376 1.456-1.49 1.456v1.299c1.114 0 1.49.362 1.49 1.456v1.524c0 1.593.759 2.352 2.372 2.352h.376v-.964h-.273c-.964 0-1.354-.444-1.354-1.538V9.663c0-.984-.492-1.497-1.497-1.6M13.886 7.9v.163c-1.005.103-1.497.616-1.497 1.6v1.798c0 1.094-.39 1.538-1.354 1.538h-.273v.964h.376c1.613 0 2.372-.759 2.372-2.352v-1.524c0-1.094.376-1.456 1.49-1.456V7.332c-1.114 0-1.49-.362-1.49-1.456V4.352C13.51 2.759 12.75 2 11.138 2h-.376v.964h.273c.964 0 1.354.444 1.354 1.538V6.3c0 .984.492 1.497 1.497 1.6"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">JSON Feed</span></a></li>
     
+      
+      
+      
       <li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;rss.xml" 
 
 
@@ -1935,10 +2193,14 @@
 
 
 
+ rel="alternate"
 
 
 
- type="application&#x2F;rss+xml" rel="alternate">RSS</a></li>
+
+ type="application&#x2F;rss+xml" class="frame__footer-icon" aria-label="RSS"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M14 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1zM2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z"/>
+  <path d="M5.5 12a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m-3-8.5a1 1 0 0 1 1-1c5.523 0 10 4.477 10 10a1 1 0 1 1-2 0 8 8 0 0 0-8-8 1 1 0 0 1-1-1m0 4a1 1 0 0 1 1-1 6 6 0 0 1 6 6 1 1 0 1 1-2 0 4 4 0 0 0-4-4 1 1 0 0 1-1-1"/></svg>
+<span class="frame__footer-icon-label" aria-hidden="true">RSS</span></a></li>
     
     
     </ul>

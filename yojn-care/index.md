@@ -76,18 +76,4 @@ Connect owners, neighbours and monitoring teams while keeping responsibility vis
 - [Understand a personal request](https://daostudio.in/yojn-care/personal-requests/)
 - [Review an incident and carry it onward](https://daostudio.in/yojn-care/review-and-handover/)
 
-<a id="questions-about-yojn-care"></a>
-
-## Questions about YOJN Care
-
-**Who is YOJN Care for?**
-
-Homes, shops and neighbourhoods, and the monitoring teams who review their incidents.
-
-**Does an alert mean help has been dispatched?**
-
-No. Raising an alert, reviewing it, dispatching help and arriving are separate steps. [Follow an incident](https://daostudio.in/yojn-care/follow-an-incident/) explains the response design.
-
-**How can we obtain YOJN Care?**
-
-YOJN Care remains available through [RawThoughts consulting](https://rawthoughts.in/services/) (on RawThoughts). Bring the response workflow you need. Scope, delivery and licensing are agreed for the engagement.
+<section class="faq" itemscope="" itemtype="https://schema.org/FAQPage"><h2 id="questions-about-yojn-care">Questions about YOJN Care</h2>&#10;<details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question">&#10;<summary itemprop="name"><h3>Who is YOJN Care for?</h3></summary>&#10;<div class="faq-item__answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><div class="prose-flow" itemprop="text"><p>Homes, shops and neighbourhoods, and the monitoring teams who review their incidents.</p>&#10;</div></div>&#10;</details>&#10;<details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question">&#10;<summary itemprop="name"><h3>Does an alert mean help has been dispatched?</h3></summary>&#10;<div class="faq-item__answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><div class="prose-flow" itemprop="text"><p>No. Raising an alert, reviewing it, dispatching help and arriving are separate steps. <a href="https://daostudio.in/yojn-care/follow-an-incident/" data-gazette-link="content:dao-studio-yojn-care#link-6" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-yojn-care-docs" data-gazette-destination-site="site:dao-studio" data-gazette-destination-relationships="collection-member" data-gazette-destination-theme="theme:chassis">Follow an incident</a> explains the response design.</p>&#10;</div></div>&#10;</details>&#10;<details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question">&#10;<summary itemprop="name"><h3>How can we obtain YOJN Care?</h3></summary>&#10;<div class="faq-item__answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><div class="prose-flow" itemprop="text"><p>YOJN Care remains available through <a href="https://rawthoughts.in/services/" data-gazette-link="content:dao-studio-yojn-care#link-7" data-gazette-destination-kind="cross-site" data-gazette-destination-content="content:rawthoughts-services" data-gazette-destination-site="site:rawthoughts" data-gazette-destination-site-name="RawThoughts" data-gazette-destination-theme="theme:carrier">RawThoughts consulting</a>. Bring the response workflow you need. Scope, delivery and licensing are agreed for the engagement.</p>&#10;</div></div>&#10;</details>&#10;</section>

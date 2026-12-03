@@ -66,7 +66,7 @@
 
   
     
-  <link rel="icon" href="https:&#x2F;&#x2F;daostudio.in&#x2F;assets&#x2F;site-icon-placeholder.svg">
+  <link rel="icon" href="https:&#x2F;&#x2F;daostudio.in&#x2F;assets&#x2F;site-icon.png">
     
   
   
@@ -437,7 +437,7 @@
   
 
   
-  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/reading-the-work-behind-an-answer/#article","@type":"TechArticle","about":[{"@id":"https://daostudio.in/yojnai/#entity","@type":"SoftwareApplication","applicationCategory":"DeveloperApplication","description":"YojnAI is DAO Studio’s paused product for composing AI applications that people can inspect, guide and improve, connecting models and tools to real organisational work.","http://purl.org/dc/terms/isPartOf":{"@id":"https://daostudio.in/#brand"},"identifier":"project:yojnai","name":"YojnAI","subjectOf":[{"@id":"https://daostudio.in/yojnai/","@type":"CollectionPage","identifier":"content:dao-studio-yojnai","name":"YojnAI","url":"https://daostudio.in/yojnai/"},{"@id":"https://daostudio.in/yojnai/compose-inspect-and-improve/#article","identifier":"content:dao-studio-yojnai-docs","name":"Compose, inspect and improve an application","url":"https://daostudio.in/yojnai/compose-inspect-and-improve/"},{"@id":"https://daostudio.in/yojnai/mentions/","@type":"CollectionPage","identifier":"content:yojnai-mentions","name":"YojnAI mentions","url":"https://daostudio.in/yojnai/mentions/"}]}],"author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2024-05-09"},"description":"Following a disputed payment term through retrieval, extraction and review turns a wrong answer into a useful investigation.","headline":"Reading the work behind an answer","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-chassis"}]},"identifier":"content:dao-studio-a-trace-is-not-an-explanation","inLanguage":"en","isPartOf":[{"@id":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/","@type":"CollectionPage","identifier":"journey:dao-studio-composition-to-deliberate-change","name":"From composition to a deliberate change","url":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/"}],"keywords":["YojnAI","AI application traces","API-call logging","source selection","explanations for operators","feedback projects"],"mainEntityOfPage":{"@id":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/reading-the-work-behind-an-answer/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://daostudio.in/collections/composing-ai-work/"},"name":"Composing AI work","position":1},{"@type":"ListItem","item":{"@id":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/"},"name":"From composition to a deliberate change","position":2},{"@type":"ListItem","item":{"@id":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/reading-the-work-behind-an-answer/"},"name":"Reading the work behind an answer","position":3}],"numberOfItems":3}],"name":"Reading the work behind an answer","relatedLink":["https://daostudio.in/blog/evolution-of-ai-and-its-future-in-b2b/"],"url":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/reading-the-work-behind-an-answer/"},"name":"Reading the work behind an answer","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"}],"publisher":{"@id":"https://daostudio.in/#organization","@type":"Organization","identifier":"organization:dspl","name":"DAO Studio Private Limited","sameAs":[{"@id":"https://github.com/DAO-Studio"}],"url":"https://daostudio.in/"},"text":"Reading the work behind an answer\nA purchasing assistant says the supplier allows payment after thirty days. The reviewer opens the agreement and cannot find the term. The answer is fluent and the disagreement is clear, but where should the investigation begin? Perhaps the assistant read another agreement. Perhaps it added a term to the right one. Perhaps the term was correct when retrieved and changed before it reached the reviewer. The final sentence gives each possibility the same appearance.\nYojnAI’s tracing and feedback tools were meant to help with this problem: the same wrong answer can require different repairs. We need to follow the agreement into the application, see which term was extracted and find out what reached the reviewer. Then the complaint can tell the team where to look.\nTwo runs that end in the same wrong answer\nTake two hypothetical runs. In the first, retrieval selects another agreement with a similar name and extraction accurately returns its term. Asking extraction to become more careful would address the wrong part of the work; the source selection needs attention. In another run, the right agreement reaches the model and the term appears only in generation. Now the investigation has a particular step to examine, including the input, instruction and returned value.\nPut the two paths beside the same final sentence:\nRecorded part of the work\tWrong source, faithful extraction\tRight source, unsupported extraction\t\nExpected agreement\tSupplier A, agreement v2\tSupplier A, agreement v2\t\nRetrieved agreement\tSupplier B, agreement v1\tSupplier A, agreement v2\t\nSource term\tThirty days\tFourteen days\t\nExtracted term\tThirty days\tThirty days\t\nFinal answer\tThirty days\tThirty days\t\nFirst investigation\tWhy did retrieval select B?\tWhy did extraction return a term absent from A v2?\t\nThe first path asks for a different source selection. The second requires examining the extraction input and operation. If a third run records only the final sentence, neither investigation has that starting point. Logging becomes useful through the distinctions it preserves, not its volume.\nWhat a call log and a step trace each show\nYojnAI included API-call logging and records for steps within a run. An endpoint, time and response status describe the call; inputs, outputs and relationships between steps describe more of the composition. A processed request can still return a wrong answer, and a step tree shows only the events chosen for recording. A trace is built to answer particular questions, so it is only as useful as what it keeps for them.\nCaution\nLogs can expose more than the answer. What the record preserves shapes both the investigation and the exposure it creates. Omitting source identity can leave a reviewer unable to distinguish a correct extraction from the wrong agreement; retaining every input can preserve sensitive material the final answer never disclosed. The logging decision needs to follow the operation being investigated and the people who need to examine it. Aim for enough context to locate the failure, with a defined purpose for keeping that context and for reading it, rather than treating the amount logged as the measure of how well the record supports a diagnosis.\nOur own logging in YojnAI showed why these levels have to stay separate. A central logger recorded one row per API call, while a partner application’s trace service stored callbacks with run and parent-run identifiers, inputs, outputs and feedback. Those rows could keep contributions without guaranteeing a valid execution tree or a history of successive assessments. They show what was recorded; whether the whole explanation and improvement loop worked is a different question.\nThe finance-research designs exposed a different class of failure: a calculation could mix a price date with another period’s share count, confuse equity with enterprise value, or lose a qualifier such as stock-based compensation while copying a definition. A richer trace helps only if it retains the relevant definition and source. More events cannot repair a calculation whose terms already mean the wrong thing.\nOne explanation for the engineer, another for the operator\nAn engineer may need to inspect the step that transformed a value. A business operator may need to know why that value is appropriate for the customer\u0027s situation. Giving both the same raw log leaves the operator to reconstruct the business meaning, while giving both a fluent explanation can leave the engineer without the execution evidence. The presentation follows the question each person is trying to answer.\nA model\u0027s account of why it answered can be material to examine, but it is not a verified account of its internal process. A more modest explanation can be stronger: this statement comes from this source, this rule permits the proposed action, this assumption remains unresolved. It connects the result to something a person can assess without claiming access to every hidden computation. Showing the source excerpt, the tool response and the generated explanation distinctly lets the reader understand what each contributes.\nOne run can raise several questions\nYojnAI\u0027s intended feedback design allowed the same trace to be considered in more than one feedback project. Accuracy was one question; usefulness and appropriate disclosure were others. An answer could be correct and needlessly complicated, clear and unsuitable to disclose, or satisfactory to the immediate user while leaving the business task unfinished. Separate questions made those judgments actionable instead of compressing them into a rating whose meaning changed with each reviewer.\nThe reviewers also brought different kinds of knowledge and responsibility. Access to a feedback project did not establish expertise in a specialised result; expertise did not establish authority to change the customer\u0027s application. Identifying what each person was judging let the team use those contributions together. Disagreement could then point towards a real trade-off or a missing question, rather than become a contest over whose general score should prevail.\nWhat the investigation leads to\nAn investigation gives the record its practical value. It may show that retrieval needs a better source, that a model requires a different instruction or that the customer process leaves an exception undefined. Sometimes the available trace cannot distinguish those possibilities. Improving that record can then be the relevant change: the next run should preserve the evidence needed to resolve the question, rather than append a plausible explanation to the missing part.\nTracing, explanation and evaluation each do a different part of the improvement. The trace finds the operation, explanation says what its evidence means, and evaluation asks whether the result was acceptable. Together they can turn a complaint into a source correction, a changed component or a clearer business decision. The investigation gives the next version something specific to address, so the change can be examined for the work it actually improves.\n","url":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/reading-the-work-behind-an-answer/","usageInfo":{"@id":"https://daostudio.in/terms/"}}</script>
+  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/reading-the-work-behind-an-answer/#article","@type":"TechArticle","about":[{"@id":"https://daostudio.in/yojnai/#entity","@type":"SoftwareApplication","applicationCategory":"DeveloperApplication","description":"YojnAI is DAO Studio’s paused product for composing AI applications that people can inspect, guide and improve, connecting models and tools to real organisational work.","http://purl.org/dc/terms/isPartOf":{"@id":"https://daostudio.in/#brand"},"identifier":"project:yojnai","name":"YojnAI","subjectOf":[{"@id":"https://daostudio.in/yojnai/","@type":"CollectionPage","identifier":"content:dao-studio-yojnai","name":"YojnAI","url":"https://daostudio.in/yojnai/"},{"@id":"https://daostudio.in/yojnai/compose-inspect-and-improve/#article","identifier":"content:dao-studio-yojnai-docs","name":"Compose, inspect and improve an application","url":"https://daostudio.in/yojnai/compose-inspect-and-improve/"},{"@id":"https://daostudio.in/yojnai/mentions/","@type":"CollectionPage","identifier":"content:yojnai-mentions","name":"YojnAI mentions","url":"https://daostudio.in/yojnai/mentions/"}]}],"author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2024-05-09"},"description":"Following a disputed payment term through retrieval, extraction and review turns a wrong answer into a useful investigation.","headline":"Reading the work behind an answer","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-chassis"}]},"identifier":"content:dao-studio-a-trace-is-not-an-explanation","inLanguage":"en","isPartOf":[{"@id":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/","@type":"CollectionPage","identifier":"journey:dao-studio-composition-to-deliberate-change","name":"From composition to a deliberate change","url":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/"}],"keywords":["YojnAI","AI application traces","API-call logging","source selection","explanations for operators","feedback projects"],"mainEntityOfPage":{"@id":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/reading-the-work-behind-an-answer/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://daostudio.in/collections/composing-ai-work/"},"name":"Composing AI work","position":1},{"@type":"ListItem","item":{"@id":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/"},"name":"From composition to a deliberate change","position":2},{"@type":"ListItem","item":{"@id":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/reading-the-work-behind-an-answer/"},"name":"Reading the work behind an answer","position":3}],"numberOfItems":3}],"name":"Reading the work behind an answer","relatedLink":["https://daostudio.in/blog/evolution-of-ai-and-its-future-in-b2b/"],"url":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/reading-the-work-behind-an-answer/"},"name":"Reading the work behind an answer","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"},{"@type":"CommunicateAction","name":"Contact","target":"https://meet.daostudio.in/"}],"publisher":{"@id":"https://daostudio.in/#organization","@type":"Organization","identifier":"organization:dspl","name":"DAO Studio Private Limited","sameAs":[{"@id":"https://github.com/DAO-Studio"}],"url":"https://daostudio.in/"},"text":"Reading the work behind an answer\nA purchasing assistant says the supplier allows payment after thirty days. The reviewer opens the agreement and cannot find the term. The answer is fluent and the disagreement is clear, but where should the investigation begin? Perhaps the assistant read another agreement. Perhaps it added a term to the right one. Perhaps the term was correct when retrieved and changed before it reached the reviewer. The final sentence gives each possibility the same appearance.\nYojnAI’s tracing and feedback tools were meant to help with this problem: the same wrong answer can require different repairs. We need to follow the agreement into the application, see which term was extracted and find out what reached the reviewer. Then the complaint can tell the team where to look.\nTwo runs that end in the same wrong answer\nTake two hypothetical runs. In the first, retrieval selects another agreement with a similar name and extraction accurately returns its term. Asking extraction to become more careful would address the wrong part of the work; the source selection needs attention. In another run, the right agreement reaches the model and the term appears only in generation. Now the investigation has a particular step to examine, including the input, instruction and returned value.\nPut the two paths beside the same final sentence:\nRecorded part of the work\tWrong source, faithful extraction\tRight source, unsupported extraction\t\nExpected agreement\tSupplier A, agreement v2\tSupplier A, agreement v2\t\nRetrieved agreement\tSupplier B, agreement v1\tSupplier A, agreement v2\t\nSource term\tThirty days\tFourteen days\t\nExtracted term\tThirty days\tThirty days\t\nFinal answer\tThirty days\tThirty days\t\nFirst investigation\tWhy did retrieval select B?\tWhy did extraction return a term absent from A v2?\t\nThe first path asks for a different source selection. The second requires examining the extraction input and operation. If a third run records only the final sentence, neither investigation has that starting point. Logging becomes useful through the distinctions it preserves, not its volume.\nWhat a call log and a step trace each show\nYojnAI included API-call logging and records for steps within a run. An endpoint, time and response status describe the call; inputs, outputs and relationships between steps describe more of the composition. A processed request can still return a wrong answer, and a step tree shows only the events chosen for recording. A trace is built to answer particular questions, so it is only as useful as what it keeps for them.\nCaution\nLogs can expose more than the answer. What the record preserves shapes both the investigation and the exposure it creates. Omitting source identity can leave a reviewer unable to distinguish a correct extraction from the wrong agreement; retaining every input can preserve sensitive material the final answer never disclosed. The logging decision needs to follow the operation being investigated and the people who need to examine it. Aim for enough context to locate the failure, with a defined purpose for keeping that context and for reading it, rather than treating the amount logged as the measure of how well the record supports a diagnosis.\nOur own logging in YojnAI showed why these levels have to stay separate. A central logger recorded one row per API call, while a partner application’s trace service stored callbacks with run and parent-run identifiers, inputs, outputs and feedback. Those rows could keep contributions without guaranteeing a valid execution tree or a history of successive assessments. They show what was recorded; whether the whole explanation and improvement loop worked is a different question.\nThe finance-research designs exposed a different class of failure: a calculation could mix a price date with another period’s share count, confuse equity with enterprise value, or lose a qualifier such as stock-based compensation while copying a definition. A richer trace helps only if it retains the relevant definition and source. More events cannot repair a calculation whose terms already mean the wrong thing.\nOne explanation for the engineer, another for the operator\nAn engineer may need to inspect the step that transformed a value. A business operator may need to know why that value is appropriate for the customer\u0027s situation. Giving both the same raw log leaves the operator to reconstruct the business meaning, while giving both a fluent explanation can leave the engineer without the execution evidence. The presentation follows the question each person is trying to answer.\nA model\u0027s account of why it answered can be material to examine, but it is not a verified account of its internal process. A more modest explanation can be stronger: this statement comes from this source, this rule permits the proposed action, this assumption remains unresolved. It connects the result to something a person can assess without claiming access to every hidden computation. Showing the source excerpt, the tool response and the generated explanation distinctly lets the reader understand what each contributes.\nOne run can raise several questions\nYojnAI\u0027s intended feedback design allowed the same trace to be considered in more than one feedback project. Accuracy was one question; usefulness and appropriate disclosure were others. An answer could be correct and needlessly complicated, clear and unsuitable to disclose, or satisfactory to the immediate user while leaving the business task unfinished. Separate questions made those judgments actionable instead of compressing them into a rating whose meaning changed with each reviewer.\nThe reviewers also brought different kinds of knowledge and responsibility. Access to a feedback project did not establish expertise in a specialised result; expertise did not establish authority to change the customer\u0027s application. Identifying what each person was judging let the team use those contributions together. Disagreement could then point towards a real trade-off or a missing question, rather than become a contest over whose general score should prevail.\nWhat the investigation leads to\nAn investigation gives the record its practical value. It may show that retrieval needs a better source, that a model requires a different instruction or that the customer process leaves an exception undefined. Sometimes the available trace cannot distinguish those possibilities. Improving that record can then be the relevant change: the next run should preserve the evidence needed to resolve the question, rather than append a plausible explanation to the missing part.\nTracing, explanation and evaluation each do a different part of the improvement. The trace finds the operation, explanation says what its evidence means, and evaluation asks whether the result was acceptable. Together they can turn a complaint into a source correction, a changed component or a clearer business decision. The investigation gives the next version something specific to address, so the change can be examined for the work it actually improves.\n","url":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/reading-the-work-behind-an-answer/","usageInfo":{"@id":"https://daostudio.in/terms/"}}</script>
   
 
   
@@ -537,7 +537,7 @@
 
   
   
-  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" data-search-label="Search" aria-label="Search, ⌘ K" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;" 
+  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" aria-label="Search" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;" 
 
 
   
@@ -685,6 +685,27 @@
 >About</a><p class="frame__destination-description">How an ambition to help people create decentralised, autonomous organisations became three ways to make AI capability useful.</p></li>
         
       
+        
+        <li><a href="https:&#x2F;&#x2F;meet.daostudio.in&#x2F;" data-analytics-action="contact-menu" 
+
+
+
+ data-gazette-destination-kind="external"
+ data-relationship="external"
+
+
+
+
+
+
+ rel=" external"
+
+
+
+ aria-describedby=" external-description"
+>Contact</a></li>
+        
+      
       </ul>
     </nav>
     
@@ -726,7 +747,7 @@
     <span id="reading-overflow-label" hidden>Scroll sideways to see the rest. Use the arrow keys when focused.</span>
     
 
-    <article class="reading-document">
+    <div class="reading-composition"><article class="reading-document"><div class="reading-opening">
     <header class="reading-page-header">
     
       
@@ -836,8 +857,271 @@
     </header>
     
     
+    </div>
 
     <div class="publication-layout">
+      
+      <div class="reading-metadata">
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+<dl class="reading-credit">
+  <div class="reading-byline"><dt>By</dt> <dd>
+<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
+
+
+  
+  
+  
+  
+  
+
+
+ data-gazette-destination-kind="cross-site"
+ data-relationship="crossing"
+
+ data-gazette-destination-site="site:getharsh"
+ data-gazette-destination-content="content:getharsh-about"
+
+
+ data-gazette-destination-theme="theme:chronicle"
+ 
+
+
+ rel="author"
+
+
+
+ aria-describedby=" crossing-description"
+>Harsh Joshi</a>
+</dd></div>
+  <div class="reading-subject"><dt>About</dt> <dd><ul><li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;yojnai&#x2F;" 
+
+
+  
+  
+  
+  
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:dao-studio"
+ data-gazette-destination-content="content:dao-studio-yojnai"
+
+
+ data-gazette-destination-theme="theme:chassis"
+ 
+
+
+
+
+
+
+
+>YojnAI</a></li></ul></dd></div>
+  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2024-05-09">9 May 2024</time></dd></div>
+  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
+</dl>
+
+
+
+      
+
+
+      
+
+
+
+<details class="reading-keywords"><summary><span>Keywords</span> <span>6</span></summary><ul>
+
+<li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=YojnAI" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:dao-studio"
+ data-gazette-destination-content="content:dao-studio-search"
+
+
+ data-gazette-destination-theme="theme:chassis"
+ 
+
+
+
+
+
+
+
+>YojnAI</a></li>
+
+<li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=AI%20application%20traces" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:dao-studio"
+ data-gazette-destination-content="content:dao-studio-search"
+
+
+ data-gazette-destination-theme="theme:chassis"
+ 
+
+
+
+
+
+
+
+>AI application traces</a></li>
+
+<li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=API-call%20logging" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:dao-studio"
+ data-gazette-destination-content="content:dao-studio-search"
+
+
+ data-gazette-destination-theme="theme:chassis"
+ 
+
+
+
+
+
+
+
+>API-call logging</a></li>
+
+<li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=source%20selection" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:dao-studio"
+ data-gazette-destination-content="content:dao-studio-search"
+
+
+ data-gazette-destination-theme="theme:chassis"
+ 
+
+
+
+
+
+
+
+>source selection</a></li>
+
+<li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=explanations%20for%20operators" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:dao-studio"
+ data-gazette-destination-content="content:dao-studio-search"
+
+
+ data-gazette-destination-theme="theme:chassis"
+ 
+
+
+
+
+
+
+
+>explanations for operators</a></li>
+
+<li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=feedback%20projects" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:dao-studio"
+ data-gazette-destination-content="content:dao-studio-search"
+
+
+ data-gazette-destination-theme="theme:chassis"
+ 
+
+
+
+
+
+
+
+>feedback projects</a></li>
+
+</ul></details>
+
+
+
+      </div>
+      
       <div class="reading-navigation">
       
       
@@ -1216,269 +1500,22 @@
   </span>
 </div>
 
-      
-      <aside class="reading-sidebar">
-      <div class="reading-metadata">
-      
+    </div>
+    <div class="reading-tail">
+    
 
 
 
 
+    
 
-
-
-
-
-
-
-
-
-<dl class="reading-credit">
-  <div class="reading-byline"><dt>By</dt> <dd>
-<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
-
-
-  
-  
-  
-  
-  
-
-
- data-gazette-destination-kind="cross-site"
- data-relationship="crossing"
-
- data-gazette-destination-site="site:getharsh"
- data-gazette-destination-content="content:getharsh-about"
-
-
- data-gazette-destination-theme="theme:chronicle"
- 
-
-
- rel="author"
-
-
-
- aria-describedby=" crossing-description"
->Harsh Joshi</a>
-</dd></div>
-  <div class="reading-subject"><dt>About</dt> <dd><ul><li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;yojnai&#x2F;" 
-
-
-  
-  
-  
-  
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:dao-studio"
- data-gazette-destination-content="content:dao-studio-yojnai"
-
-
- data-gazette-destination-theme="theme:chassis"
- 
-
-
-
-
-
-
-
->YojnAI</a></li></ul></dd></div>
-  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2024-05-09">9 May 2024</time></dd></div>
-  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
-</dl>
-
-
-
-      
-
-
-      
-
-
-
-<details class="reading-keywords"><summary><span>Keywords</span> <span>6</span></summary><ul>
-
-<li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=YojnAI" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:dao-studio"
- data-gazette-destination-content="content:dao-studio-search"
-
-
- data-gazette-destination-theme="theme:chassis"
- 
-
-
-
-
-
-
-
->YojnAI</a></li>
-
-<li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=AI%20application%20traces" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:dao-studio"
- data-gazette-destination-content="content:dao-studio-search"
-
-
- data-gazette-destination-theme="theme:chassis"
- 
-
-
-
-
-
-
-
->AI application traces</a></li>
-
-<li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=API-call%20logging" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:dao-studio"
- data-gazette-destination-content="content:dao-studio-search"
-
-
- data-gazette-destination-theme="theme:chassis"
- 
-
-
-
-
-
-
-
->API-call logging</a></li>
-
-<li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=source%20selection" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:dao-studio"
- data-gazette-destination-content="content:dao-studio-search"
-
-
- data-gazette-destination-theme="theme:chassis"
- 
-
-
-
-
-
-
-
->source selection</a></li>
-
-<li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=explanations%20for%20operators" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:dao-studio"
- data-gazette-destination-content="content:dao-studio-search"
-
-
- data-gazette-destination-theme="theme:chassis"
- 
-
-
-
-
-
-
-
->explanations for operators</a></li>
-
-<li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=feedback%20projects" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:dao-studio"
- data-gazette-destination-content="content:dao-studio-search"
-
-
- data-gazette-destination-theme="theme:chassis"
- 
-
-
-
-
-
-
-
->feedback projects</a></li>
-
-</ul></details>
-
-
-
-      </div>
-      
+    
+    
+    
+    
+    </div>
+    </article>
+    
 
 
 
@@ -1506,8 +1543,8 @@
 
 <div class="reading-resources">
 
-<h2>Continue exploring</h2>
-<nav class="reading-related discovery-explorer" aria-label="Continue exploring" data-discovery-origin="Reading the work behind an answer" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
+<h2 id="base:related-heading">Continue exploring</h2>
+<nav class="reading-related discovery-explorer" aria-labelledby="base:related-heading" data-discovery-origin="Reading the work behind an answer" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
   <ul>
   
     <li class="reading-card card-surface">
@@ -1613,21 +1650,7 @@
 </div>
 
 
-      </aside>
-      
     </div>
-    
-
-
-
-
-    
-
-    
-    
-    
-    
-    </article>
     
     
     
@@ -1636,10 +1659,10 @@
 
 
 <div class="services-closing">
-<section class="focus-reveal focus-reveal--centred" data-focus-reveal data-focus-mode="once">
+<section class="focus-reveal focus-reveal--centred" aria-labelledby="base:services-heading" data-focus-reveal data-focus-mode="once">
 <div class="services-invitation focus-reveal__content">
-  <h2>Engage our services</h2>
-  <a class="control control--primary" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
+  <h2 id="base:services-heading">Engage our services</h2>
+  <a class="control control--primary" id="base:services-action" aria-labelledby="base:services-action base:services-heading" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
 
 
   
@@ -1851,6 +1874,8 @@
         
           
             
+          
+        
           
         
           

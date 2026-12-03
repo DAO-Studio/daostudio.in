@@ -66,7 +66,7 @@
 
   
     
-  <link rel="icon" href="https:&#x2F;&#x2F;daostudio.in&#x2F;assets&#x2F;site-icon-placeholder.svg">
+  <link rel="icon" href="https:&#x2F;&#x2F;daostudio.in&#x2F;assets&#x2F;site-icon.png">
     
   
   
@@ -437,7 +437,7 @@
   
 
   
-  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/agent-playbook-and-application/#article","@type":"TechArticle","about":[{"@id":"https://daostudio.in/yojnai/#entity","@type":"SoftwareApplication","applicationCategory":"DeveloperApplication","description":"YojnAI is DAO Studio’s paused product for composing AI applications that people can inspect, guide and improve, connecting models and tools to real organisational work.","http://purl.org/dc/terms/isPartOf":{"@id":"https://daostudio.in/#brand"},"identifier":"project:yojnai","name":"YojnAI","subjectOf":[{"@id":"https://daostudio.in/yojnai/","@type":"CollectionPage","identifier":"content:dao-studio-yojnai","name":"YojnAI","url":"https://daostudio.in/yojnai/"},{"@id":"https://daostudio.in/yojnai/compose-inspect-and-improve/#article","identifier":"content:dao-studio-yojnai-docs","name":"Compose, inspect and improve an application","url":"https://daostudio.in/yojnai/compose-inspect-and-improve/"},{"@id":"https://daostudio.in/yojnai/mentions/","@type":"CollectionPage","identifier":"content:yojnai-mentions","name":"YojnAI mentions","url":"https://daostudio.in/yojnai/mentions/"}]}],"author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2024-05-06"},"description":"A pending purchase shows how agents, checked playbooks and application state let other people and systems join the work.","headline":"An agent, a playbook and an application","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-chassis"}]},"identifier":"content:dao-studio-agent-playbook-and-application","inLanguage":"en","isPartOf":[{"@id":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/","@type":"CollectionPage","identifier":"journey:dao-studio-composition-to-deliberate-change","name":"From composition to a deliberate change","url":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/"}],"keywords":["agent composition","checked playbooks","intermediate state","agent callbacks","application versions"],"mainEntityOfPage":{"@id":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/agent-playbook-and-application/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://daostudio.in/collections/composing-ai-work/"},"name":"Composing AI work","position":1},{"@type":"ListItem","item":{"@id":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/"},"name":"From composition to a deliberate change","position":2},{"@type":"ListItem","item":{"@id":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/agent-playbook-and-application/"},"name":"An agent, a playbook and an application","position":3}],"numberOfItems":3}],"name":"An agent, a playbook and an application","url":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/agent-playbook-and-application/"},"name":"An agent, a playbook and an application","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"}],"publisher":{"@id":"https://daostudio.in/#organization","@type":"Organization","identifier":"organization:dspl","name":"DAO Studio Private Limited","sameAs":[{"@id":"https://github.com/DAO-Studio"}],"url":"https://daostudio.in/"},"text":"An agent, a playbook and an application\nSuppose a purchasing assistant has found the agreement and extracted its terms. It still needs a delivery date. The reviewer can check the terms now, and the customer can supply the date where the work is waiting for it. A final answer would make both wait for the application to finish.\nYojnAI’s composition model gives that unfinished work a form other people and systems can use. An agent makes a contribution, a playbook arranges the contributions, and an application connects them to a customer\u0027s records, services and access. Each has a different job to do.\nContext: the organisation’s records, services, people and permitted access.\nApplication: a particular configuration of playbooks and their connections. Versions can change the configuration’s behaviour and still count as one billable service instance.\nPlaybook: agents arranged with checks, dependencies and conditions for continuing.\nAgent: models and tools combined for one contribution, with intermediate state available to the surrounding work.\nThe space between a call and an entire system\nCalling a model gives the surrounding application responsibility for arranging the work. Calling an entire orchestrated service gives it a finished response. Between those two lies a place to integrate: the work in progress, with enough identity and meaning for another component to contribute to it.\nA second system can show that the delivery date is missing from the purchase request, even before it is complete. A reviewer can inspect the extracted terms as soon as they are available.\nAn agent-level callback can make the extracted terms available while the purchase is pending. Saved intermediate state keeps that extraction available when the customer supplies the date. The application can continue from the missing answer instead of repeating unrelated work. What crosses the interface is a particular operation, its available results and the dependencies still waiting to be satisfied.\nWhat the agent takes on, and what it leaves alone\nAn agent combines models and tools into a unit of application work. The extraction agent needs a source, a way to identify its terms and a form in which to return them. A model can contribute interpretation while retrieval or a deterministic parser supplies another part. The contribution belongs to the whole unit, models and tools together.\nIts output also shapes the next contribution. Returning a guessed delivery date makes the composition appear complete while moving missing information out of view. Returning it as unresolved gives the application a question to ask. Another workflow can reuse that extraction without inheriting the entire purchasing operation, including the authority to place an order. The unit is composable because anyone using it sees what it contributes and where it stops.\nThe playbook carries the arrangement\nA playbook arranges agents and checks into a workflow. In the purchasing example, the supplier identity may need to agree across two records, a term may need its source location and a missing value may call for clarification. The draft can proceed when those dependencies are satisfied, then meet a review before leaving the system. The arrangement gives each contribution a reason and a place in the work.\nA failed check consequently carries information about what to do next. A missing source location can send the work back to extraction; disagreeing identifiers can prompt investigation of the records; an unresolved question about what the customer intended can go back to the customer. These checks establish different things. A field\u0027s presence or two identifiers agreeing helps the workflow without settling whether this is the supplier the customer intended. Preserving the distinction makes the failure useful instead of reducing it to “the model failed.” The execution record can help locate which contribution needs attention.\nOutside purchasing, a financial calculation makes the need for structure especially clear. To calculate the last twelve months, combine the previous financial year with the current partial-year period, then subtract the corresponding prior-year period. Each input needs its period and units: a correct subtraction applied to mismatched periods is still the wrong answer. Named inputs, operations and conditional branches make those choices inspectable.\nBasic and diluted shares are different quantities, as are equity value and enterprise value. Price dates, share-count dates and statement dates can also differ. Keeping each definition with its source, period and units prevents the workflow from quietly substituting a different calculation for the one requested.\nLike the extracted terms in the purchase, these intermediate contributions are places where another application can join the work. Some things never change develops the argument for agent-level callbacks and saved intermediate state beyond the individual calculation.\nWhat changes when the customer answers\nBack at the purchase request, the customer’s date goes into the version waiting for it. The draft is now ready to assemble from the supplier and terms already on hand. Placing the order is a separate step. If the reviewer corrects a term in the same agreement, revisit the part of the draft that uses it and keep the date and address. If a different agreement applies, extract its terms before updating the draft. The purchase walkthrough shows what carries forward at each step.\nThe dependency account also has to survive concurrent work. A request sent before a correction can return after it. The application needs to compare the returning result with the source and operation revision it was asked to use; arrival time alone cannot supply that relationship. Retaining the late response can make the execution explainable without accepting it into the current draft. The draft, its dependencies and any external action need distinguishable records.\nThe application ties the playbook to one customer\u0027s records\nAn app configuration connects playbooks to the records and services they need. The same playbook can enter another context, where different supplier records are connected, different people may inspect them and an approved request goes to another destination. Those choices make it a particular customer\u0027s application, because they change the actual work.\nAn application configuration can have several versions, and commercially they count as one service instance: revising an agent or check changes the composition and keeps the same instance. The distinction lets the application develop without treating every adjustment as a new commercial identity. Its versions nevertheless need to identify the behaviour and dependencies the customer is choosing to use. Those same conditions matter when a capability travels to another team: the contribution has to remain intelligible outside its first application.\nWhere another contribution can join the purchase\nThe purchase can now continue through a useful division of work. The extraction supplies terms with their source; the customer supplies a date; the reviewer corrects a value; the playbook assembles the dependent draft. The application makes those contributions part of one operation without treating them as one undifferentiated prompt. A change has somewhere to enter, and the work it affects has somewhere to continue.\nThe larger question is whether learned capacities themselves can be composed. Here the useful unit is more immediate: a contribution whose meaning and dependencies let another person or system join the work before the final answer exists.\n","url":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/agent-playbook-and-application/","usageInfo":{"@id":"https://daostudio.in/terms/"}}</script>
+  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/agent-playbook-and-application/#article","@type":"TechArticle","about":[{"@id":"https://daostudio.in/yojnai/#entity","@type":"SoftwareApplication","applicationCategory":"DeveloperApplication","description":"YojnAI is DAO Studio’s paused product for composing AI applications that people can inspect, guide and improve, connecting models and tools to real organisational work.","http://purl.org/dc/terms/isPartOf":{"@id":"https://daostudio.in/#brand"},"identifier":"project:yojnai","name":"YojnAI","subjectOf":[{"@id":"https://daostudio.in/yojnai/","@type":"CollectionPage","identifier":"content:dao-studio-yojnai","name":"YojnAI","url":"https://daostudio.in/yojnai/"},{"@id":"https://daostudio.in/yojnai/compose-inspect-and-improve/#article","identifier":"content:dao-studio-yojnai-docs","name":"Compose, inspect and improve an application","url":"https://daostudio.in/yojnai/compose-inspect-and-improve/"},{"@id":"https://daostudio.in/yojnai/mentions/","@type":"CollectionPage","identifier":"content:yojnai-mentions","name":"YojnAI mentions","url":"https://daostudio.in/yojnai/mentions/"}]}],"author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2024-05-06"},"description":"A pending purchase shows how agents, checked playbooks and application state let other people and systems join the work.","headline":"An agent, a playbook and an application","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-chassis"}]},"identifier":"content:dao-studio-agent-playbook-and-application","inLanguage":"en","isPartOf":[{"@id":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/","@type":"CollectionPage","identifier":"journey:dao-studio-composition-to-deliberate-change","name":"From composition to a deliberate change","url":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/"}],"keywords":["agent composition","checked playbooks","intermediate state","agent callbacks","application versions"],"mainEntityOfPage":{"@id":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/agent-playbook-and-application/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://daostudio.in/collections/composing-ai-work/"},"name":"Composing AI work","position":1},{"@type":"ListItem","item":{"@id":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/"},"name":"From composition to a deliberate change","position":2},{"@type":"ListItem","item":{"@id":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/agent-playbook-and-application/"},"name":"An agent, a playbook and an application","position":3}],"numberOfItems":3}],"name":"An agent, a playbook and an application","url":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/agent-playbook-and-application/"},"name":"An agent, a playbook and an application","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"},{"@type":"CommunicateAction","name":"Contact","target":"https://meet.daostudio.in/"}],"publisher":{"@id":"https://daostudio.in/#organization","@type":"Organization","identifier":"organization:dspl","name":"DAO Studio Private Limited","sameAs":[{"@id":"https://github.com/DAO-Studio"}],"url":"https://daostudio.in/"},"text":"An agent, a playbook and an application\nSuppose a purchasing assistant has found the agreement and extracted its terms. It still needs a delivery date. The reviewer can check the terms now, and the customer can supply the date where the work is waiting for it. A final answer would make both wait for the application to finish.\nYojnAI’s composition model gives that unfinished work a form other people and systems can use. An agent makes a contribution, a playbook arranges the contributions, and an application connects them to a customer\u0027s records, services and access. Each has a different job to do.\nContext: the organisation’s records, services, people and permitted access.\nApplication: a particular configuration of playbooks and their connections. Versions can change the configuration’s behaviour and still count as one billable service instance.\nPlaybook: agents arranged with checks, dependencies and conditions for continuing.\nAgent: models and tools combined for one contribution, with intermediate state available to the surrounding work.\nThe space between a call and an entire system\nCalling a model gives the surrounding application responsibility for arranging the work. Calling an entire orchestrated service gives it a finished response. Between those two lies a place to integrate: the work in progress, with enough identity and meaning for another component to contribute to it.\nA second system can show that the delivery date is missing from the purchase request, even before it is complete. A reviewer can inspect the extracted terms as soon as they are available.\nAn agent-level callback can make the extracted terms available while the purchase is pending. Saved intermediate state keeps that extraction available when the customer supplies the date. The application can continue from the missing answer instead of repeating unrelated work. What crosses the interface is a particular operation, its available results and the dependencies still waiting to be satisfied.\nWhat the agent takes on, and what it leaves alone\nAn agent combines models and tools into a unit of application work. The extraction agent needs a source, a way to identify its terms and a form in which to return them. A model can contribute interpretation while retrieval or a deterministic parser supplies another part. The contribution belongs to the whole unit, models and tools together.\nIts output also shapes the next contribution. Returning a guessed delivery date makes the composition appear complete while moving missing information out of view. Returning it as unresolved gives the application a question to ask. Another workflow can reuse that extraction without inheriting the entire purchasing operation, including the authority to place an order. The unit is composable because anyone using it sees what it contributes and where it stops.\nThe playbook carries the arrangement\nA playbook arranges agents and checks into a workflow. In the purchasing example, the supplier identity may need to agree across two records, a term may need its source location and a missing value may call for clarification. The draft can proceed when those dependencies are satisfied, then meet a review before leaving the system. The arrangement gives each contribution a reason and a place in the work.\nA failed check consequently carries information about what to do next. A missing source location can send the work back to extraction; disagreeing identifiers can prompt investigation of the records; an unresolved question about what the customer intended can go back to the customer. These checks establish different things. A field\u0027s presence or two identifiers agreeing helps the workflow without settling whether this is the supplier the customer intended. Preserving the distinction makes the failure useful instead of reducing it to “the model failed.” The execution record can help locate which contribution needs attention.\nOutside purchasing, a financial calculation makes the need for structure especially clear. To calculate the last twelve months, combine the previous financial year with the current partial-year period, then subtract the corresponding prior-year period. Each input needs its period and units: a correct subtraction applied to mismatched periods is still the wrong answer. Named inputs, operations and conditional branches make those choices inspectable.\nBasic and diluted shares are different quantities, as are equity value and enterprise value. Price dates, share-count dates and statement dates can also differ. Keeping each definition with its source, period and units prevents the workflow from quietly substituting a different calculation for the one requested.\nLike the extracted terms in the purchase, these intermediate contributions are places where another application can join the work. Some things never change develops the argument for agent-level callbacks and saved intermediate state beyond the individual calculation.\nWhat changes when the customer answers\nBack at the purchase request, the customer’s date goes into the version waiting for it. The draft is now ready to assemble from the supplier and terms already on hand. Placing the order is a separate step. If the reviewer corrects a term in the same agreement, revisit the part of the draft that uses it and keep the date and address. If a different agreement applies, extract its terms before updating the draft. The purchase walkthrough shows what carries forward at each step.\nThe dependency account also has to survive concurrent work. A request sent before a correction can return after it. The application needs to compare the returning result with the source and operation revision it was asked to use; arrival time alone cannot supply that relationship. Retaining the late response can make the execution explainable without accepting it into the current draft. The draft, its dependencies and any external action need distinguishable records.\nThe application ties the playbook to one customer\u0027s records\nAn app configuration connects playbooks to the records and services they need. The same playbook can enter another context, where different supplier records are connected, different people may inspect them and an approved request goes to another destination. Those choices make it a particular customer\u0027s application, because they change the actual work.\nAn application configuration can have several versions, and commercially they count as one service instance: revising an agent or check changes the composition and keeps the same instance. The distinction lets the application develop without treating every adjustment as a new commercial identity. Its versions nevertheless need to identify the behaviour and dependencies the customer is choosing to use. Those same conditions matter when a capability travels to another team: the contribution has to remain intelligible outside its first application.\nWhere another contribution can join the purchase\nThe purchase can now continue through a useful division of work. The extraction supplies terms with their source; the customer supplies a date; the reviewer corrects a value; the playbook assembles the dependent draft. The application makes those contributions part of one operation without treating them as one undifferentiated prompt. A change has somewhere to enter, and the work it affects has somewhere to continue.\nThe larger question is whether learned capacities themselves can be composed. Here the useful unit is more immediate: a contribution whose meaning and dependencies let another person or system join the work before the final answer exists.\n","url":"https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/agent-playbook-and-application/","usageInfo":{"@id":"https://daostudio.in/terms/"}}</script>
   
 
   
@@ -537,7 +537,7 @@
 
   
   
-  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" data-search-label="Search" aria-label="Search, ⌘ K" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;" 
+  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" aria-label="Search" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;" 
 
 
   
@@ -685,6 +685,27 @@
 >About</a><p class="frame__destination-description">How an ambition to help people create decentralised, autonomous organisations became three ways to make AI capability useful.</p></li>
         
       
+        
+        <li><a href="https:&#x2F;&#x2F;meet.daostudio.in&#x2F;" data-analytics-action="contact-menu" 
+
+
+
+ data-gazette-destination-kind="external"
+ data-relationship="external"
+
+
+
+
+
+
+ rel=" external"
+
+
+
+ aria-describedby=" external-description"
+>Contact</a></li>
+        
+      
       </ul>
     </nav>
     
@@ -726,7 +747,7 @@
     <span id="reading-overflow-label" hidden>Scroll sideways to see the rest. Use the arrow keys when focused.</span>
     
 
-    <article class="reading-document">
+    <div class="reading-composition"><article class="reading-document"><div class="reading-opening">
     <header class="reading-page-header">
     
       
@@ -836,8 +857,243 @@
     </header>
     
     
+    </div>
 
     <div class="publication-layout">
+      
+      <div class="reading-metadata">
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+<dl class="reading-credit">
+  <div class="reading-byline"><dt>By</dt> <dd>
+<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
+
+
+  
+  
+  
+  
+  
+
+
+ data-gazette-destination-kind="cross-site"
+ data-relationship="crossing"
+
+ data-gazette-destination-site="site:getharsh"
+ data-gazette-destination-content="content:getharsh-about"
+
+
+ data-gazette-destination-theme="theme:chronicle"
+ 
+
+
+ rel="author"
+
+
+
+ aria-describedby=" crossing-description"
+>Harsh Joshi</a>
+</dd></div>
+  <div class="reading-subject"><dt>About</dt> <dd><ul><li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;yojnai&#x2F;" 
+
+
+  
+  
+  
+  
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:dao-studio"
+ data-gazette-destination-content="content:dao-studio-yojnai"
+
+
+ data-gazette-destination-theme="theme:chassis"
+ 
+
+
+
+
+
+
+
+>YojnAI</a></li></ul></dd></div>
+  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2024-05-06">6 May 2024</time></dd></div>
+  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
+</dl>
+
+
+
+      
+
+
+      
+
+
+
+<details class="reading-keywords"><summary><span>Keywords</span> <span>5</span></summary><ul>
+
+<li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=agent%20composition" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:dao-studio"
+ data-gazette-destination-content="content:dao-studio-search"
+
+
+ data-gazette-destination-theme="theme:chassis"
+ 
+
+
+
+
+
+
+
+>agent composition</a></li>
+
+<li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=checked%20playbooks" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:dao-studio"
+ data-gazette-destination-content="content:dao-studio-search"
+
+
+ data-gazette-destination-theme="theme:chassis"
+ 
+
+
+
+
+
+
+
+>checked playbooks</a></li>
+
+<li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=intermediate%20state" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:dao-studio"
+ data-gazette-destination-content="content:dao-studio-search"
+
+
+ data-gazette-destination-theme="theme:chassis"
+ 
+
+
+
+
+
+
+
+>intermediate state</a></li>
+
+<li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=agent%20callbacks" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:dao-studio"
+ data-gazette-destination-content="content:dao-studio-search"
+
+
+ data-gazette-destination-theme="theme:chassis"
+ 
+
+
+
+
+
+
+
+>agent callbacks</a></li>
+
+<li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=application%20versions" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:dao-studio"
+ data-gazette-destination-content="content:dao-studio-search"
+
+
+ data-gazette-destination-theme="theme:chassis"
+ 
+
+
+
+
+
+
+
+>application versions</a></li>
+
+</ul></details>
+
+
+
+      </div>
+      
       <div class="reading-navigation">
       
       
@@ -1207,241 +1463,81 @@
   </span>
 </div>
 
+    </div>
+    <div class="reading-tail">
+    
+
+
+
+
+    
+
+    
+    
+    
+    
       
-      <aside class="reading-sidebar">
-      <div class="reading-metadata">
+    
+    <aside class="reading-apparatus">
       
-
-
-
-
-
-
-
-
-
-
-
-
-
-<dl class="reading-credit">
-  <div class="reading-byline"><dt>By</dt> <dd>
-<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
-
-
-  
-  
-  
-  
-  
-
-
- data-gazette-destination-kind="cross-site"
- data-relationship="crossing"
-
- data-gazette-destination-site="site:getharsh"
- data-gazette-destination-content="content:getharsh-about"
-
-
- data-gazette-destination-theme="theme:chronicle"
- 
-
-
- rel="author"
-
-
-
- aria-describedby=" crossing-description"
->Harsh Joshi</a>
-</dd></div>
-  <div class="reading-subject"><dt>About</dt> <dd><ul><li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;yojnai&#x2F;" 
-
-
-  
-  
-  
-  
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:dao-studio"
- data-gazette-destination-content="content:dao-studio-yojnai"
-
-
- data-gazette-destination-theme="theme:chassis"
- 
-
-
-
-
-
-
-
->YojnAI</a></li></ul></dd></div>
-  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2024-05-06">6 May 2024</time></dd></div>
-  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
-</dl>
-
-
-
       
-
-
+      <details class="reading-notes" id="article-notes">
+        <summary>Notes</summary>
+        <div class="reading-notes__body"><h2 id="gazette-notes-what-should-survive-a-change">What should survive a change?</h2>
+<p>A purchase is waiting for payment terms. While extraction is running, the customer supplies a date and a reviewer changes which agreement applies. The earlier extraction then returns. Its result can be faithfully read and no longer belong in the current draft. The event names below are made up for this example. They show which work can carry forward.</p>
+<section class="reading-comparison" aria-label="Events, operation revisions and the work they preserve"><div data-gazette-table>
+<table>
+<thead>
+<tr>
+<th>Event</th>
+<th>Operation state</th>
+<th>Treatment of the work</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Start extraction from agreement A</td>
+<td>Revision 1; payment terms unresolved</td>
+<td>Send request X carrying agreement A's identity and revision</td>
+</tr>
+<tr>
+<td>Customer supplies the delivery date</td>
+<td>Revision 2; date available</td>
+<td>Retain the address and supplier; the draft still needs terms</td>
+</tr>
+<tr>
+<td>Reviewer identifies agreement B as the applicable source</td>
+<td>Revision 3; terms from A no longer usable</td>
+<td>Request terms from B; invalidate draft work depending on A</td>
+</tr>
+<tr>
+<td>Request X returns terms from A</td>
+<td>Revision 3 remains current</td>
+<td>Retain the response as the result of X; do not install it as the current terms</td>
+</tr>
+<tr>
+<td>Extraction from B completes and passes the relevant checks</td>
+<td>Revision 4; current terms available</td>
+<td>Assemble a new draft using B's terms and the retained date and address</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<p>The source change is important here. The two extractions might return the same words, yet only one answers the request under the selected agreement. Comparing values alone would miss the changed basis. Conversely, incrementing a revision need not invalidate everything: the date supplied by the customer still belongs to this purchase, and the unchanged address did not depend on the agreement. Dependencies decide what survives, and a global revision only helps identify the request.</p>
+<p>Accepting a result and retaining a result are also different operations. Keeping X in the execution record makes the late response explainable. Making it current would undo the reviewer's source correction. A handler can record the response, compare its request and source against the active branch, and leave it out of the draft while continuing to wait for B. That is more useful than silently discarding it or letting the latest arrival win.</p>
+<p>There is a second check at assembly. Suppose the response from B was accepted, but a new source correction arrived before the draft was committed. The assembly needs to check that its selected dependencies still match the current purchase. Otherwise it can publish a draft that agrees with itself but is built from a revision the application has already moved past. Checking the revision at that boundary, then reconsidering the changed branch, tells the application what to do with the concurrent update.</p>
+<p>None of the five events places the order. If a later operation does that, its execution record needs an identity separate from the draft's revision. Losing the reply from an order service creates an uncertainty about an effect, not an invitation to assemble and send the draft again. Recovery first has to establish what that service recorded under the original action. Keeping the extraction already done, accepting a corrected draft and finding out what the order service recorded are three different jobs.</p>
+</div>
+      </details>
       
-
-
-
-<details class="reading-keywords"><summary><span>Keywords</span> <span>5</span></summary><ul>
-
-<li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=agent%20composition" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:dao-studio"
- data-gazette-destination-content="content:dao-studio-search"
-
-
- data-gazette-destination-theme="theme:chassis"
- 
-
-
-
-
-
-
-
->agent composition</a></li>
-
-<li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=checked%20playbooks" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:dao-studio"
- data-gazette-destination-content="content:dao-studio-search"
-
-
- data-gazette-destination-theme="theme:chassis"
- 
-
-
-
-
-
-
-
->checked playbooks</a></li>
-
-<li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=intermediate%20state" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:dao-studio"
- data-gazette-destination-content="content:dao-studio-search"
-
-
- data-gazette-destination-theme="theme:chassis"
- 
-
-
-
-
-
-
-
->intermediate state</a></li>
-
-<li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=agent%20callbacks" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:dao-studio"
- data-gazette-destination-content="content:dao-studio-search"
-
-
- data-gazette-destination-theme="theme:chassis"
- 
-
-
-
-
-
-
-
->agent callbacks</a></li>
-
-<li><a href="https:&#x2F;&#x2F;daostudio.in&#x2F;search&#x2F;?keyword=application%20versions" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:dao-studio"
- data-gazette-destination-content="content:dao-studio-search"
-
-
- data-gazette-destination-theme="theme:chassis"
- 
-
-
-
-
-
-
-
->application versions</a></li>
-
-</ul></details>
-
-
-
-      </div>
-      
+    </aside>
+    
+    
+    
+    </div>
+    </article>
+    
 
 
 
@@ -1469,8 +1565,8 @@
 
 <div class="reading-resources">
 
-<h2>Continue exploring</h2>
-<nav class="reading-related discovery-explorer" aria-label="Continue exploring" data-discovery-origin="An agent, a playbook and an application" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
+<h2 id="base:related-heading">Continue exploring</h2>
+<nav class="reading-related discovery-explorer" aria-labelledby="base:related-heading" data-discovery-origin="An agent, a playbook and an application" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
   <ul>
   
     <li class="reading-card card-surface">
@@ -1608,80 +1704,7 @@
 </div>
 
 
-      </aside>
-      
     </div>
-    
-
-
-
-
-    
-
-    
-    
-    
-    
-      
-    
-    <aside class="reading-apparatus">
-      
-      
-      <details class="reading-notes" id="article-notes">
-        <summary>Notes</summary>
-        <div class="reading-notes__body"><h2 id="gazette-notes-what-should-survive-a-change">What should survive a change?</h2>
-<p>A purchase is waiting for payment terms. While extraction is running, the customer supplies a date and a reviewer changes which agreement applies. The earlier extraction then returns. Its result can be faithfully read and no longer belong in the current draft. The event names below are made up for this example. They show which work can carry forward.</p>
-<section class="reading-comparison" aria-label="Events, operation revisions and the work they preserve"><div data-gazette-table>
-<table>
-<thead>
-<tr>
-<th>Event</th>
-<th>Operation state</th>
-<th>Treatment of the work</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Start extraction from agreement A</td>
-<td>Revision 1; payment terms unresolved</td>
-<td>Send request X carrying agreement A's identity and revision</td>
-</tr>
-<tr>
-<td>Customer supplies the delivery date</td>
-<td>Revision 2; date available</td>
-<td>Retain the address and supplier; the draft still needs terms</td>
-</tr>
-<tr>
-<td>Reviewer identifies agreement B as the applicable source</td>
-<td>Revision 3; terms from A no longer usable</td>
-<td>Request terms from B; invalidate draft work depending on A</td>
-</tr>
-<tr>
-<td>Request X returns terms from A</td>
-<td>Revision 3 remains current</td>
-<td>Retain the response as the result of X; do not install it as the current terms</td>
-</tr>
-<tr>
-<td>Extraction from B completes and passes the relevant checks</td>
-<td>Revision 4; current terms available</td>
-<td>Assemble a new draft using B's terms and the retained date and address</td>
-</tr>
-</tbody>
-</table>
-</div>
-</section>
-<p>The source change is important here. The two extractions might return the same words, yet only one answers the request under the selected agreement. Comparing values alone would miss the changed basis. Conversely, incrementing a revision need not invalidate everything: the date supplied by the customer still belongs to this purchase, and the unchanged address did not depend on the agreement. Dependencies decide what survives, and a global revision only helps identify the request.</p>
-<p>Accepting a result and retaining a result are also different operations. Keeping X in the execution record makes the late response explainable. Making it current would undo the reviewer's source correction. A handler can record the response, compare its request and source against the active branch, and leave it out of the draft while continuing to wait for B. That is more useful than silently discarding it or letting the latest arrival win.</p>
-<p>There is a second check at assembly. Suppose the response from B was accepted, but a new source correction arrived before the draft was committed. The assembly needs to check that its selected dependencies still match the current purchase. Otherwise it can publish a draft that agrees with itself but is built from a revision the application has already moved past. Checking the revision at that boundary, then reconsidering the changed branch, tells the application what to do with the concurrent update.</p>
-<p>None of the five events places the order. If a later operation does that, its execution record needs an identity separate from the draft's revision. Losing the reply from an order service creates an uncertainty about an effect, not an invitation to assemble and send the draft again. Recovery first has to establish what that service recorded under the original action. Keeping the extraction already done, accepting a corrected draft and finding out what the order service recorded are three different jobs.</p>
-</div>
-      </details>
-      
-    </aside>
-    
-    
-    
-    </article>
     
     
     
@@ -1690,10 +1713,10 @@
 
 
 <div class="services-closing">
-<section class="focus-reveal focus-reveal--centred" data-focus-reveal data-focus-mode="once">
+<section class="focus-reveal focus-reveal--centred" aria-labelledby="base:services-heading" data-focus-reveal data-focus-mode="once">
 <div class="services-invitation focus-reveal__content">
-  <h2>Engage our services</h2>
-  <a class="control control--primary" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
+  <h2 id="base:services-heading">Engage our services</h2>
+  <a class="control control--primary" id="base:services-action" aria-labelledby="base:services-action base:services-heading" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
 
 
   
@@ -1908,6 +1931,8 @@
         
           
             
+          
+        
           
         
           

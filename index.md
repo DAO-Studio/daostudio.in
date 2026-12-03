@@ -30,46 +30,4 @@ Connect models, tools and your organisation’s knowledge in AI applications you
 
 A protocol design for finding and reusing AI capabilities with their context and conditions understood; no marketplace runs.
 
-<a id="questions-about-the-products"></a>
-
-## Questions about the products
-
-**How can we discuss a product or purchase?**
-
-DAO Studio’s products are paused and remain available through [RawThoughts consulting](https://rawthoughts.in/services/) (on RawThoughts). Bring your requirements to discuss purchase, delivery scope and licensing with RTEPL.
-
-**How do the three products differ?**
-
-YOJN Care connects the people and evidence needed for a continuing response. YojnAI gives teams a composition they can inspect and improve. DAOnet carries reusable capability across applications. Each solves a different coordination problem; they need not be adopted as one platform.
-
-**Where can I read more about the work?**
-
-The [inquiries](https://daostudio.in/collections/) develop incident coordination, application composition and reuse. [About DAO Studio](https://daostudio.in/about/) connects those questions to the studio’s purpose and people, and says how to reach the products through consulting.
-
-## Further questions
-
-<a id="from-a-conversation-to-useful-work"></a>
-
-### From a conversation to useful work
-
-An answer is one part of an AI application. The records it uses, the work it carries out and the way a team can inspect and improve it determine whether it becomes useful in everyday operation.
-
-[Explore application composition](https://daostudio.in/collections/composing-ai-work/)
-
-<a id="capability-beyond-one-application"></a>
-
-### Capability beyond one application
-
-Reusing another team’s AI work means understanding its context, dependencies and conditions of use. Follow the protocols and continuing relationships that let useful capability travel between applications.
-
-[Explore protocols and reuse](https://daostudio.in/collections/protocols-and-reuse/)
-
-<a id="people-around-a-response"></a>
-
-### People around a response
-
-A detection becomes useful when the evidence, the reviewer and the next responder stay connected. Follow how a response is carried from request to action.
-
-[Explore coordinating emergencies](https://daostudio.in/collections/coordinating-emergencies/)
-
- 
+<section class="inquiry-section"><section class="faq" itemscope="" itemtype="https://schema.org/FAQPage"><h2 id="questions-about-the-products">Questions about the products</h2>&#10;<details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question">&#10;<summary itemprop="name"><h3>How can we discuss a product or purchase?</h3></summary>&#10;<div class="faq-item__answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><div class="prose-flow" itemprop="text"><p>DAO Studio’s products are paused and remain available through <a href="https://rawthoughts.in/services/" data-gazette-link="content:dao-studio-home#link-9" data-gazette-destination-kind="cross-site" data-gazette-destination-content="content:rawthoughts-services" data-gazette-destination-site="site:rawthoughts" data-gazette-destination-site-name="RawThoughts" data-gazette-destination-theme="theme:carrier">RawThoughts consulting</a>. Bring your requirements to discuss purchase, delivery scope and licensing with RTEPL.</p>&#10;</div></div>&#10;</details>&#10;<details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question">&#10;<summary itemprop="name"><h3>How do the three products differ?</h3></summary>&#10;<div class="faq-item__answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><div class="prose-flow" itemprop="text"><p>YOJN Care connects the people and evidence needed for a continuing response. YojnAI gives teams a composition they can inspect and improve. DAOnet carries reusable capability across applications. Each solves a different coordination problem; they need not be adopted as one platform.</p>&#10;</div></div>&#10;</details>&#10;<details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question">&#10;<summary itemprop="name"><h3>Where can I read more about the work?</h3></summary>&#10;<div class="faq-item__answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><div class="prose-flow" itemprop="text"><p>The <a href="https://daostudio.in/collections/" data-gazette-link="content:dao-studio-home#link-10" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-collections" data-gazette-destination-site="site:dao-studio" data-gazette-destination-theme="theme:chassis">inquiries</a> develop incident coordination, application composition and reuse. <a href="https://daostudio.in/about/" data-gazette-link="content:dao-studio-home#link-11" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:dao-studio-about" data-gazette-destination-site="site:dao-studio" data-gazette-destination-theme="theme:chassis">About DAO Studio</a> connects those questions to the studio’s purpose and people, and says how to reach the products through consulting.</p>&#10;</div></div>&#10;</details>&#10;</section>&#10;&#10;&#10;<section data-autoplay="false" data-wheel="false" data-deck-field="container" class="quote-deck quote-deck--destination" data-content-deck="" aria-label="Further questions">&#10;  <header class="quote-deck__header"><h2>Further questions</h2></header>&#10;  <div class="quote-deck__stage"><article class="quote-deck__card destination prose-flow card-surface card-surface--moving"><h3 id="from-a-conversation-to-useful-work">From a conversation to useful work</h3>&#10;<p>An answer is one part of an AI application. The records it uses, the work it carries out and the way a team can inspect and improve it determine whether it becomes useful in everyday operation.</p>&#10;&#10;&#10;<div class="primary-action">&#10;&#10;  <p><a href="https://daostudio.in/collections/composing-ai-work/" data-gazette-link="content:dao-studio-home#link-12" data-gazette-destination-kind="internal-native" data-gazette-destination-content="collection:dao-studio-composing-ai-work" data-gazette-destination-site="site:dao-studio" data-gazette-destination-theme="theme:chassis">Explore application composition</a></p>&#10;&#10;&#10;</div>&#10;</article>&#10;<article class="quote-deck__card destination prose-flow card-surface card-surface--moving"><h3 id="capability-beyond-one-application">Capability beyond one application</h3>&#10;<p>Reusing another team’s AI work means understanding its context, dependencies and conditions of use. Follow the protocols and continuing relationships that let useful capability travel between applications.</p>&#10;&#10;&#10;<div class="primary-action">&#10;&#10;  <p><a href="https://daostudio.in/collections/protocols-and-reuse/" data-gazette-link="content:dao-studio-home#link-13" data-gazette-destination-kind="internal-native" data-gazette-destination-content="collection:dao-studio-protocols-and-reuse" data-gazette-destination-site="site:dao-studio" data-gazette-destination-theme="theme:chassis">Explore protocols and reuse</a></p>&#10;&#10;&#10;</div>&#10;</article>&#10;<article class="quote-deck__card destination prose-flow card-surface card-surface--moving"><h3 id="people-around-a-response">People around a response</h3>&#10;<p>A detection becomes useful when the evidence, the reviewer and the next responder stay connected. Follow how a response is carried from request to action.</p>&#10;&#10;&#10;<div class="primary-action">&#10;&#10;  <p><a href="https://daostudio.in/collections/coordinating-emergencies/" data-gazette-link="content:dao-studio-home#link-14" data-gazette-destination-kind="internal-native" data-gazette-destination-content="collection:dao-studio-coordinating-emergencies" data-gazette-destination-site="site:dao-studio" data-gazette-destination-theme="theme:chassis">Explore coordinating emergencies</a></p>&#10;&#10;&#10;</div>&#10;</article>&#10;</div>&#10;  &#10;  &#10;  &#10;<nav class="carousel-controls quote-deck__controls" aria-label="Further questions" hidden="">&#10;  <div class="carousel-controls__arrows quote-deck__arrows">&#10;    <button class="control control--navigation" type="button" data-quote-previous="" aria-label="Previous item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6m5-6-6 6 6 6"></path></svg></button>&#10;    <button class="control control--navigation" type="button" data-quote-next="" aria-label="Next item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6"></path></svg></button>&#10;  </div>&#10;  &#10;  <output class="carousel-controls__position quote-deck__position" aria-live="polite" aria-atomic="true"></output>&#10;</nav>&#10;&#10;</section>&#10;&#10;</section>

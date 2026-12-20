@@ -18,7 +18,7 @@ The installation answers only part of those questions. It can keep retrieval clo
 
 ## A local model is one part of the system
 
-In YojnAI’s pilots in investment banking, operations and the CFO office, I adapted a 4-bit Mistral 7B model through reinforcement learning from human feedback: MMLU comparable to GPT-3.5, BigBench above 70%, and self-hosting at about $1.75 an hour. Those are the results I reported at the time. The hourly figure is not the cost of delivering and supporting the whole application.
+YojnAI reached pilots in investment banking, operations and the CFO office. For the investment banking pilot, I fine-tuned Mistral 7B on expert-reviewed financial data and hosted the four-bit model myself. At the time I reported MMLU comparable to GPT-3.5, BigBench above 70% and a hosting cost of about $1.75 an hour. That hourly figure covered hosting the model. Delivering the application and supporting the people using it involved further work.
 
 The February 2024 operating design made the split explicit. The customer’s infrastructure held the application, integration, model instances and trace, user and document databases. YOJN hosted gateways, microservices and stores for configuration, feedback and metrics. Installing the model beside the customer’s documents therefore left other parts of the operation crossing that boundary. A self-hosted model and a wholly local service were different arrangements in our own design.
 

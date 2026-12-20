@@ -4,7 +4,7 @@ Title: From composition to a deliberate change
 
 A purchasing assistant has extracted an agreement's payment terms and is waiting for a delivery date. Someone can supply the date, and a reviewer can check the terms, before the rest of the work continues. [YojnAI's](https://daostudio.in/yojnai/) composition model gives that contribution a place: an intermediate result, a check and an application that can resume when the missing context arrives. The [guide to the purchase request](https://daostudio.in/yojnai/compose-inspect-and-improve/) sets out the example; the first article here develops it.
 
-Suppose the completed report is still wrong, because the reviewer disputes a payment term. The composition identifies work we can investigate; its execution record helps follow what happened. A faulty extraction, a bad lookup and a correction lost later point towards different remedies. The investigation can now choose a part to change rather than begin again from the final answer.
+The reviewer disputes the payment term. Did the assistant misread the agreement, look up the wrong supplier or lose a correction along the way? The record of the run gives the team somewhere to start.
 
 The remedy encounters the rest of the application. A changed lookup may solve this case while confusing another supplier. The team needs to try the changed version on both cases, see which part improved and decide whether the trade-off fits the operation. The next version then carries a particular choice: a changed source-selection rule, for example, with evidence for retaining it. The purchase gives somebody a place to contribute; investigating that contribution gives the application a way to improve beyond this one purchase.
 

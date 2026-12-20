@@ -48,7 +48,7 @@ For the shop example, the difference looks like this:
 | Monitoring operator | Taken on the review and called the owner | Still waiting for the owner's answer |
 | Response participant | No acceptance recorded | Nobody yet confirmed to take the next action |
 
-A useful handoff says which commitment someone has made. “Seen” cannot do the work of “I will continue from here.” Nor can a list of nearby contacts establish that any of them is available.
+“Seen” tells us someone opened the message. Who said “I’ll take it from here”? Which of the nearby contacts is free to help?
 
 <a id="time-changes-the-problem-but-a-timer-does-not-solve-it"></a>
 
@@ -68,13 +68,13 @@ Suppose the operator has judged the scene suspicious. Another frame may show the
 
 That leaves two separate choices: whether to keep the observation, and whether to ask for attention again. Silence alone tells the next operator neither. The camera might still be recording while repeated alerts are suppressed. Another person might have taken over the watch. Or the connection might have failed.
 
-Care's crime-classification rule illustrates the distinction: later notifications could keep joining the incident while further processing was suppressed for two hours. Suspicion had no equivalent cooldown because it could develop into crime. These choices make sense only if the person watching can tell which rule applies. A quiet screen must not look like evidence that the shop is safe.
+In Care’s design, once a reviewer marked an incident as a crime, new notifications joined the incident and further processing stopped for two hours. A suspicion could develop into a crime, so that category had no cooldown. A reviewer looking at a quiet screen needs to know when the two-hour rule is in effect.
 
 <a id="the-outcome-can-exceed-the-application-s-account"></a>
 
 ## The outcome can exceed the application's account
 
-The owner might call the police directly. A responder might arrive without updating the interface. An absent update then means the application does not know, rather than that nothing happened. The reverse error is just as consequential: a recorded request does not establish arrival or resolution. An [unanswered question](https://daostudio.in/collections/coordinating-emergencies/the-cases-that-are-still-waiting/) needs to remain available for someone to pursue.
+The owner might call the police directly. A responder might arrive before anybody updates the application. A screen showing only the request leaves us with [an unanswered question](https://daostudio.in/collections/coordinating-emergencies/the-cases-that-are-still-waiting/). Has anybody reached the shop?
 
 Return to the shop at the change of shift. The incoming operator has two views, knows why the owner was called and can see that an answer is still due. They know who has offered to help and what remains unassigned. That is something they can continue. Without it, the system may keep delivering every alert correctly while everyone waits for somebody else.
 

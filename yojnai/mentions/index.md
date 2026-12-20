@@ -12,7 +12,7 @@ Page 1 of 1
 - [Turning service work into reusable capability](https://daostudio.in/blog/turning-service-work-into-reusable-capability/)
 - [AI 101](https://rawthoughts.in/blog/ai-101/)
 - [Some things never change. It’s time they do…](https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/)
-- [Follow the data, not the deployment label](https://daostudio.in/blog/follow-the-data/)
+- [Follow the data](https://daostudio.in/blog/follow-the-data/)
 - [From feedback to a version worth using](https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/from-feedback-to-a-version-worth-using/)
 - [Reading the work behind an answer](https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/reading-the-work-behind-an-answer/)
 - [An agent, a playbook and an application](https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/agent-playbook-and-application/)

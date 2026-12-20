@@ -19,7 +19,7 @@
 
 - [DAOnet](https://daostudio.in/daonet/index.md): DAOnet is DAO Studio’s protocol design for building on another team’s AI capability with its context, version and agreed use understood across applications; no marketplace runs. ([HTML](https://daostudio.in/daonet/))
 
-- [YOJN Care](https://daostudio.in/yojn-care/index.md): YOJN Care is DAO Studio’s paused emergency-response product, designed to connect personal requests, camera evidence and human review. It is not a live service. ([HTML](https://daostudio.in/yojn-care/))
+- [YOJN Care](https://daostudio.in/yojn-care/index.md): YOJN Care is DAO Studio’s paused emergency-response product for connecting personal requests, camera evidence and human review. ([HTML](https://daostudio.in/yojn-care/))
 
 - [YojnAI](https://daostudio.in/yojnai/index.md): YojnAI is DAO Studio’s paused product for composing AI applications that people can inspect, guide and improve, connecting models and tools to real organisational work. ([HTML](https://daostudio.in/yojnai/))
 

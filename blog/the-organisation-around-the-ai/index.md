@@ -10,7 +10,7 @@ Author: Harsh Joshi
 
 A business can be enthusiastic about AI and still have no settled task for it. “Help us answer customers” sounds specific until a customer asks for a promise the business has never defined. The software needs information, but the missing thing may be an agreement among the people who will use it. A model can make that absence visible. It cannot decide on the business's behalf what the agreement ought to be.
 
-DAO Studio's ambition to make intelligence more accessible included small businesses whose knowledge did not necessarily live in a tidy system. A shopkeeper might hold the important distinctions in conversation, memory and practice. Making that knowledge usable by an application is partly a technical task and partly a relationship with the people who know why the work happens as it does. A simpler interface should bring them closer to that work, with assisted setup, a place to supply context and a correction that reaches the application. Making AI accessible included giving those people a practical contribution, rather than asking them to become software specialists first.
+At DAO Studio we wanted a shopkeeper to be able to teach an application the things they’d tell a new employee. Some of that knowledge is in the books. A good deal of it comes out in conversation, usually the first time the employee gets something wrong. How easy would it be for the shopkeeper to correct the application?
 
 The studio’s early work considered small businesses and women in tier-2 and tier-3 India, and that context mattered to the ambition. An application designed around a dedicated administrator can ask a small business to create a job it cannot sustain. The person updating a service rule may also be serving customers and arranging tomorrow's work. A first application has to fit that day. Assisted setup, familiar examples and a short correction path may matter more than exposing every configurable feature on the first screen.
 
@@ -24,11 +24,11 @@ Imagine a repair shop that wants an assistant to answer messages and arrange app
 
 An assistant could retrieve the address successfully and still make the appointment worse by giving a firm answer where the shop needs an inspection. It could also refuse every useful question, leaving the staff to repeat the whole conversation. The boundary lies in the work itself: which information can be collected, which statements can be supported now and which decisions become possible only after someone examines the appliance. The business needs a way for the conversation to reach that next stage without losing what has already been learned.
 
-Well before it has a process manual for everything, the shop can start with intake: collect the details a technician needs and prepare a concise request for confirmation. That narrow task reveals what is missing in actual use. Staff may discover that they repeatedly need a photograph of a label, that two service areas have different travel arrangements or that the same word means different faults to different customers. Each discovery can refine the intake rather than turn into another ad hoc correction after a promise has already been sent.
+Start with the details a technician needs before confirming a visit. After a few calls it may turn out that a photograph of the label saves everyone a trip, that two service areas have different travel arrangements or that two customers use the same word for different faults. What should the shop ask the next caller?
 
 **Tip**
 
-**Try the handoff with people first.** Before handing intake to an assistant, the shop can try the sequence with its own staff. The person taking the request collects the appliance model, fault description and address, asks for a label photograph when the model is unclear, then passes that account to the person arranging the visit. The technician can reserve the diagnosis for inspection without making the initial conversation useless. A completed intake is something the next person can continue from, not merely a conversation that has ended.
+**Try the handoff with people first.** Have one person take the appliance model, fault description and address, asking for a photograph if the model is unclear. Pass the request to whoever arranges the visit. Can they book it without calling the customer back? The technician can diagnose the fault on site.
 
 Willingness to try a tool is different from having the surrounding work ready for it. Readiness belongs to the task and the people carrying it. A business may be ready for assisted intake while remaining unready for automated diagnosis or price commitments. Labelling the whole organisation mature or immature obscures the starting point.
 
@@ -36,23 +36,23 @@ Willingness to try a tool is different from having the surrounding work ready fo
 
 ## The knowledge needs a continuing home
 
-The shop's opening information can come from records, staff conversations and examples of past work. Those sources serve different purposes. A completed invoice can show what happened in one case without becoming the price rule for every future case. A technician's explanation can reveal an important exception without necessarily being the shop's agreed policy. The application needs the distinctions that let it use the information appropriately, not simply a larger pile of text.
+An invoice tells you what the shop charged one customer. A technician may remember why they made an exception. Which price should the assistant quote the next caller? Somebody at the shop has to decide when that exception applies.
 
-Once that information is usable, somebody still has to keep it current. Service areas change. Staff availability changes. A supplier stops carrying a part. A correction in one conversation needs to reach the applicable knowledge or procedure if it is to help the next customer. Otherwise the assistant can sound increasingly experienced while repeating an obsolete promise. Maintenance is part of making the capability accessible: the people closest to the work need a practical way to notice and repair a mismatch.
+Then a technician takes the day off, a supplier stops carrying a part or the shop starts covering another neighbourhood. The person who finds out needs a way to change what the assistant tells the next caller.
 
 Suppose the label photograph repeatedly arrives after the technician has already called the customer back. Staff can change the intake to request it earlier for the affected appliance types. Trying the revised sequence shows whether the extra request saves a call or simply adds friction for customers whose model was already clear. When an assistant takes over that step, the changed rule, its examples and the way staff correct a bad request need to travel together. The improvement to look for is that the next person has less to piece together at the handoff; a count of automatically answered messages measures something else.
 
-This maintenance has an organisational shape: who knows the rule, who can change it and who notices when the application stops matching the work? The voluntary 2023 [NIST AI Risk Management Framework 1.0](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/) treats defined tasks, roles and ongoing monitoring as part of understanding AI use. In the shop, those questions are ordinary operating questions. A good model evaluation cannot tell us whether a changed service area will reach the assistant before the next booking.
+The voluntary 2023 [NIST AI Risk Management Framework 1.0](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/) asks organisations to define the task, assign responsibility and monitor what happens in use. At the shop that comes down to a question. If the service area changes today, who makes sure the assistant knows before it books tomorrow’s visits?
 
 <a id="learning-to-use-the-capability"></a>
 
 ## Learning to use the capability
 
-There is a distribution problem here as well as an interface problem. The people who could benefit may not be looking for an agent platform. They may be looking for fewer unanswered enquiries or less time spent assembling the same information. A demonstration needs to meet that recognised problem, with somebody able to help translate the local practice into the application. The investment is wasted if every improvement still has to pass through that specialist forever.
+How would the shopkeeper find us? They’re looking for a way to answer more enquiries or spend less time chasing appliance model numbers. Show them what happens to a call they’d otherwise have missed.
 
-A configured application and a self-service product make different demands on their users. In the first arrangement, a delivery team can help translate the business's practice into the system and carry some of the setup work. In the second, the product needs to make more of that translation possible without the team standing beside it. Hiding configuration fields does not remove the decisions behind them; it changes how those decisions have to be explained and supported.
+When we set an application up for a customer, we can sit down with them and work out which visits the shop can take. In a self-service product the shopkeeper has to be able to make that decision on their own and change it the next time a technician moves.
 
-This is where community and learning come in. People need examples that help them recognise a suitable task, understand a result and correct the knowledge the application relies on. They also need to be able to stop a poorly fitted use without feeling that they have failed to be modern. The aim is a capability they can own in practice, not a permanent dependence on a specialist who alone understands what the system is doing.
+It helps to see how another shop handled the same problem. That’s one reason I wanted a community around the work. People can learn from each other what to try, what to correct and when to give up on an idea that’s making a perfectly ordinary job harder.
 
 The measures should follow that aim. A hundred conversations may be valuable or may be a hundred unfinished requests. The shop can examine whether intake arrives complete, how much correction the staff must do, whether customers receive supportable commitments and whether the resulting appointment can actually proceed. These observations make the trial useful even if the conclusion is to narrow the task, change the process or leave a particular judgment with the technician.
 

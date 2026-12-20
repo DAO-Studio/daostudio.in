@@ -16,7 +16,7 @@ Fast-forward twenty-five years. Each family member can watch the show they want,
 
 TV didn't go away. It just became YouTube. Radio became Spotify. We stopped flipping horizontally through pages about celebrities and started scrolling vertically through the carefully presented lives of our own friends and family. Yes, Instagram. The change reaches our habits and our thinking. Twenty-five years of technological evolution brought societal evolution with it. Now we have iPad babies, and children whose social accounts exist before they are born. You get the gist.
 
-This is not merely the journey from Pentium to the *M4 Singularity Blaster Pro Max*. Nor is it only the journey from a computer in a garage to Google. It is the journey from the horizontal flip to the vertical scroll: different ways of finding something, paying attention to it and participating in it.
+We went from the Pentium to the *M4 Singularity Blaster Pro Max*, from a computer in a garage to Google. I’m rather more interested in how we went from the horizontal flip to the vertical scroll. What did that do to the way we find something, pay attention to it and participate in it?
 
 Television ratings acquired neighbours in engagement and reach. Those metrics helped organise targeted advertising around attention. A new interface became part of a different economy. That is the level at which I want to look at AI's future in business.
 
@@ -34,7 +34,7 @@ This is the front desk your customers encounter. The rest of the business works 
 
 Distribution could change with it. We reached services through browsers, then app stores. I imagined mobile operating systems becoming large voice-assistant platforms, with apps turning into capabilities those assistants could discover and invoke. Your front desk would be distributed as one of those capabilities. Or something to that effect. I do not have a crystal ball, and my psychic powers were never strong enough to resolve the details.
 
-Distribution and retention are two of a business's enduring problems. Getting into a new distribution channel early could matter, although it would leave businesses with new questions about who controls access to their customers. Retention is where the front desk becomes particularly interesting: it can carry the continuing relationship, rather than just help somebody find the entrance.
+Getting in early on a new distribution channel has its advantages. Who gets to decide whether you can reach that customer a second time? That’s where the front desk gets interesting. It can pick up the conversation where you left off.
 
 <a id="size-matters-how-you-use-it-matters-more"></a>
 
@@ -72,11 +72,11 @@ You do not hand out bonuses without looking at the work. Nor do you fire the peo
 
 The AI front desk needs an equivalent route for examining its work. This is partly an explainability problem. The bigger practical problem is explaining it to the person in the organisation who understands front-desk operations. You would not ask the sales team to become the engineering team before they could tell you that a customer received the wrong promise.
 
-It's not just a tech problem, it's an HR problem. A trace can help an engineer find a failing step. The operator needs to recognise the business meaning: which policy supports the answer, what confused the system and where their correction belongs. A large log is not automatically that explanation. Nor is a model's fluent account of its own reasoning a verified report of what caused the answer.
+It’s an HR problem too. An engineer can follow a trace to the step that failed. The person who made the promise needs to see which policy the front desk picked up, what confused it and where to make a correction. Ask the model why it did it and you’ve got one more answer to check.
 
 The delivery example gives the operator a useful question. Did the system use an old address, misunderstand “last time” or promise something the carrier could not do? Those failures call for different improvements. The correction might change a source, add a check or preserve an unresolved carrier response. It need not begin with retraining the entire model.
 
-The ambition was to isolate what was confusing the front desk, reinforce useful behaviour and correct the failure without losing your hair or waiting for hell to freeze over. That also gives a better answer to “What exactly do we want to control?” [Following a disputed answer through its work](https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/reading-the-work-behind-an-answer/) makes the distinction concrete; [choosing an improved version](https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/from-feedback-to-a-version-worth-using/) gives the correction somewhere to go.
+What exactly do I want to control? I’d like to [follow that disputed answer](https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/reading-the-work-behind-an-answer/) back to whatever confused the front desk, reinforce what it got right and [choose a version that fixes the mistake](https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/from-feedback-to-a-version-worth-using/), preferably without losing my hair or waiting for hell to freeze over.
 
 <a id="the-8086-era-waiting-for-the-pentiums"></a>
 
@@ -90,7 +90,7 @@ My 2024 illustration was deliberately large: a thousandfold efficiency improveme
 
 **The illustration's assumption.** Cost scales directly with model size in this calculation. Actual training and serving costs depend on much more than parameter count.
 
-I expected larger models to bring stronger reasoning and other useful capabilities. Scaling research supplied reasons to take increases in model size, data and compute seriously, but it did not promise that every desired capability would appear at a particular size. It also made clear that the allocation among those inputs matters.<sup><a id="fnref-note-7363616c696e67"></a>[1](#fn-note-7363616c696e67)</sup> Bigger and more efficient need not be opposing directions; neither makes control and explanation optional.
+I expected larger models to get better at reasoning. How much bigger? That rather depends on how much data and compute you give them, and how you divide the budget among the three.<sup><a id="fnref-note-7363616c696e67"></a>[1](#fn-note-7363616c696e67)</sup> You can build a bigger model and still be more efficient about training it.
 
 That capability gain would become useful to businesses **if** controllability and transparency improved alongside it. Otherwise we would have a more capable front desk whose work we still could not reliably supervise.
 
@@ -116,9 +116,9 @@ That is how the front desk can go from a retention engine to your growth engine.
 
 Believe it or not, compliance is a bitch. Making the interface pleasant does not make the contracts go away.
 
-A business still needs to know which information may be used, what the service is permitted to promise, who can act for the customer and what the parties have actually agreed. Installing the model on a customer's infrastructure does not answer all of those questions. [The data path](https://daostudio.in/blog/follow-the-data/) may still involve hosted gateways, diagnostic records and feedback elsewhere.
+Say the customer agrees to a change in the delivery address. Who can authorise the change? What can the front desk promise on the carrier’s behalf? And who gave us permission to use that conversation for anything else?
 
-These arrangements shape the product. A customer can ask for a delivery change without having granted permission to use the conversation for an unrelated purpose. A technically possible action can still sit outside the service the company agreed to provide. The front desk has to work within those relationships, rather than leave someone to discover them after it has made the promise.
+Even if the model runs on the customer’s machine, [follow the data](https://daostudio.in/blog/follow-the-data/) through the gateway, the diagnostic record and the feedback form. Where did that address end up?
 
 <a id="the-confidence-to-put-it-in-front"></a>
 

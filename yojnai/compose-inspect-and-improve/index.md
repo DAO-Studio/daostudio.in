@@ -20,7 +20,7 @@ YojnAI is paused as a product. Delivery and integration remain available through
 
 An **agent** combines models and tools for one contribution, such as retrieving the agreement or extracting its payment terms. A **playbook** arranges agents and checks into a workflow: retrieve the agreement, extract the terms, check that each term has a source, then prepare the draft once the missing date arrives.
 
-An **application configuration** connects that playbook to the customer's actual agreements, services and permitted access. A reviewer's knowledge can become a check where it is needed, rather than another instruction added to one large prompt. Configuring these apps, checks, tools, agents and models is the **Create** part of YojnAI.
+An **application configuration** connects that playbook to the customer’s agreements, services and access rules. Put a reviewer’s check at the step where they would use it. Setting up the application, checks, tools, agents and models is the **Create** part of YojnAI.
 
 A financial calculation needs the same care: named inputs, operations and conditional branches keep the chosen periods and definitions visible. The [composition account](https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/agent-playbook-and-application/) follows those choices.
 
@@ -30,7 +30,7 @@ A financial calculation needs the same care: named inputs, operations and condit
 
 An application that receives only a finished answer has little opportunity to contribute while the work is running. Agent-level callbacks and saved intermediate state give another person or component a place to inspect a result, supply missing context and continue.
 
-In the purchase example, a reviewer could examine the extracted terms while the customer supplied the delivery date. Keeping the completed extraction would avoid running it again just to incorporate that date. The important distinction is between the work already available and the dependency still waiting for an answer.
+The reviewer could check the extracted terms while the customer looked up the delivery date. Once the date arrived, the application could use the terms it had already found.
 
 <a id="add-a-customer-s-date-and-a-reviewer-s-correction-without-redoing-work"></a>
 
@@ -64,7 +64,7 @@ In the **Improve** design, an administrator versions the feedback project and st
 
 In the **Deploy** design, versions, runs and A/B tests connect an application configuration to customer requests. The team could use a correction to prepare and evaluate a candidate version while people continue using the current one. The team then decides whether to switch.
 
-Several versions of one configuration count as one service instance. Changing a model or check does not itself create another instance.
+Several versions of one configuration count as one service instance, even when the team changes a model or a check.
 
 <a id="know-where-the-agreement-and-feedback-go"></a>
 
@@ -74,7 +74,7 @@ The purchasing team also needs to know who may read the agreement and which serv
 
 **Important**
 
-**Map the whole deployment.** YojnAI’s operating design put integrations and databases on the customer’s side and gateways, services and caches on DAO Studio’s side. A customer-side installation tells you where one part runs. Follow requests, traces and feedback to see which parts cross that boundary. [Follow the data, not the deployment label](https://daostudio.in/blog/follow-the-data/) explains the different paths.
+**Follow the correction.** In YojnAI’s design the customer runs the application, integrations, model instances and database of documents, users and traces. YOJN runs the gateway and shared services, stores configuration and metrics and caches feedback. Does a correction include the clause itself or a reference to it? [Follow the data](https://daostudio.in/blog/follow-the-data/) traces both paths.
 
 The people who know the operation remain essential. They can identify an exception, correct a source or explain why a plausible answer is unsuitable. Composition gives that knowledge a useful place: a source, a check, a reviewed interpretation or a changed workflow. [The organisation around the AI](https://daostudio.in/blog/the-organisation-around-the-ai/) explores how those contributions fit the team's work.
 

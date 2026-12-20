@@ -6,7 +6,7 @@ Title: YOJN Care
 
 # YOJN Care
 
-YOJN Care is the [DAO Studio](https://daostudio.in/) product for emergency response, beside [YojnAI](https://daostudio.in/yojnai/) and [DAOnet](https://daostudio.in/daonet/). It connects personal requests, existing cameras and human response for homes, shops and neighbourhoods. The product is paused, and YOJN Care is not a live emergency or dispatch service.
+YOJN Care is [DAO Studio](https://daostudio.in/)’s design for coordinating a response in homes, shops and neighbourhoods. It connects personal requests, existing cameras and human review. The project is paused and cannot dispatch help. Other studio projects include [YojnAI](https://daostudio.in/yojnai/) and [DAOnet](https://daostudio.in/daonet/).
 
 If you need help now, call your local emergency number.
 

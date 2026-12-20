@@ -55,9 +55,9 @@ Both teams also need to examine an attempt and its result. If the connection fai
 
 Reusing the workflow can also help improve it. In the design, a coordinating agent called CEO GPT arranges other agents, which draw on intelligences (the capabilities agents use) and on playbooks from the marketplace. Their traces pass through DAOnet to ExpertGPT, the design’s name for the human-feedback service, which informs the next intelligences and playbooks offered for reuse.
 
-In the invoice example, repeated confusion between a payment term and a delivery date could become a case for review. A reviewer could identify the distinction, help improve the extraction capability or its playbook, and make a revised version available to the next application. The version comparison matters here too: the receiving team compares the revised version with the one it uses before accepting it.
+Say an extractor keeps confusing a payment term with a delivery date. A reviewer could use those invoices to test a change to the extractor or its playbook. Before adopting the new version, the receiving team could run both versions on its own invoices.
 
-The same traces connect use with credit for the contributors, and how credit and payment are calculated is part of the design work. Recording a trace cannot by itself improve a model or determine what somebody is owed; review and evaluation still have work to do.
+A trace could also show whose work the application used. The design still has to settle how to value that contribution and what to pay for it.
 
 <a id="what-a-shared-record-leaves-to-judgment"></a>
 
@@ -65,9 +65,9 @@ The same traces connect use with credit for the contributors, and how credit and
 
 DAOnet’s design includes a ledger and smart-contract layer for shared transactions. Deciding which transactions need the chain and which ones existing infrastructure can handle is still part of the design work.
 
-A [shared record](https://daostudio.in/collections/protocols-and-reuse/a-court-before-the-consequence/when-an-approval-reaches-the-effect/) could identify the version used, the agreed use and the operation attempted. The payment reviewer still needs the extraction result and enough evidence to decide whether to approve it. Recording an approval also does not tell the participants whether a payment succeeded. They need an account of the result as well as the decision.
+A [shared record](https://daostudio.in/collections/protocols-and-reuse/a-court-before-the-consequence/when-an-approval-reaches-the-effect/) could identify the version, the agreed use and the operation attempted. The reviewer needs the extraction and its source to approve the payment. To find out whether the money moved, check the result from the payment service.
 
-The choice of infrastructure follows that coordination problem. A common ledger could help participants compare their accounts of an exchange. It cannot supply a missing delivery date, judge an invoice or make an unsupported extraction reliable.
+Use a common ledger where the participants need to compare their accounts of the exchange. A missing delivery date still needs to come from somebody who knows when the goods arrived.
 
 <a id="reuse-within-one-application-and-across-applications"></a>
 

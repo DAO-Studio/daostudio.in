@@ -1,34 +1,38 @@
-Title: Follow the data, not the deployment label
+Title: Follow the data
 
 [Read HTML](https://daostudio.in/blog/follow-the-data/)
 
 Author: Harsh Joshi
 
-<a id="follow-the-data-not-the-deployment-label"></a>
+<a id="follow-the-data"></a>
 
-# Follow the data, not the deployment label
+# Follow the data
 
-The customer has installed the application on their own machine. They ask it a question about a document stored there, receive an answer and later send a correction. Where did the document go? Where is the correction now? If they stop the application, which parts of that exchange remain elsewhere?
+You’ve installed the application on your machine. The agreement you’re reading is on the same machine. So is the language model. You ask when an invoice is due, get the wrong answer and click “Send feedback”.
 
-The installation answers only part of those questions. It can keep retrieval close to the customer's records while sending prepared context to a provider's gateway, using another organisation's model and retaining a trace in a separate store. Those connections are the service the customer has chosen to depend on. Following them shows what “self-hosted” gives the customer: real control over the local component, and connections that carry their data beyond it.
-
-[YojnAI](https://daostudio.in/yojnai/)'s operating model makes this distinction concrete. Customer-side instances and databases were intended to connect to services and caches hosted by DAO Studio. Create, Deploy, Improve and Comply described different responsibilities: configure the composition, serve its requests, prepare improvements from feedback, and govern access or personal-information exchange. Their relationship determined the application the customer would actually operate.
+Where did you just send it?
 
 <a id="a-local-model-is-one-part-of-the-system"></a>
 
 ## A local model is one part of the system
 
-YojnAI reached pilots in investment banking, operations and the CFO office. For the investment banking pilot, I fine-tuned Mistral 7B on expert-reviewed financial data and hosted the four-bit model myself. At the time I reported MMLU comparable to GPT-3.5, BigBench above 70% and a hosting cost of about $1.75 an hour. That hourly figure covered hosting the model. Delivering the application and supporting the people using it involved further work.
+At DAO Studio we took [YojnAI](https://daostudio.in/yojnai/) into three pilots, in investment banking, operations and the CFO’s office. For the investment banking pilot I fine-tuned Mistral 7B on answers a finance expert had checked against financial tables. The model did about as well as GPT-3.5 on MMLU and scored over 70% on BigBench. I hosted the four-bit model myself for about $1.75 an hour.
 
-The February 2024 operating design made the split explicit. The customer’s infrastructure held the application, integration, model instances and trace, user and document databases. YOJN hosted gateways, microservices and stores for configuration, feedback and metrics. Installing the model beside the customer’s documents therefore left other parts of the operation crossing that boundary. A self-hosted model and a wholly local service were different arrangements in our own design.
+What would it cost to run the application? We still had to connect the application to the customer’s records, figure out where an answer had gone wrong and help the people using it put it right.
+
+In our February 2024 design, the customer ran the application, its integrations, the model instances and the database of documents, users and traces. We ran the gateway and shared services at YOJN. We also kept the configuration and metrics databases and a feedback cache.
+
+Which brings me back to that button. The agreement can stay on your machine for its entire life. How much of it have you quoted in your correction?
 
 <a id="where-each-thing-goes"></a>
 
 ## Where each thing goes
 
-Following that exchange means distinguishing the source document from the context prepared for a model, and both from the [execution record](https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/reading-the-work-behind-an-answer/). The source can remain in the customer's system while a selected passage travels in a request. The trace might retain the passage, a source identifier or only the result; each choice changes what can later be investigated and what information remains outside the customer's machine. Feedback then creates another record with its own destination and use. The customer saw a single answer, and the exchange has produced several continuing relationships.
+Suppose you write, “Please count fourteen days from delivery. You’ve counted thirty from the invoice date.” You’ve just put a term of the agreement into a second system. Did the application send the original passage along with your comment? Did it include the invoice?
 
-An illustrative hybrid deployment makes the questions easier to locate.
+The [record of the run](https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/reading-the-work-behind-an-answer/) may contain the passage itself, a reference to the document or just the answer. Each gives the person investigating the mistake something different to work with. Each also leaves a different amount of the customer’s information in their hands.
+
+Here’s how I’d follow that request through an application that uses a hosted model.
 
 | Object | Example path | What the customer needs to know |
 | --- | --- | --- |
@@ -38,36 +42,38 @@ An illustrative hybrid deployment makes the questions easier to locate.
 | Diagnostic trace | Selected steps → diagnostic store | Does it contain passages, identifiers or only operational metadata? |
 | Reviewer correction | Review screen → feedback project | Which application and permitted improvement purpose does it serve? |
 
-Moving the model changes one row of this map; it does not automatically move the diagnostic or feedback stores. A box labelled “cloud” or “on-premise” is too broad to show the customer which dependencies remain. Each transfer and continuing record needs its own destination and purpose.
+Move the model onto your own machine and follow the same request again. Does it still go through the gateway? Where does the diagnostic record go? Try the feedback button.
 
 <a id="creation-deployment-improvement-and-compliance-are-separate-jobs"></a>
 
 ## Creation, deployment, improvement and compliance are separate jobs
 
-Creation is the work of preparing [the composition](https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/agent-playbook-and-application/) and its connections. Deployment makes a selected arrangement available for requests. Improvement examines feedback and prepares changes. Compliance concerns the conditions under which information and access are handled.
+We called these four parts of YojnAI Create, Deploy, Improve and Comply. Create was where we chose [how the application would work](https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/agent-playbook-and-application/). Deploy put a version of it into use. Improve gave us somewhere to examine corrections and try a change. Comply dealt with who could see the information and under what conditions it could pass between people and services.
 
-Those roles can be served through different components and by different people. In YojnAI’s operating design, creation began as consulting and deployment as installation services; broader self-service was a proposed extension. A configuration screen did not remove the work of understanding the source or adapting the workflow, and a local deployment could still depend on the provider's improvement process. The [customer's own people](https://daostudio.in/blog/the-organisation-around-the-ai/) also need a way to keep their knowledge current and correct a mismatch in use. Describing that continuing relationship lets the customer see how far a local installation makes them independent.
+We began by doing the consulting and installation ourselves. We wanted customers to be able to do more of it on their own. Consider what that asks of [the people running the business](https://daostudio.in/blog/the-organisation-around-the-ai/). When the supplier changes the payment terms, can they tell the application which invoices the new agreement covers? Who checks the first answer it gives under the new terms?
 
 <a id="who-runs-it-and-who-owns-it"></a>
 
 ## Who runs it, and who owns it
 
-A customer can administer infrastructure while the application includes platform code, a partner-owned configuration and a third-party model. The ability to stop a process or copy a file concerns technical control; the rights in those components follow their own arrangements. In the same way, a provider that receives a trace holds the information, and its contents stay limited to the uses agreed for them.
+Our partners owned the applications they built on YojnAI. We could use the platform again with another partner. Suppose we wrote a check for one partner’s agreements. Could we use it with the next?
 
-DAO Studio's platform and partner-product distinction made this an actual commercial boundary. The platform could be reused while the partner's application and records remained with their owner. Keeping that distinction through the deployment arrangement keeps both kinds of control clear: who can operate the system and which components or records each party may use for another purpose.
+The person who administers the machine can copy the code in a few seconds. To decide what can go into the next installation, we need to know whose code it is, whether the check contains any of the first partner’s terms and what the licence for the model allows.
 
 <a id="diagnostics-is-a-use-not-merely-a-by-product"></a>
 
-## Diagnostics is a use, not merely a by-product
+## Who gets to use the correction?
 
-An execution record can help diagnose a failure, understand cost or improve the platform, while containing information the customer never intended to contribute to a general training corpus. Keeping it is therefore a use in its own right. The customer needs to understand which diagnostic information the provider requires, why it is retained and whether improvement means repairing this application or using the material elsewhere. Those questions make the agreed purpose specific enough to shape the handling path.
+A support engineer might need the offending passage to reproduce the error. A developer might want to keep the same example to test the next release. And it’s quite a good example. Could we use it to improve the model for everybody?
 
-YojnAI's terms distinguished consent-bound diagnostic and improvement use. That agreement and its technical enforcement have different roles: the agreement defines the permitted purpose, while the actual handling path must implement it. Together they let a diagnostic record help a provider repair the application without serving a use the customer never agreed to. The customer needs a way to understand that purpose and exercise the control the arrangement promises.
+In YojnAI’s terms, diagnostic and improvement uses depended on consent. You should be able to follow that decision through the system. If you agree to let us investigate the error, who gets the passage? When do we delete it? If you decline to share it for training, what keeps it out of the training data?
 
 <a id="the-exit-is-part-of-the-choice"></a>
 
 ## The exit is part of the choice
 
-A customer deciding to depend on a system needs an account of what happens if the relationship changes. Retaining the configuration, exporting records, replacing a hosted gateway and restoring an earlier version each depend on a different part of the arrangement. Model and tool licences may constrain the next environment even when the customer holds a local copy. Recovery requires the selected version, its dependencies and the customer's own state to fit together; a successful install is only one part of that work.
+Now suppose you decide to stop using our service. You have the application, the model and the agreement. Switch off our gateway. Can you still ask when the invoice is due?
 
-A provider may offer something the customer reasonably wants to depend on. A hosted service can make the operation easier to maintain, while a local component gives the customer control over another part. The meaningful promise is an arrangement they can understand, operate and leave on known terms. Deployment location contributes to that choice alongside the purpose of transfers, the rights in the components and a workable exit.
+To try that, you’ll need the configuration for the version you’re running, the records it depends on, a way to replace any services you still call and the right to run the model and tools in their new home. Try restoring an earlier version with your own data as well. Find out what you can export and what happens to the copies we hold.
+
+You may well prefer to pay somebody else to keep a gateway running. I’d like to know what I’m paying them to do. I’d also like to know where my correction went.

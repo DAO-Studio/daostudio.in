@@ -24,13 +24,13 @@ Crossing a staffing threshold adds a whole person to the budget.
 
 A model with that shape cannot spread its people costs as though every additional customer buys an infinitesimal fraction of a new shift. Equipment, desks, electricity, connectivity and staff welfare were also part of the design. Purchases associated with additional staff differ from recurring pay and from the use-driven costs of calls or transferred media.
 
-The models also explored public funding and distribution through associations, alongside paying tiers. Those were proposed routes to making coverage affordable, not committed funding or authorised participation by any public body or association. A low subscription price still needed a credible account of who paid for the rest of the operation.
+We explored public funding and distribution through associations alongside paid plans. We’d still have to secure that support. If the subscription covered only part of the service, who would pay the balance?
 
 <a id="twenty-cases-in-an-hour"></a>
 
 ## Twenty cases in an hour
 
-Consider an illustrative service receiving twenty cases in an hour, with six minutes of active handling per case. That creates 120 person-minutes of work: the equivalent of two people working continuously for the hour. It says nothing yet about breaks, shift changes, unexpected complexity or the speed at which a new case can begin. Nor does it establish that two people are adequate for the service's response commitments.
+Say twenty cases arrive in an hour and each takes six minutes of active handling. That’s 120 person-minutes. Two people working flat out could just about get through it in an hour, with no breaks, handovers or tricky cases. How long would each caller wait?
 
 The arrival pattern can change the experience without changing the total. Give the toy service two reviewers, assume every case takes exactly six uninterrupted minutes, and omit handoffs and all other work. The contrast is already substantial:
 
@@ -39,11 +39,11 @@ The arrival pattern can change the experience without changing the total. Give t
 | All twenty arrive at minute zero | Immediately, two at a time | Minute 54 | Last pair waits 54 minutes |
 | One arrives every three minutes | Immediately | On its arrival at minute 57 | None under these simplified assumptions |
 
-Both patterns require 120 person-minutes. In the burst, the reviewers complete ten successive pairs; the last pair cannot start until nine six-minute intervals have passed. The workload total alone says nothing about that wait.
+Both patterns take 120 person-minutes. In the burst, two reviewers work through ten pairs of cases. The last pair waits nine times six minutes. That’s 54 minutes before anyone starts.
 
 Handling time itself has several forms. Examining an image consumes attention. Waiting for a contact to answer may consume less attention but leaves a case open and creates work when the answer arrives. A handoff may involve two people for part of the interval. Counting every open case as continuous labour overstates one kind of load; counting only button presses erases another. The operation needs to distinguish elapsed case time, active work and the number of cases a person can carry coherently.
 
-Little's [queueing result](https://pubsonline.informs.org/doi/abs/10.1287/opre.9.3.383) says that, in a system stable over the long run, the average number of cases present equals the arrival rate multiplied by the average time each case spends there. It helps explain how work accumulates. A deadline asks a further question about the distribution of waiting, the response arrangement and the consequences of delay, not only its average.
+Little’s [queueing result](https://pubsonline.informs.org/doi/abs/10.1287/opre.9.3.383) tells us that in a stable system the long-run average number of cases present equals the arrival rate times the average time spent in the system. To promise a response by a deadline, we also need to know how often people wait longer than that and what that delay costs them.
 
 <a id="the-next-customer-may-require-a-whole-new-step"></a>
 
@@ -59,13 +59,13 @@ Revenue has its own units and timing. An installed site is not necessarily a pay
 
 ## Acquisition and response are different operations
 
-A distributed partner network can help reach and install more customers. That is a route to acquisition, not an automatic multiplication of response capacity. A partner able to onboard several sites a day may have no role in reviewing their events. If demand is pooled centrally, the shared queue must absorb the new work. If response is local, coverage and escalation need to remain viable in each local operation. Neither arrangement becomes sustainable merely because the onboarding numbers are strong.
+A partner can install cameras in several shops a day and review none of the alerts. Where do the new cases go? A central team has to absorb them in its queue. Local teams each need cover and a way to escalate a case.
 
-The confusion is easy to build into a model. Divide a customer target by the number of customers onboarded per day and the result is a number of **days**, not operators; manager and salary lines calculated from it cannot show the capacity or surplus their labels suggest. A falling cost per customer needs the same care: a cost worked out for one number of paying users cannot be carried into a column that assumes another.
+It’s surprisingly easy to budget for the wrong thing. Divide a customer target by the number of customers a partner can sign up per day. The answer is in **days**. Put it in the headcount column and every salary and margin below it is wrong. Check the denominator on cost per customer too. How many people are paying in that column?
 
-There is also recurring work between incidents: checking contact details, maintaining equipment, correcting configuration, training people and examining failures. Omitting it from the model treats continuity as free. Moving it to the customer may lower the provider's cost while changing who has to do the work and how dependable the service is. That is a product choice with consequences for use, not just a favourable change in a spreadsheet.
+Between incidents somebody checks contact details, maintains equipment, corrects settings, trains people and investigates failures. Move those jobs to the customer and you can lower the provider’s costs. Will the shopkeeper still find the time to check the contacts?
 
-Automation can reduce a specific part of this burden. Better evidence grouping may save repeated review; a reliable routine notification may save manual contact. But a detector that produces more candidate events can increase downstream work even while its computation becomes cheaper. The useful measure is the work required to complete the response at the intended quality, including exceptions, rather than the cost of the automated stage alone.
+Grouping related events may save a second review. Automating a routine notification may save a phone call. A cheaper detector might fill the queue with twice as much work. How much effort did it take to complete the response, including the exceptions, at the quality you promised?
 
 The economic question is ultimately whether the service can keep its commitment under the conditions in which customers use it. [Unfinished reviews](https://daostudio.in/collections/coordinating-emergencies/the-cases-that-are-still-waiting/) still need capacity, and [the path carrying their evidence](https://daostudio.in/collections/coordinating-emergencies/the-evidence-path/) still needs maintenance. A credible model gives that recurring work a place in the cost of continuing. Growth can then be judged by the response the operation can keep up, including the labour and spare capacity its promise depends on.
 

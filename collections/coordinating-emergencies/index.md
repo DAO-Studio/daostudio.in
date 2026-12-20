@@ -6,7 +6,7 @@ Someone asks for help. The service receives the request, but a nearby contact is
 
 [YOJN Care](https://daostudio.in/yojn-care/) brings that continuity into an emergency-response product for homes, shops and neighbourhoods, connecting personal SOS, monitored sites, human review and intended response. A deliberate request and a camera observation can begin different work. People need enough evidence to judge the situation, enough room to correct an interpretation and, when the incident passes to somebody else, a clear view of who has committed to what. The incident keeps changing while those contributions travel.
 
-The question is how the parts can support one another. A clearer view may save a reviewer from a repeated call. A preserved question may let the next shift continue rather than start again. Grouping observations may reduce duplicate work while keeping a meaningful change visible. The gains depend on a service able to receive them: somebody with time to review, equipment that continues to supply useful evidence and a response arrangement people can actually carry.
+A clearer view may save the reviewer a second call. A question kept with the incident gives the next shift a place to start. Grouping observations can spare people duplicate work, provided they still see what changed. All three depend on working equipment, time to review the evidence and somebody able to respond.
 
 That makes the unfinished case important. It still holds a question, consumes some continuing capacity and may reveal where the service cannot proceed. Keeping it intelligible helps the operation improve. Making it disappear from the report helps only the report.
 

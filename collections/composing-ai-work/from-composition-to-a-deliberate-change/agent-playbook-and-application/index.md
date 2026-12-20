@@ -44,7 +44,7 @@ Its output also shapes the next contribution. Returning a guessed delivery date 
 
 A playbook arranges agents and checks into a workflow. In the purchasing example, the supplier identity may need to agree across two records, a term may need its source location and a missing value may call for clarification. The draft can proceed when those dependencies are satisfied, then meet a review before leaving the system. The arrangement gives each contribution a reason and a place in the work.
 
-A failed check consequently carries information about what to do next. A missing source location can send the work back to extraction; disagreeing identifiers can prompt investigation of the records; an unresolved question about what the customer intended can go back to the customer. These checks establish different things. A field's presence or two identifiers agreeing helps the workflow without settling whether this is the supplier the customer intended. Preserving the distinction makes the failure useful instead of reducing it to “the model failed.” The [execution record](https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/reading-the-work-behind-an-answer/) can help locate which contribution needs attention.
+A missing source location sends us back to extraction. Conflicting identifiers give us two records to investigate. Even if the identifiers agree, we may still have to ask the customer which supplier they meant. Each check gives the next person a place to start in [the execution record](https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/reading-the-work-behind-an-answer/).
 
 Outside purchasing, a financial calculation makes the need for structure especially clear. To calculate the last twelve months, combine the previous financial year with the current partial-year period, then subtract the corresponding prior-year period. Each input needs its period and units: a correct subtraction applied to mismatched periods is still the wrong answer. Named inputs, operations and conditional branches make those choices inspectable.
 
@@ -66,7 +66,7 @@ The dependency account also has to survive concurrent work. A request sent befor
 
 An app configuration connects playbooks to the records and services they need. The same playbook can enter another context, where different supplier records are connected, different people may inspect them and an approved request goes to another destination. Those choices make it a particular customer's application, because they change the actual work.
 
-An application configuration can have several versions, and commercially they count as one service instance: revising an agent or check changes the composition and keeps the same instance. The distinction lets the application develop without treating every adjustment as a new commercial identity. Its versions nevertheless need to identify the behaviour and dependencies the customer is choosing to use. Those same conditions matter when [a capability travels to another team](https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/): the contribution has to remain intelligible outside its first application.
+A customer could revise an agent or a check several times and still pay for one service instance. Each version needed to say how it behaved and what it depended on. The same information matters when [another team wants to use it](https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/).
 
 <a id="where-another-contribution-can-join-the-purchase"></a>
 
@@ -99,7 +99,7 @@ Accepting a result and retaining a result are also different operations. Keeping
 
 There is a second check at assembly. Suppose the response from B was accepted, but a new source correction arrived before the draft was committed. The assembly needs to check that its selected dependencies still match the current purchase. Otherwise it can publish a draft that agrees with itself but is built from a revision the application has already moved past. Checking the revision at that boundary, then reconsidering the changed branch, tells the application what to do with the concurrent update.
 
-None of the five events places the order. If a later operation does that, its execution record needs an identity separate from the draft's revision. Losing the reply from an order service creates an uncertainty about an effect, not an invitation to assemble and send the draft again. Recovery first has to establish what that service recorded under the original action. Keeping the extraction already done, accepting a corrected draft and finding out what the order service recorded are three different jobs.
+All five events leave the order in draft. Give the eventual order its own identifier, separate from the draft revision. If the reply goes missing, use that identifier to check what the order service recorded before trying again. Otherwise a perfectly sensible retry could place the order twice.
 
 
 

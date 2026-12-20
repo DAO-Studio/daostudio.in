@@ -12,7 +12,7 @@ A reviewer says the supplier allows fourteen days, while the purchasing assistan
 
 **Note**
 
-**Illustrative walkthrough.** This purchase example explains [YojnAI](https://daostudio.in/yojnai/)’s review and improvement design.
+**Try a purchase review.** This example follows [YojnAI](https://daostudio.in/yojnai/)’s design for reviewing and improving an answer.
 
 <a id="identify-the-contribution-being-questioned"></a>
 
@@ -47,7 +47,7 @@ For this purchase, compare two source-selection changes. One always prefers the 
 
 **Tip**
 
-**Compare more than the reported failure.** Try the proposed change against both purchases, an unresolved date and a late response. Check that it returns the applicable term, preserves the source and does not overwrite a correction. Also consider what it costs elsewhere: better selection that drops the evidence location makes review harder, and a stronger model may slow ordinary requests.
+**Check both purchases.** Try the change with the date missing and with a late response. Does the application find the right term, keep the source and preserve the reviewer’s correction? Check how long an ordinary request now takes and whether the reviewer can still get back to the clause.
 
 The review now has a specific proposal: choose by applicability, keep the agreement's identity and leave extraction alone when it reads the source correctly. Review the proposal and its results before choosing a version for the application. [The application model](https://daostudio.in/yojnai/compose-inspect-and-improve/) places that choice within composition, deployment and feedback.
 

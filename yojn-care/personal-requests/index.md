@@ -33,7 +33,7 @@ A person asking for help should not need a camera image to make the request mean
 | Being handled | Someone agreed to review or respond; dispatch and arrival are separate events |
 | Correction requested | A change or withdrawal needs to reach anyone already handling the incident |
 
-These distinctions matter even when a notification says “delivered” or “read”. A delivered message does not mean someone has taken it on. An opened message does not mean help is on the way.
+“Delivered” and “read” tell you how far the message got. Look for a reply saying who has taken the request and what they’ll do next.
 
 <a id="when-connectivity-or-setup-blocks-a-request"></a>
 
@@ -41,7 +41,7 @@ These distinctions matter even when a notification says “delivered” or “re
 
 If connectivity, a permission or incomplete setup prevents sending, the person needs to see that particular problem and reach the missing input or relevant phone setting. An urgent request should not send them through an unrelated administrative checklist.
 
-The people view orders requests by urgency: unattended SOS, active SOS, unattended High Alert, then active High Alert. Family, friend and co-worker ordering applies within each group. A close relationship does not put a less urgent event ahead of someone still waiting for help. Nor does familiarity establish availability: who was notified and who agreed to act remain separate.
+The people view shows unattended SOS requests first, then active SOS, unattended High Alert and active High Alert. Family, friends and co-workers are ordered within each group. Check who agreed to act even when the first name you see is someone you know well.
 
 <a id="a-correction-needs-to-reach-the-continuing-incident"></a>
 

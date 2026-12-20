@@ -20,6 +20,6 @@ Page 1 of 3
 - [DAOnet mentions](https://daostudio.in/daonet/mentions/)
 - [Evolution of AI, and its future in B2B](https://daostudio.in/blog/evolution-of-ai-and-its-future-in-b2b/)
 - [Follow an incident](https://daostudio.in/yojn-care/follow-an-incident/)
-- [Follow the data, not the deployment label](https://daostudio.in/blog/follow-the-data/)
+- [Follow the data](https://daostudio.in/blog/follow-the-data/)
 
 [Next](https://daostudio.in/search/page/2/)

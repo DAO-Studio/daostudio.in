@@ -8,7 +8,7 @@ Author: Harsh Joshi
 
 # From feedback to a version worth using
 
-The supplier allows fourteen days, says the reviewer, not the thirty days returned by the purchasing assistant. The team could add the correction to its examples and train again. But suppose the answer faithfully followed the previous agreement. Teaching the model another sentence leaves the obsolete source in place, ready to produce the next disagreement.
+The purchasing assistant says thirty days. The reviewer says fourteen. It’s tempting to add the correction to the training examples and try again. What if the assistant has read the previous agreement? The old document is still sitting there, waiting for the next request.
 
 The objection opens a choice about what to improve. A source, a step, an explanation and the task itself can each need attention. [YojnAI](https://daostudio.in/yojnai/)’s improvement idea connected the reviewer’s objection to that choice through feedback projects, improvement jobs that produce a candidate version, and application versions chosen on purpose. The aim was a system that could become more useful through experience, with the team able to recognise which change it was choosing.
 
@@ -18,7 +18,7 @@ The objection opens a choice about what to improve. A source, a step, an explana
 
 The agreement's identity and version make the objection specific. The current document may resolve the immediate case, while the retrieval path needs a way to recognise which agreement applies next time. This is a different improvement from teaching the model to interpret an unfamiliar clause. Both can begin with the same negative rating; the context determines where that rating can become useful work.
 
-Now suppose the source is current but the explanation is so complicated that the user cannot tell what to do. Or the answer includes information the user should not see. These failures call for different interventions: clearer explanation in one case, a repaired access boundary in the other. Feedback becomes useful when it carries the question being judged, the run and configuration involved, and what the person expected instead. Those details help locate a relevant change rather than merely accumulate disapproval.
+Suppose the team has the current agreement. Is the answer so complicated that the reader can’t act on it? Or has the assistant revealed a term the reader had no right to see? One calls for a clearer explanation, the other for a change in access. Keep the reviewer’s question and expected answer with the run and configuration they examined.
 
 <a id="different-reviewers-contribute-different-things"></a>
 
@@ -34,13 +34,13 @@ Expertise weighting also left a separate decision: who releases the change. The 
 
 An application can improve through a source correction, a revised tool, a new check, a prompt change, a workflow change or model adaptation. That range was part of the appeal of treating YojnAI as [a composition](https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/agent-playbook-and-application/). The team could examine which contribution carried the failure and change it, while retaining the other work that remained useful.
 
-Suppose extraction repeatedly misses a term across a supported document family. A different model or training approach may help. Suppose the term is extracted correctly but loses its source when passed to the next step. The interface between components may be the better place to change. [Following the work behind the answer](https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/reading-the-work-behind-an-answer/) lets the team choose the change that fits, rather than reach for a more sophisticated fix in place of a diagnosis.
+If extraction keeps missing a term across a family of documents, try another model or training method. If the extractor found the term and the next step lost its source, inspect the handoff. [Following the work behind the answer](https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/reading-the-work-behind-an-answer/) can save the team an entire round of training.
 
 <a id="the-candidate-meets-more-than-its-original-failure"></a>
 
 ## The candidate meets more than its original failure
 
-A revised version should encounter the case that prompted the change, alongside other work the application still has to do. An improvement for one question can damage another: a new model can increase latency, a narrower source can omit a previously valid use and a more cautious workflow can make an ordinary task unnecessarily difficult. The comparison needs cases and meanings appropriate to that operation, rather than a score detached from it.
+Try the revised version on the disputed agreement. Now give it the work the previous version got right. Did the new model take longer? Which valid agreements did the narrower search leave out? How often did the extra check hold up an ordinary purchase?
 
 For the purchasing example, we can specify a small comparison before running it:
 
@@ -53,15 +53,15 @@ For the purchasing example, we can specify a small comparison before running it:
 
 Now imagine a source-selection change fixes the first case but drops the source location in the second. It has repaired the immediate complaint while making review harder. A larger model might resolve the unfamiliar wording but take longer on ordinary requests. Neither trade-off disappears inside an overall accuracy score. The team needs the case-level results and the operating consequence before choosing between them.
 
-YojnAI’s operating design made the path explicit: select an app and version, then a trace and the step being judged. Feedback belonged to a project; an administrator could version that project for fine-tuning, start an improvement job, inspect its result and explicitly push a chosen version to the app’s environment. One-click reversion was part of the same design. The comparison could therefore inform a particular choice, rather than make a negative rating an instruction to train or deploy.
+In YojnAI’s design, a reviewer could select an app, its version, a trace and the step in dispute. The feedback went into a project. An administrator could version the project for fine-tuning, run the job and inspect the result before choosing a version to push to the app’s environment. We also designed a way to revert in one click.
 
-In April 2024 the studio reported differential and cumulative fine-tuning as beta. A project’s access roles, its reviewers’ expertise weights and the person choosing a release still answer different questions.
+In April 2024, differential and cumulative fine-tuning were in beta. A project’s access rules determined who could review a run. Expertise weights helped the team weigh those reviews. Someone still had to choose what to release.
 
 <a id="choosing-which-version-to-release"></a>
 
 ## Choosing which version to release
 
-A candidate can be better in a test and still need a staged introduction or another review before release. Someone has to decide what the evidence warrants in the intended setting. Identifying the selected version and its purpose makes that decision usable: a change chosen to improve extraction is a particular commitment, not a permanent quality inherited by every later configuration.
+A team might try a better extractor with one group of users first. Keep the version they chose, the reason they chose it and the cases they want reviewed before anyone else gets it.
 
 Recovery belongs to the same choice. If the new version changes a behaviour somebody relies on, the team needs to understand the difference and, where appropriate, return to an earlier arrangement with its dependencies intact. The sequence from objection to investigation, comparison and release makes learning useful to another person. They can understand which part changed, why it was chosen and what work the application should now do better.
 

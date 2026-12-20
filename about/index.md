@@ -6,7 +6,7 @@ Make useful AI something people can build with, understand and improve.
 
 DAO Studio connects product development, consulting and research around that purpose. Its founding ambition was to help people create decentralised, autonomous organisations, inspired by Amul and Lijjat Papad. Shared capability could give a smaller organisation more to build with, while leaving people more time for meaningful work and relationships.
 
-The ambition was non-zero-sum: helping one business grow should make more possible for the others around it. The studio would help build and maintain that shared network as its guardian, not its owner. Its early focus was small and medium businesses and women in tier-2 and tier-3 India, with simpler access to useful services and more control over their time and data.
+We wanted one business’s growth to open up opportunities for its neighbours. The studio would look after the network and leave ownership with the people using it. Our first concern was small and medium businesses and women in tier-2 and tier-3 India. Could they get the services they needed more easily and keep control of their time and data?
 
 As the work moved into AI, that ambition became a mission to democratise AI and commoditise intelligence. A useful capability should fit the work people actually do, let them contribute what they know and become easier for another team to adopt. YOJN became the name around which the studio explored explainability, controllability, decomposability and interoperability: understanding an answer, guiding it, working with its parts and connecting it to other systems.
 
@@ -20,7 +20,7 @@ As the work moved into AI, that ambition became a mission to democratise AI and 
 
 ### From detection to response
 
-YOJN Care connects the person asking for help, the monitored site and the response team around one incident. Personal SOS, camera evidence and human review help the next person understand what happened and carry the response onward. It is a product for response teams, not an emergency service; if you need help now, call your local emergency number.
+YOJN Care brings a personal SOS, camera evidence and a response team’s review together around one incident. The product is paused and cannot send help. In an emergency, call your local emergency number.
 
 [YOJN Care](https://daostudio.in/yojn-care/)
 
@@ -56,4 +56,4 @@ People, products and a route into your work.
 
 [Harsh Joshi](https://getharsh.in/about/) (on getHarsh) and Shashwat Pandey founded DAO Studio in October 2022. YOJN Care grew from Harsh’s earlier work leading product and engineering at Sachait, an emergency-response company; YojnAI reached pilots in investment banking, operations and the CFO office. Those experiences connect the studio’s product questions to Harsh’s wider work on making complex systems useful to people.
 
-DAO Studio Private Limited (DSPL) owns the studio and its products. It is legally separate from RawThoughts Enterprises Private Limited (RTEPL). The products are paused. Work on them is available through RTEPL consulting engagements; enquiries and purchase conversations go through [RawThoughts’ services](https://rawthoughts.in/services/) (on RawThoughts). Any delivery and licensing must be agreed for the particular engagement.
+DAO Studio Private Limited (DSPL) owns the studio and its products. The products are paused. A separate company, RawThoughts Enterprises Private Limited (RTEPL), handles consulting and purchase enquiries through [RawThoughts’ services](https://rawthoughts.in/services/) (on RawThoughts). The parties agree on delivery and licensing for each engagement.

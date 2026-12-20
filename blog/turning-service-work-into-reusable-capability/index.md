@@ -24,7 +24,7 @@ The two reports give us a way to examine the resemblance. Perhaps both need to i
 
 ## Finding the stable part
 
-A reusable unit exposes what it needs and what it produces. In the reporting example, that could mean an explicit input format, a rule for representing missing values and an output that retains the relevant source locations. Those stable choices leave customer-specific policies as configuration with a named owner. A different approver can use the same extraction mechanism without changing every customer's approval rule. A new source format gives the adapter work to do rather than silently losing fields until the data fits.
+The two businesses can agree on an input format, how to mark a missing value and where to find the source of each figure. Each still decides who approves a purchase. When a new document format arrives, the team adapting it needs to account for every field the report uses.
 
 The boundary could be made explicit:
 
@@ -35,7 +35,7 @@ The boundary could be made explicit:
 | Detect an unsupported input format | Which source systems this customer connects |
 | Produce a versioned extraction result | Which manager may accept the report |
 
-The second customer can change the right-hand column without redefining the extraction result for everyone. An unsupported document still needs a recognisable failure path rather than an empty report that looks like no purchases occurred. A version, known dependencies and [the conditions under which the capability was evaluated](https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/) give the next team somewhere to begin investigating it.
+The second customer can change the right-hand column independently. Imagine getting a blank report. Were there no purchases, or could the software read none of the documents? Give the next team the version, its dependencies and [the conditions under which it was tested](https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/) so they know where to start looking.
 
 <a id="the-studio-s-earlier-proposition"></a>
 
@@ -53,9 +53,9 @@ A creative and design partnership and a consumer-app prototyping proposal explor
 
 **Caution**
 
-**Removing a name does not establish reuse rights.** An artefact called a template may still contain a customer's confidential process, licensed material or distinctive configuration after their name is removed. The arrangement needs to distinguish the shared platform, the customer's deliverable, their data and any permitted reuse. A reusable input convention can belong to the platform while a particular mapping expresses the customer's process. The actual rights and agreement determine whether either can travel to another use.
+**Whose work is in the template?** Take the customer’s name off it and you may still be looking at their confidential process, a distinctive configuration or material they licensed. Check which parts of the platform, deliverable and data the agreement lets you reuse.
 
-We explored templatising service work at DAO Studio, while [YojnAI](https://daostudio.in/yojnai/) distinguished the shared platform from a partner's product. That distinction gives reuse a concrete form: the platform can develop while the partner keeps the work and records belonging to their application. Other cases may require independent implementation, an approved abstraction or an explicit licence. Sometimes a lesson informs the next design while the original artefact stays with its owner.
+At DAO Studio, our partners owned the products they built on [YojnAI](https://daostudio.in/yojnai/). We could use the platform again. For a particular mapping we might need a licence, permission to generalise it or a fresh implementation. Sometimes all we could take away was a better idea of how to tackle the next job.
 
 <a id="a-handover-is-part-of-the-product-decision"></a>
 
@@ -71,17 +71,17 @@ An easy setup screen can conceal configuration upkeep, evaluation and repair tha
 
 We also explored [DAOnet](https://daostudio.in/daonet/), a network through which people could discover and compose capabilities. That introduced a circular adoption problem: contributors want demand, while users want capabilities they can already rely on. A service for one customer can reveal the first need, and a working reusable unit can make the next adoption easier. The reporting tool can deliver value to one business before hundreds of others join.
 
-A network could then improve discovery and coordination around that contribution. Its terms would need to make joining useful to the business: obtaining an ordinary report should not depend on surrendering its private process or participating in an unrelated token system. The capability's value gives the network something to connect; the network's value comes from making that connection easier.
+A network could help the next business find that contribution. Why would the business join if getting an ordinary report meant giving away its private process or having to participate in a token system?
 
 <a id="support-can-consume-the-product-budget"></a>
 
 ## Support can consume the product budget
 
-Service income was one proposed source of support for product development and research; our earlier plan also depended on raising capital. They were not interchangeable sources of money. Service income first had to cover delivery and the continuing work needed to support the customer. Delivery has to leave enough capacity for product development to happen rather than consume it through unfinished support.
+Our early plan depended on raising capital. We also wanted service income to fund product development and research. How much would be left after we’d delivered the work and supported the customer?
 
 A low installation cost says little if every new configuration creates hours of unpriced work. Subscription and conversion forecasts help plan the operation once the running service shows what demand and costs really are. The reusable mechanism should reduce reconstruction across customers; otherwise the product budget may only be subsidising repeated custom delivery.
 
-Consider a deliberately simple monthly budget. A service brings in 100 units of revenue. Delivery uses 60, continuing support uses 15 and the common operating costs use 10. That leaves 15 for product work or a reserve. If exceptional requests lift support to 30, the whole 15 has gone before anyone improves the shared mechanism. Calling part of the income a product budget does not create the time to spend it.
+Say the service brings in 100 a month. Delivery takes 60, support takes 15 and common operating costs take 10. That leaves 15 to put aside or spend on the product. One month of unusual requests takes support to 30. There goes the product budget.
 
 Reuse has an economic effect when it changes that arrangement. A clearer setup path might reduce the next customer's delivery effort; a fix to a common mechanism might reduce support across existing customers. Both can release capacity for another improvement. But generalising a capability also creates its own testing, documentation and compatibility work. The relevant comparison includes that upkeep. The product is becoming more sustainable when the shared work costs less than the reconstruction it prevents, without leaving the customer's exceptions unpaid and unattended.
 

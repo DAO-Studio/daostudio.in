@@ -73,7 +73,7 @@ But even that approach was not enough for the larger question.
 
 ## A third possibility: combine the learned parts
 
-What I really wanted was a third scenario: a subnet of one neural network working with a subnet of another. Not merely their final answers passing through an endpoint. The learned capacities themselves becoming composable.
+What I really wanted was a third possibility. Could a subnet of one neural network work with a subnet of another? I wanted to put the learned capacities themselves together.
 
 Imagine a model M1 containing capacities I1, I2, I3, …, In, realised through subnets which might overlap. Another model, M2, contains capacities K1, K2, K3, …, Kn, again potentially overlapping.
 
@@ -81,7 +81,7 @@ How would you take **K2 from M2, and I2 and I3 from M1, to make M3?**
 
 **Note**
 
-**Naming a capacity does not isolate it.** The notation makes the question easy to write. The hard part is whether those capacities sit in one place, come apart cleanly and fit together, and overlap makes it harder. Removing the part we call I2 might also remove something I3 relies on. Two representations that work within their own models may not mean the same thing when connected.
+**Where exactly is I2?** I can give it a name in a line of maths. Try taking it out. How much of I3 did I take with it? And if I do manage to separate it, will the other network make sense of the representation it receives?
 
 There are two different times at which we might attempt the combination:
 
@@ -92,7 +92,7 @@ There are two different times at which we might attempt the combination:
 
 Pre-deployment composition is a research problem of its own. Work such as Git Re-Basin examines a particular route to aligning and merging model weights.<sup><a id="fnref-note-6d657267696e67"></a>[2](#fn-note-6d657267696e67)</sup> The runtime question reaches beyond what a request-and-response wrapper has solved. Transporting a message cannot, by itself, discover a decomposition of the learned computation or make incompatible representations fit.
 
-That was the force of my complaint about the API model. The familiar interface can carry the eventual interaction. It cannot substitute for understanding what is being composed.
+That’s the bit of my complaint about APIs I keep coming back to. What exactly have I put at the two ends of the call?
 
 My gut said a blockchain might have a role here. A shared record could help parties coordinate contributions, versions or use. It would still need something meaningful to record. The road from a ledger to a working M3 is long and hard.
 
@@ -122,7 +122,7 @@ A catalogue entry for that invented extraction capability could carry a compact 
 | Boundary | No authority to approve or execute a payment |
 | Conditions of use | The workflow's licence and dependencies, without any customer's invoice data |
 
-The next component can now ask a particular question of the output. An absent payment date can remain unresolved rather than masquerade as a zero or an extraction success. Another document layout gives the receiving team a case to test, not a reason to assume the same result. The description supplies a starting point for adoption; the receiving application still has to examine the contribution in its own setting.
+Leave the payment date empty when it’s missing. Now the receiving team knows to ask for it. Give the extractor a different invoice layout and see which dates it can still find. That’s a test the next team can run on the documents it actually uses.
 
 <a id="versioning-is-a-relationship-with-downstream-work"></a>
 
@@ -148,7 +148,7 @@ This form of adoption is already a useful contribution to the larger ambition. A
 
 A useful configuration may contain a customer's process. A model may carry a licence with particular limits. A dataset may be available for one purpose without permission for another. A standard interface can connect them while their rights remain different. The consumer needs to know which contribution they may use, how they may change it and what must stay with the original owner.
 
-DAO Studio's platform and partner-product distinction made this concrete: the shared platform and the application made for a partner could have different owners. [A reusable mechanism could emerge from service work](https://daostudio.in/blog/turning-service-work-into-reusable-capability/) while the partner's records and particular work remained theirs. That boundary makes a contribution possible without asking people to surrender everything they bring. It also gives the receiving team a clearer account of what they can build upon.
+At DAO Studio we owned YojnAI. Our partners owned the applications they built on it. We could [reuse the platform across engagements](https://daostudio.in/blog/turning-service-work-into-reusable-capability/) and leave each partner’s records and particular work with them. The next team needed to know which part it could build on.
 
 <a id="what-a-network-would-have-to-add"></a>
 
@@ -158,7 +158,7 @@ A functioning capability may already be useful to one organisation. A network wo
 
 [DAOnet](https://daostudio.in/daonet/) explored that protocol ambition through a proposed ledger, memory, observation and execution stack for agents. Its wider goal was cumulative capability: one team’s work becoming a useful contribution to another application. A [common record](https://daostudio.in/collections/protocols-and-reuse/a-court-before-the-consequence/when-an-approval-reaches-the-effect/) could support part of the coordination, while a catalogue and intelligible interfaces could support others. The choice of mechanism should follow the interaction it improves.
 
-Useful work can accumulate only if its conditions remain intelligible as it travels. A shared capability should save the next person from repeating the mechanism, not force them to repeat the investigation into what it actually means.
+If I have to repeat your entire investigation to find out what your contribution does, how much work have you saved me?
 
 1. 
    
@@ -170,7 +170,7 @@ Useful work can accumulate only if its conditions remain intelligible as it trav
    
    <a id="fn-note-6d657267696e67"></a>
    
-   Ainsworth, Hayase and Srinivasa, [Git Re-Basin: Merging Models modulo Permutation Symmetries](https://arxiv.org/abs/2209.04836), studies aligning model units through permutations and merging in weight space. It is a specific model-merging result, not the arbitrary I/K-capacity operation posed here. [↩](#fnref-note-6d657267696e67)
+   Ainsworth, Hayase and Srinivasa, [Git Re-Basin: Merging Models modulo Permutation Symmetries](https://arxiv.org/abs/2209.04836), study how to align units through permutations and merge models in weight space. The I/K question asks whether we can pick out particular learned capacities and combine them. [↩](#fnref-note-6d657267696e67)
 
 
 Reading path: [Protocols and reuse](https://daostudio.in/collections/protocols-and-reuse/) > [Some things never change. It’s time they do…](https://daostudio.in/collections/protocols-and-reuse/some-things-never-change/)

@@ -29,7 +29,7 @@ Approval of version one does not answer the request to release version two. The 
 
 A decision to permit the release is also different from the release happening. The tool may fail, the destination may be unavailable or the attempt may stop before the document becomes accessible. Recording only the permission would leave the participants without an account of the consequence they were trying to govern.
 
-An article makes the same distinction familiar. Its author corrects a paragraph after review; the publisher now has different words to examine. [Gazette](https://rawthoughts.in/gazette/) (on RawThoughts) can build the corrected page, but a successful build cannot accept the new paragraph on the publisher’s behalf. The writing, its rendered page and the decision to release it each need to remain identifiable.
+An article makes the same distinction familiar. Its author corrects a paragraph after review; the publisher now has different words to examine. [Gazette](https://rawthoughts.in/gazette/) (on RawThoughts), the publishing system that builds the site, can render the corrected page. The publisher still has to accept the new paragraph. The writing, its rendered page and the decision to release it each need to remain identifiable.
 
 [YojnAI](https://daostudio.in/yojnai/)’s proposed improvement workflow put a similar distinction inside the application: feedback on a trace (the recorded steps of one run), a candidate improvement job, inspection of its result and an explicit push of a chosen version were separate steps. A one-click return to an earlier version belonged to that deployment design. By contrast, a partner application’s trace service could change the feedback stored against an event row, and changing that feedback was a different act from deciding to deploy different application behaviour. [Choosing a version](https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/from-feedback-to-a-version-worth-using/) needs the link from reviewed evidence to the actual effect.
 
@@ -41,7 +41,7 @@ Suppose the release tool faithfully rejects the changed document, but the servic
 
 Someone else who can replace the document afterwards makes the arrangement depend on them as well. Following those routes tells us where the control actually reaches and where somebody else's responsibility begins. A common record can make a departure visible; the path carrying the action gives the decision its practical force.
 
-The same question applies to an urgent correction. A process can provide a narrow route for it without making every release depend on a general policy amendment. That route still needs an identifiable decision, a scope and an account of the resulting version. Otherwise the exception becomes an alternative publication path with fewer constraints, rather than a way to handle the specific need.
+An urgent correction may need a quicker way through. Who authorised it, which version went out and when does the exception end? Otherwise the next person with a routine release has just found a shortcut.
 
 <a id="what-the-shared-account-contributes"></a>
 

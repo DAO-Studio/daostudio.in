@@ -29,7 +29,7 @@ Put the two paths beside the same final sentence:
 | Final answer | Thirty days | Thirty days |
 | First investigation | Why did retrieval select B? | Why did extraction return a term absent from A v2? |
 
-The first path asks for a different source selection. The second requires examining the extraction input and operation. If a third run records only the final sentence, neither investigation has that starting point. Logging becomes useful through the distinctions it preserves, not its volume.
+In the first run, look at how the application chose the source. In the second, inspect what the extractor received and what it did with it. Now imagine opening a third run and finding just the final sentence. Where would you start?
 
 <a id="what-a-call-log-and-a-step-trace-each-show"></a>
 
@@ -39,7 +39,7 @@ YojnAI included API-call logging and records for steps within a run. An endpoint
 
 **Caution**
 
-**Logs can expose more than the answer.** What the record preserves shapes both the investigation and the exposure it creates. Omitting source identity can leave a reviewer unable to distinguish a correct extraction from the wrong agreement; retaining every input can preserve sensitive material the final answer never disclosed. The logging decision needs to follow the operation being investigated and the people who need to examine it. Aim for enough context to locate the failure, with a defined purpose for keeping that context and for reading it, rather than treating the amount logged as the measure of how well the record supports a diagnosis.
+**Logs can expose more than the answer.** Leave out the source and a reviewer may never find out that the application read the wrong agreement. Keep every input and the log may contain sensitive terms the answer never disclosed. Decide what the reviewer needs to see, who else can read it and why you’re keeping it.
 
 Our own logging in YojnAI showed why these levels have to stay separate. A central logger recorded one row per API call, while a partner application’s trace service stored callbacks with run and parent-run identifiers, inputs, outputs and feedback. Those rows could keep contributions without guaranteeing a valid execution tree or a history of successive assessments. They show what was recorded; whether the whole explanation and improvement loop worked is a different question.
 
@@ -51,21 +51,21 @@ The finance-research designs exposed a different class of failure: a calculation
 
 An engineer may need to inspect the step that transformed a value. A business operator may need to know why that value is appropriate for the customer's situation. Giving both the same raw log leaves the operator to reconstruct the business meaning, while giving both a fluent explanation can leave the engineer without the execution evidence. The presentation follows the question each person is trying to answer.
 
-A model's account of why it answered can be material to examine, but it is not a verified account of its internal process. A more modest explanation can be stronger: this statement comes from this source, this rule permits the proposed action, this assumption remains unresolved. It connects the result to something a person can assess without claiming access to every hidden computation. Showing the source excerpt, the tool response and the generated explanation distinctly lets the reader understand what each contributes.
+Ask the model for an explanation and you get another piece of text to examine. Put it beside the source passage and the tool’s response. Now the reviewer can check which statement the passage supports, which rule permits the action and which assumption is still open. The model’s account of its own internal workings is harder to verify.
 
 <a id="one-run-can-raise-several-questions"></a>
 
 ## One run can raise several questions
 
-YojnAI's intended feedback design allowed the same trace to be considered in more than one feedback project. Accuracy was one question; usefulness and appropriate disclosure were others. An answer could be correct and needlessly complicated, clear and unsuitable to disclose, or satisfactory to the immediate user while leaving the business task unfinished. Separate questions made those judgments actionable instead of compressing them into a rating whose meaning changed with each reviewer.
+We designed YojnAI so the same trace could go to several feedback projects. Was the answer accurate? Could the reader use it? Were they entitled to see it? An answer can get full marks on the first question and fail both the others.
 
-The reviewers also brought different kinds of knowledge and responsibility. Access to a feedback project did not establish expertise in a specialised result; expertise did not establish authority to change the customer's application. Identifying what each person was judging let the team use those contributions together. Disagreement could then point towards a real trade-off or a missing question, rather than become a contest over whose general score should prevail.
+The person best placed to check a calculation may have no authority to change the customer’s application. Keeping each reviewer’s question with their answer makes it possible to act on a disagreement. What would you do with an average of their scores?
 
 <a id="what-the-investigation-leads-to"></a>
 
 ## What the investigation leads to
 
-An investigation gives the record its practical value. It may show that retrieval needs a better source, that a model requires a different instruction or that the customer process leaves an exception undefined. Sometimes the available trace cannot distinguish those possibilities. Improving that record can then be the relevant change: the next run should preserve the evidence needed to resolve the question, rather than append a plausible explanation to the missing part.
+If we can’t tell whether the application picked the wrong source, misread the instruction or ran into an exception the customer has yet to resolve, we’ve learnt something about the trace. What would we need to keep from the next run to tell those three possibilities apart?
 
 Tracing, explanation and evaluation each do a different part of the improvement. The trace finds the operation, explanation says what its evidence means, and evaluation asks whether the result was acceptable. Together they can turn a complaint into a source correction, a changed component or a clearer business decision. The investigation gives [the next version](https://daostudio.in/collections/composing-ai-work/from-composition-to-a-deliberate-change/from-feedback-to-a-version-worth-using/) something specific to address, so the change can be examined for the work it actually improves.
 

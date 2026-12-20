@@ -20,9 +20,9 @@ The ambition was a fail-safe, and the thought experiment asks how you would buil
 
 You can keep a ledger on paper, in a spreadsheet or in a database. A blockchain is another way of keeping a record, with a protocol through which participants agree on its history. The interesting part here is what it would take for one participant to change a record that others rely on.
 
-Bitcoin's proof-of-work design makes a changed block require new work, including work for the blocks following it. Its security argument assumes that honest participants collectively control more computational power than the attacker. Under that assumption, an attacker's chance of catching up falls as confirmations accumulate.<sup><a id="fnref-note-6c6564676572"></a>[1](#fn-note-6c6564676572)</sup> That is a conditional, costly-to-rewrite record, not an infinitely difficult problem. Adding participants alone does not make a network invulnerable. Other consensus designs use different resources and assumptions; Ethereum's proof-of-stake documentation, for example, describes attacks and recovery involving both stake and social coordination.<sup><a id="fnref-note-7374616b65"></a>[2](#fn-note-7374616b65)</sup>
+Bitcoin's proof-of-work design makes a changed block require new work, including work for the blocks following it. Its security argument assumes that honest participants collectively control more computational power than the attacker. Under that assumption, an attacker's chance of catching up falls as confirmations accumulate.<sup><a id="fnref-note-6c6564676572"></a>[1](#fn-note-6c6564676572)</sup> Adding participants alone does not make a network invulnerable. Other consensus designs use different resources and assumptions; Ethereum's proof-of-stake documentation, for example, describes attacks and recovery involving both stake and social coordination.<sup><a id="fnref-note-7374616b65"></a>[2](#fn-note-7374616b65)</sup>
 
-The attraction remains: a powerful program should have to contend with an independently maintained system rather than edit a local file and declare itself exempt. But the independence has to exist in the actual arrangement. A chain controlled by the same actor would give the proposal an impressive name without the separation it needs.
+What attracted me was the idea of making a powerful program answer to a system somebody else maintained. Let the same actor control the chain and we’re back to asking it to police itself.
 
 <a id="ball-is-in-your-court-now"></a>
 
@@ -68,7 +68,7 @@ The [path from approval to effect](https://daostudio.in/collections/protocols-an
 
 Now suppose the report contains an error, but the court's rules describe only an initial release. The author wants to correct it; a reader needs to know which version to rely on; the operator needs a procedure it can carry out. A refusal may be faithful to the rule while revealing that the rule is incomplete.
 
-Who can bring that case? Who can inspect the reasons for the refusal? Who may amend the policy? A useful court needs answers that do not depend entirely on the organisation whose decision is being challenged. Different kinds of expertise help, but expertise and the right to decide for other people are not the same thing.
+Who can bring that case? Who can inspect the reasons for the refusal? Who may amend the policy? If I have to appeal to the very organisation whose decision I’m challenging, what recourse do I really have? And who gave the experts on that court the right to decide for me?
 
 A revised policy could distinguish a correction from a new release, identify when it takes effect and preserve the earlier decision in the history. An urgent correction might need a quicker path than a general change to the rules. That path still needs a visible scope; otherwise exceptions become a second policy known only to the operators. The aim is to make a mistaken rule correctable without giving the acting system an unrestricted escape from review.
 

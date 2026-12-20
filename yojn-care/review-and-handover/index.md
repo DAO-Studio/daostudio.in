@@ -42,9 +42,9 @@ A case cannot wait forever for somebody to pick it up. Care's automatic-detectio
 
 ## Tell the next operator what still needs doing
 
-In the shop incident, “owner called” is not enough. The handover needs to say that the reply is still awaited, which two views were examined and whether more camera notifications have arrived. The new operator can then continue without repeating the investigation or assuming the owner has answered.
+In the shop incident, say which two views you examined, that you’re waiting for the owner to call back and whether any new camera notifications have arrived. The next operator can pick up there.
 
-The handover also needs someone who agrees to continue. A community contact may be unavailable, and an operator who can review images may have no authority to dispatch help. Opening an alert establishes neither commitment.
+Ask who will take the case. A community contact may be busy, and the operator reviewing images may need somebody else to authorise a dispatch.
 
 An authorised responder may act outside the interface. Without their update, the outcome remains uncertain. Closing a shift or moving the case to another queue should not turn that uncertainty into a completed response. [Who carries the incident?](https://daostudio.in/collections/coordinating-emergencies/who-carries-the-incident/) develops this responsibility; [Follow an incident](https://daostudio.in/yojn-care/follow-an-incident/) connects the review to the personal application and the service arrangements it needs.
 
